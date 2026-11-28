@@ -43,4 +43,9 @@ tags:
 media: https://raw.githubusercontent.com/akavel/up/master/up.gif
 logo: https://raw.githubusercontent.com/akavel/up/master/logo.svg
 updated: '2026-11-28'
+repo_stars: 8858
+repo_updated: "2024-09-05"
+repo_created: "2018-04-01"
+repo_release: "v0.4"
+repo_release_date: "2020-10-29"
 ---

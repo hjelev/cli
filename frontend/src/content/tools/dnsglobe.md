@@ -35,9 +35,9 @@ tags:
 media: https://raw.githubusercontent.com/514-labs/dnsglobe/main/demo/demo.gif
 logo: https://avatars.githubusercontent.com/u/140028474?s=200&v=4
 updated: '2026-07-07'
-repo_stars: 1692
-repo_stars_recent: 139
-repo_updated: "2026-09-10"
+repo_stars: 1694
+repo_stars_recent: 141
+repo_updated: "2026-11-28"
 repo_created: "2026-07-05"
 repo_release: "v0.5.0"
 repo_release_date: "2026-08-07"

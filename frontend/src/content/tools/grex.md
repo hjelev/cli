@@ -63,4 +63,9 @@ tags:
 media: https://raw.githubusercontent.com/pemistahl/grex/main/demo.gif
 logo: https://raw.githubusercontent.com/pemistahl/grex/main/logo.png
 updated: '2026-11-28'
+repo_stars: 8316
+repo_updated: "2026-02-27"
+repo_created: "2019-10-05"
+repo_release: "v1.4.6"
+repo_release_date: "2025-11-14"
 ---

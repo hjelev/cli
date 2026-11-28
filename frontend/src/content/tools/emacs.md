@@ -39,7 +39,7 @@ repo_stars: 5261
 repo_stars_recent: 10
 repo_updated: "2026-11-28"
 repo_created: "2014-08-07"
-repo_release: "emacs-31.1.90"
-repo_release_date: "2026-11-08"
+repo_release: "emacs-31.2-rc1"
+repo_release_date: "2026-11-28"
 comments: []
 ---

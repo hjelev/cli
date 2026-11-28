@@ -33,8 +33,8 @@ tags:
 media: https://raw.githubusercontent.com/zellij-org/zellij/main/assets/demo.gif
 logo: https://raw.githubusercontent.com/zellij-org/zellij/main/assets/logo.png
 updated: '2026-07-10'
-repo_stars: 36327
-repo_stars_recent: 278
+repo_stars: 36331
+repo_stars_recent: 282
 repo_updated: "2026-11-27"
 repo_created: "2020-09-01"
 repo_release: "v0.46.1"

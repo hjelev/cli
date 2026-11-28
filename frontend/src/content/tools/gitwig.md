@@ -45,6 +45,7 @@ repo_stars: 94
 repo_stars_recent: 1
 repo_updated: "2026-11-28"
 repo_created: "2025-05-26"
-repo_release: "v2.8.2"
+repo_release: "v2.8.3"
 repo_release_date: "2026-11-28"
+repo_badge: true
 ---
