@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-343-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-344-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**343 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**344 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (21) · [Directory Listing](#directory-listing) (10) · [Disk Usage](#disk-usage) (5) · [Shell & Terminal](#shell--terminal) (21) · [Search](#search) (7) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (19) · [Development Tools](#development-tools) (24) · [HTTP & API Clients](#http--api-clients) (8) · [Git](#git) (24) · [Networking](#networking) (30) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Media & Entertainment](#media--entertainment) (11) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (20) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (8)
+[File Management](#file-management) (21) · [Directory Listing](#directory-listing) (10) · [Disk Usage](#disk-usage) (5) · [Shell & Terminal](#shell--terminal) (21) · [Search](#search) (7) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (19) · [Development Tools](#development-tools) (25) · [HTTP & API Clients](#http--api-clients) (8) · [Git](#git) (24) · [Networking](#networking) (30) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Media & Entertainment](#media--entertainment) (11) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (20) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (8)
 
 ### File Management
 
@@ -204,6 +204,7 @@
 | [fq](https://wader.github.io/fq/) | fq - jq for binary formats. Tool, language and decoders for working with binary formats. | Go | – | [Repo](https://github.com/wader/fq), [Website](https://wader.github.io/fq/) |
 | [freeze](https://github.com/charmbracelet/freeze) | Generate images of code and terminal output 📸 | Go | 4.9k (+11) | [Repo](https://github.com/charmbracelet/freeze) |
 | [hexyl](https://github.com/sharkdp/hexyl) | A command-line hex viewer | Rust | 10.4k (+44) | [Repo](https://github.com/sharkdp/hexyl) |
+| [hunk](https://hunk.dev) | Review-first terminal diff viewer for agentic coders | TypeScript | – | [Repo](https://github.com/modem-dev/hunk), [Website](https://hunk.dev) |
 | [hyperfine](https://github.com/sharkdp/hyperfine) | A command-line benchmarking tool | Rust | 29.4k (+122) | [Repo](https://github.com/sharkdp/hyperfine) |
 | [jbang](https://jbang.dev) | Unleash the power of java | Java | 1.9k (+2) | [Repo](https://github.com/jbangdev/jbang), [Website](https://jbang.dev) |
 | [just](https://just.systems) | 🤖 Just a command runner | Rust | 36.9k (+145) | [Repo](https://github.com/casey/just), [Website](https://just.systems) |
