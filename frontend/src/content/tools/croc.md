@@ -1,6 +1,6 @@
 ---
 name: croc
-category: Utilities & Other
+category: File Management
 short_description: Easily and securely send things from one computer to another 🐊 📦
 description: >-
   Command-line file transfer: Securely and easily send files and folders

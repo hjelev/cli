@@ -1,6 +1,6 @@
 ---
 name: lstr
-category: Directory Listing
+category: File Management
 short_description: A fast, minimalist directory tree viewer, written in Rust.
 description: >-
   lstr is a fast, minimalist directory tree viewer written in Rust that

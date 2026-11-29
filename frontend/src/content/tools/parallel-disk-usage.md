@@ -1,6 +1,6 @@
 ---
 name: parallel-disk-usage
-category: Disk Usage
+category: File Management
 short_description: Highly parallelized, blazing fast directory tree analyzer
 description: >-
   pdu is a CLI program that renders a graphical chart for disk usages of files

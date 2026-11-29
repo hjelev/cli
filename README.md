@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**350 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**350 tools** across **21 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (21) · [Directory Listing](#directory-listing) (10) · [Disk Usage](#disk-usage) (5) · [Shell & Terminal](#shell--terminal) (21) · [Search](#search) (7) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (9) · [Notes & Documents](#notes--documents) (19) · [Development Tools](#development-tools) (26) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (30) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Media & Entertainment](#media--entertainment) (11) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (22) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (9)
+[File Management](#file-management) (38) · [Shell & Terminal](#shell--terminal) (22) · [Search](#search) (7) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (19) · [Development Tools](#development-tools) (25) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (31) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (18) · [Media & Entertainment](#media--entertainment) (12) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (24) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (7)
 
 ### File Management
 
@@ -45,16 +45,33 @@
 | [archivemount](https://github.com/cybernoid/archivemount) | A fuse filesystem for mounting archives in formats supported by libarchive. | C | 244 | [Repo](https://github.com/cybernoid/archivemount) |
 | [borg-commander](https://0xcd21h.github.io/borg-commander/) | A two-panel file manager with your shell built in. It also shows your containers, processes, ports… | Rust | 23 (+1) | [Repo](https://github.com/0xcd21h/borg-commander), [Website](https://0xcd21h.github.io/borg-commander/) |
 | [broot](https://dystroy.org/broot/) | A new way to see and navigate directory trees | Rust | 13.2k (+76) | [Repo](https://github.com/Canop/broot), [Website](https://dystroy.org/broot/) |
+| [croc](https://getcroc.com) | Easily and securely send things from one computer to another 🐊 📦 | Go | 41.1k (+91) | [Repo](https://github.com/schollz/croc), [Website](https://getcroc.com) |
+| [duf](https://github.com/muesli/duf) | Disk Usage/Free Utility - a better 'df' alternative | Go | 15.4k (+26) | [Repo](https://github.com/muesli/duf) |
+| [dust](https://github.com/bootandy/dust) | A more intuitive version of du in rust | Rust | 12.8k (+142) | [Repo](https://github.com/bootandy/dust) |
+| [dutree](https://github.com/nachoparker/dutree) | a tool to analyze file system usage written in Rust | Rust | 875 | [Repo](https://github.com/nachoparker/dutree) |
 | [elio](https://elio-fm.github.io/) | Snappy, batteries-included terminal file manager with rich previews. | Rust | 923 (+9) | [Repo](https://github.com/elio-fm/elio), [Website](https://elio-fm.github.io/) |
+| [eza](https://eza.rocks) | A modern, maintained replacement for ls. | Rust | 24.1k (+220) | [Repo](https://github.com/eza-community/eza), [Website](https://eza.rocks) |
 | [far2l](https://github.com/elfmz/far2l) | Linux port of FAR v2 | C++ | 2.2k (+7) | [Repo](https://github.com/elfmz/far2l) |
 | [felix](https://kyoheiu.dev/felix/) | tui file manager with vim-like key mapping | Rust | 923 | [Repo](https://github.com/kyoheiu/felix), [Website](https://kyoheiu.dev/felix/) |
+| [g](https://equationzhao.github.io/g/) | powerful and cross-platform ls 🌈 | Go | 355 | [Repo](https://github.com/Equationzhao/g), [Website](https://equationzhao.github.io/g/) |
+| [gdu](https://github.com/dundee/gdu) | Fast disk usage analyzer with console interface written in Go | Go | 6.2k (+30) | [Repo](https://github.com/dundee/gdu) |
 | [joshuto](https://crates.io/crates/joshuto) | ranger-like terminal file manager written in Rust | Rust | 3.7k (+4) | [Repo](https://github.com/kamiyaa/joshuto), [Website](https://crates.io/crates/joshuto) |
 | [lf](https://github.com/gokcehan/lf) | lf (as in "list files") is a terminal file manager written in Go with a heavy inspiration from… | Go | 9.6k (+6) | [Repo](https://github.com/gokcehan/lf) |
+| [lla](https://lla.chaqchase.com) | blazing fast `ls` replacement with superpowers | Rust | 1.2k (+1) | [Repo](https://github.com/chaqchase/lla), [Website](https://lla.chaqchase.com) |
+| [logo-ls](https://github.com/Yash-Handa/logo-ls) | A modern ls with VS Code-like file icons and git integration. | Go | 1.2k | [Repo](https://github.com/Yash-Handa/logo-ls) |
+| [lsd](https://github.com/lsd-rs/lsd) | The next gen ls command, with colors and icons. | Rust | 16.3k (+48) | [Repo](https://github.com/lsd-rs/lsd) |
+| [lsix](https://github.com/hackerb9/lsix) | Like "ls", but for images. Shows thumbnails in terminal using sixel graphics. | Shell | 4.2k | [Repo](https://github.com/hackerb9/lsix) |
+| [lstr](https://github.com/bgreenwell/lstr) | A fast, minimalist directory tree viewer, written in Rust. | Rust | 1.6k (+6) | [Repo](https://github.com/bgreenwell/lstr) |
 | [mc](https://midnight-commander.org) | GNU Midnight Commander, a text-mode full-screen file manager. | C | 1.1k (+13) | [Repo](https://github.com/MidnightCommander/mc), [Website](https://midnight-commander.org) |
+| [nat](https://github.com/willdoescode/nat) | ls alternative with useful info and a splash of color 🎨 | Rust | 1.3k | [Repo](https://github.com/willdoescode/nat) |
+| [nls](https://github.com/nolight132/nls) | A modern ls with useful tables | Go | 76 | [Repo](https://github.com/nolight132/nls) |
 | [nnn](https://github.com/jarun/nnn) | n³ The unorthodox terminal file manager | C | 22.2k (+31) | [Repo](https://github.com/jarun/nnn) |
+| [parallel-disk-usage](https://crates.io/crates/parallel-disk-usage) | Highly parallelized, blazing fast directory tree analyzer | Rust | 748 (+5) | [Repo](https://github.com/KSXGitHub/parallel-disk-usage), [Website](https://crates.io/crates/parallel-disk-usage) |
+| [pls](https://pls.cli.rs/) | pls is a prettier and powerful ls(1) for the pros. | Rust | 972 | [Repo](https://github.com/pls-rs/pls), [Website](https://pls.cli.rs/) |
 | [ranger](https://ranger.fm) | A VIM-inspired filemanager for the console | Python | 17.5k (+3) | [Repo](https://github.com/ranger/ranger), [Website](https://ranger.fm) |
 | [rclone](https://rclone.org) | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic,… | Go | 61.3k (+342) | [Repo](https://github.com/rclone/rclone), [Website](https://rclone.org) |
 | [RecoverPy](https://github.com/PabloLec/RecoverPy) | Interactively find and recover deleted or :point_right: overwritten :point_left: files from your… | Python | 1.8k (+2) | [Repo](https://github.com/PabloLec/RecoverPy) |
+| [restic](https://restic.net) | Fast, secure, efficient backup program | Go | 37.5k (+240) | [Repo](https://github.com/restic/restic), [Website](https://restic.net) |
 | [sb](https://sb.masoko.net) | A terminal-based file manager built for speed and efficiency. | Rust | 4 | [Repo](https://github.com/hjelev/sb), [Website](https://sb.masoko.net) |
 | [superfile](https://superfile.dev) | Pretty fancy and modern terminal file manager | Go | 24.1k (+57) | [Repo](https://github.com/yorukot/superfile), [Website](https://superfile.dev) |
 | [tfm](https://clarkarch.github.io/tfm-tui/) | 🖱️ Modern mouse-first terminal file manager | TypeScript | 370 (+10) | [Repo](https://github.com/clarkarch/tfm-tui), [Website](https://clarkarch.github.io/tfm-tui/) |
@@ -63,31 +80,6 @@
 | [xplr](https://xplr.dev) | A hackable, minimal, fast TUI file explorer | Rust | 4.9k (+3) | [Repo](https://github.com/sayanarijit/xplr), [Website](https://xplr.dev) |
 | [yazi](https://yazi-rs.github.io) | Blazing fast terminal file manager written in Rust, based on async I/O. | Rust | 43.7k (+310) | [Repo](https://github.com/sxyazi/yazi), [Website](https://yazi-rs.github.io) |
 | [YtreeNova](https://github.com/robkam/ytreenova) | A File Manager for Unix-like Systems | C | 19 (+1) | [Repo](https://github.com/robkam/ytreenova) |
-
-### Directory Listing
-
-| Name | Description | Language | ⭐ Stars | Links |
-|------|-------------|----------|---------|-------|
-| [eza](https://eza.rocks) | A modern, maintained replacement for ls. | Rust | 24.1k (+220) | [Repo](https://github.com/eza-community/eza), [Website](https://eza.rocks) |
-| [g](https://equationzhao.github.io/g/) | powerful and cross-platform ls 🌈 | Go | 355 | [Repo](https://github.com/Equationzhao/g), [Website](https://equationzhao.github.io/g/) |
-| [lla](https://lla.chaqchase.com) | blazing fast `ls` replacement with superpowers | Rust | 1.2k (+1) | [Repo](https://github.com/chaqchase/lla), [Website](https://lla.chaqchase.com) |
-| [logo-ls](https://github.com/Yash-Handa/logo-ls) | A modern ls with VS Code-like file icons and git integration. | Go | 1.2k | [Repo](https://github.com/Yash-Handa/logo-ls) |
-| [lsd](https://github.com/lsd-rs/lsd) | The next gen ls command, with colors and icons. | Rust | 16.3k (+48) | [Repo](https://github.com/lsd-rs/lsd) |
-| [lsix](https://github.com/hackerb9/lsix) | Like "ls", but for images. Shows thumbnails in terminal using sixel graphics. | Shell | 4.2k | [Repo](https://github.com/hackerb9/lsix) |
-| [lstr](https://github.com/bgreenwell/lstr) | A fast, minimalist directory tree viewer, written in Rust. | Rust | 1.6k (+6) | [Repo](https://github.com/bgreenwell/lstr) |
-| [nat](https://github.com/willdoescode/nat) | ls alternative with useful info and a splash of color 🎨 | Rust | 1.3k | [Repo](https://github.com/willdoescode/nat) |
-| [nls](https://github.com/nolight132/nls) | A modern ls with useful tables | Go | 76 | [Repo](https://github.com/nolight132/nls) |
-| [pls](https://pls.cli.rs/) | pls is a prettier and powerful ls(1) for the pros. | Rust | 972 | [Repo](https://github.com/pls-rs/pls), [Website](https://pls.cli.rs/) |
-
-### Disk Usage
-
-| Name | Description | Language | ⭐ Stars | Links |
-|------|-------------|----------|---------|-------|
-| [duf](https://github.com/muesli/duf) | Disk Usage/Free Utility - a better 'df' alternative | Go | 15.4k (+26) | [Repo](https://github.com/muesli/duf) |
-| [dust](https://github.com/bootandy/dust) | A more intuitive version of du in rust | Rust | 12.8k (+142) | [Repo](https://github.com/bootandy/dust) |
-| [dutree](https://github.com/nachoparker/dutree) | a tool to analyze file system usage written in Rust | Rust | 875 | [Repo](https://github.com/nachoparker/dutree) |
-| [gdu](https://github.com/dundee/gdu) | Fast disk usage analyzer with console interface written in Go | Go | 6.2k (+30) | [Repo](https://github.com/dundee/gdu) |
-| [parallel-disk-usage](https://crates.io/crates/parallel-disk-usage) | Highly parallelized, blazing fast directory tree analyzer | Rust | 748 (+5) | [Repo](https://github.com/KSXGitHub/parallel-disk-usage), [Website](https://crates.io/crates/parallel-disk-usage) |
 
 ### Shell & Terminal
 
@@ -106,6 +98,7 @@
 | [mcfly](https://github.com/cantino/mcfly) | Fly through your shell history. Great Scott! | Rust | 7.8k (+7) | [Repo](https://github.com/cantino/mcfly) |
 | [moor](https://github.com/walles/moor) | Moor is a pager. It's designed to just do the right thing without any configuration. | Go | 1.2k (+7) | [Repo](https://github.com/walles/moor) |
 | [nap](https://github.com/maaslalani/nap) | Code snippets in your terminal | Go | 2.2k | [Repo](https://github.com/maaslalani/nap) |
+| [navi](https://github.com/denisidoro/navi) | An interactive cheatsheet tool for the command-line | Rust | 17.9k (+6) | [Repo](https://github.com/denisidoro/navi) |
 | [pet](https://github.com/knqyf263/pet) | Simple command-line snippet manager | Go | 5.4k (+12) | [Repo](https://github.com/knqyf263/pet) |
 | [psmux](https://psmux.pages.dev/) | Tmux on Windows Powershell - tmux for PowerShell, Windows Terminal, cmd.exe. Includes psmux, pmux,… | PowerShell | 3.9k (+61) | [Repo](https://github.com/psmux/psmux), [Website](https://psmux.pages.dev/) |
 | [suvadu](https://suvadu.sh) | Shell history replacement with AI agent tracking and MCP server. Built in Rust, 100% local. | Rust | 133 (+5) | [Repo](https://github.com/AppachiTech/suvadu), [Website](https://suvadu.sh) |
@@ -142,7 +135,6 @@
 | [htop](https://htop.dev/) | htop - an interactive process viewer | C | 8.5k (+27) | [Repo](https://github.com/htop-dev/htop), [Website](https://htop.dev/) |
 | [macchina](https://crates.io/crates/macchina) | A system information frontend with an emphasis on performance. | Rust | 2k | [Repo](https://github.com/Macchina-CLI/macchina), [Website](https://crates.io/crates/macchina) |
 | [metropolis](https://github.com/5c0/metropolis) | A cyberpunk system monitor that transforms kernel metrics into a living terminal skyline. | Rust | 325 (+22) | [Repo](https://github.com/5c0/metropolis) |
-| [nethogs](https://github.com/raboof/nethogs) | NetHogs is a lightweight Linux console utility that monitors network bandwidth usage grouped by… | C++ | 3.7k (+3) | [Repo](https://github.com/raboof/nethogs) |
 | [nvitop](https://nvitop.readthedocs.io) | An interactive NVIDIA-GPU process viewer and beyond, the one-stop solution for GPU process… | Python | 7.3k (+10) | [Repo](https://github.com/XuehaiPan/nvitop), [Website](https://nvitop.readthedocs.io) |
 | [nvtop](https://github.com/Syllo/nvtop) | GPU & Accelerator process monitoring for AMD, Apple, Huawei, Intel, NVIDIA and Qualcomm | C | 11.2k (+6) | [Repo](https://github.com/Syllo/nvtop) |
 | [procs](https://github.com/dalance/procs) | A modern replacement for ps written in Rust | Rust | 6.3k (+55) | [Repo](https://github.com/dalance/procs) |
@@ -158,10 +150,9 @@
 | [Bagels](https://github.com/EnhancedJax/Bagels) | Powerful expense tracker that lives in your terminal. | Python | 2.9k (+5) | [Repo](https://github.com/EnhancedJax/Bagels) |
 | [chroncal](https://pkg.go.dev/github.com/douglasdemoura/chroncal) | Terminal-first calendar, todo, and journal manager with iCalendar (RFC 5545) support and CalDAV… | Go | 248 (+5) | [Repo](https://github.com/DouglasdeMoura/chroncal), [Website](https://pkg.go.dev/github.com/douglasdemoura/chroncal) |
 | [countdown](https://github.com/antonmedv/countdown) | Terminal countdown timer | Go | 1.3k (+3) | [Repo](https://github.com/antonmedv/countdown) |
-| [navi](https://github.com/denisidoro/navi) | An interactive cheatsheet tool for the command-line | Rust | 17.9k (+6) | [Repo](https://github.com/denisidoro/navi) |
-| [presenterm](https://mfontanini.github.io/presenterm/) | A markdown terminal slideshow tool | Rust | 9k | [Repo](https://github.com/mfontanini/presenterm), [Website](https://mfontanini.github.io/presenterm/) |
-| [snips.sh](https://snips.sh) | ✂️ passwordless, anonymous SSH-powered pastebin with a human-friendly TUI and web UI | Go | 1.3k | [Repo](https://github.com/robherley/snips.sh), [Website](https://snips.sh) |
+| [gws-cli](https://developers.google.com/workspace) | Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin,… | Rust | 32.6k (+166) | [Repo](https://github.com/googleworkspace/cli/), [Website](https://developers.google.com/workspace) |
 | [tuxedo](https://github.com/webstonehq/tuxedo) | A fast, keyboard-driven terminal UI for todo.txt. | Rust | 1.9k (+10) | [Repo](https://github.com/webstonehq/tuxedo) |
+| [wtf](http://wtfutil.com) | The personal information dashboard for your terminal | Go | 17.2k (+6) | [Repo](https://github.com/wtfutil/wtf), [Website](http://wtfutil.com) |
 | [zeit](https://zeit.observer) | Zeit, erfassen. A command line tool for tracking time. | Go | 593 | [Repo](https://github.com/mrusme/zeit), [Website](https://zeit.observer) |
 
 ### Notes & Documents
@@ -180,19 +171,18 @@
 | [mdcat](https://crates.io/crates/mdcat) | cat for markdown | Rust | 187 (+10) | [Repo](https://github.com/BIRSAx2/mdcat), [Website](https://crates.io/crates/mdcat) |
 | [nb](https://xwmx.github.io/nb) | CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging,… | Shell | 8.5k (+14) | [Repo](https://github.com/xwmx/nb), [Website](https://xwmx.github.io/nb) |
 | [pandoc](https://pandoc.org) | Universal markup converter | Haskell | 47.1k (+175) | [Repo](https://github.com/jgm/pandoc), [Website](https://pandoc.org) |
+| [presenterm](https://mfontanini.github.io/presenterm/) | A markdown terminal slideshow tool | Rust | 9k | [Repo](https://github.com/mfontanini/presenterm), [Website](https://mfontanini.github.io/presenterm/) |
 | [rayomd](https://butterski.github.io/rayomd-website/) | Markdown to PDF in under a millisecond: one small native binary, no browser, LaTeX or Pandoc. | C++ | 24 (+2) | [Repo](https://github.com/Butterski/rayomd), [Website](https://butterski.github.io/rayomd-website/) |
 | [Shoin](https://github.com/nol00p/Shoin) | A no-clutter terminal Markdown editor. Modal editing, Obsidian-style live formatting, an iA Writer… | Rust | 90 (+12) | [Repo](https://github.com/nol00p/Shoin) |
 | [slides](http://maaslalani.com/slides/) | Terminal based presentation tool | Go | 11.7k (+9) | [Repo](https://github.com/maaslalani/slides), [Website](http://maaslalani.com/slides/) |
 | [treemd](https://github.com/epistates/treemd) | A (TUI/CLI) markdown navigator with tree-based structural navigation. | Rust | 737 (+4) | [Repo](https://github.com/epistates/treemd) |
 | [tsuzuri](https://tsuzuri-site-eyla.vercel.app/) | Block-based notebook for the terminal. Plain Markdown files, Vim editing, live preview, boards,… | Go | 356 (+1) | [Repo](https://github.com/jaisuriya-11/tsuzuri), [Website](https://tsuzuri-site-eyla.vercel.app/) |
 | [wordgrinder](http://cowlark.com/wordgrinder) | A word processor which gets the hell out of your way and lets you get some work done. | Lua | 1.3k (+5) | [Repo](https://github.com/davidgiven/wordgrinder), [Website](http://cowlark.com/wordgrinder) |
-| [wtf](http://wtfutil.com) | The personal information dashboard for your terminal | Go | 17.2k (+6) | [Repo](https://github.com/wtfutil/wtf), [Website](http://wtfutil.com) |
 
 ### Development Tools
 
 | Name | Description | Language | ⭐ Stars | Links |
 |------|-------------|----------|---------|-------|
-| [act](https://nektosact.com) | Run your GitHub Actions locally 🚀 | Go | 72.8k (+122) | [Repo](https://github.com/nektos/act), [Website](https://nektosact.com) |
 | [asciinema](https://asciinema.org) | Terminal session recorder, streamer and player 📹 | Rust | 18k (+34) | [Repo](https://github.com/asciinema/asciinema), [Website](https://asciinema.org) |
 | [ast-grep](https://ast-grep.github.io/) | ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust | Rust | 16.8k (+173) | [Repo](https://github.com/ast-grep/ast-grep), [Website](https://ast-grep.github.io/) |
 | [cloc](https://github.com/AlDanial/cloc) | cloc counts blank lines, comment lines, and physical lines of source code in many programming… | Perl | 23.7k (+27) | [Repo](https://github.com/AlDanial/cloc) |
@@ -200,10 +190,10 @@
 | [difftastic](https://difftastic.wilfred.me.uk/) | a structural diff that understands syntax 🟥🟩 | Rust | 26.3k (+103) | [Repo](https://github.com/Wilfred/difftastic), [Website](https://difftastic.wilfred.me.uk/) |
 | [dyff](https://github.com/homeport/dyff) | /ˈdʏf/ - diff tool for YAML files, and sometimes JSON | Go | 1.9k (+1) | [Repo](https://github.com/homeport/dyff) |
 | [dz6](https://dz6.dev.br) | Fast Vim-inspired hex editor for the terminal | Rust | 222 (+4) | [Repo](https://github.com/mentebinaria/dz6), [Website](https://dz6.dev.br) |
-| [ephact](https://codeberg.org/gbrennon/ephact) | Rust crate that runs supported workflows locally in Linux containers. | Rust | 2 | [Repo](https://codeberg.org/gbrennon/ephact), [Website](https://codeberg.org/gbrennon/ephact) |
 | [fnm](https://fnm.vercel.app) | 🚀 Fast and simple Node.js version manager, built in Rust | Rust | 27.5k (+133) | [Repo](https://github.com/Schniz/fnm), [Website](https://fnm.vercel.app) |
 | [fq](https://wader.github.io/fq/) | fq - jq for binary formats. Tool, language and decoders for working with binary formats. | Go | 10.6k | [Repo](https://github.com/wader/fq), [Website](https://wader.github.io/fq/) |
 | [freeze](https://github.com/charmbracelet/freeze) | Generate images of code and terminal output 📸 | Go | 4.9k (+8) | [Repo](https://github.com/charmbracelet/freeze) |
+| [goose](http://pressly.github.io/goose/) | A database migration tool. Supports SQL migrations and Go functions. | Go | 11.8k (+23) | [Repo](https://github.com/pressly/goose), [Website](http://pressly.github.io/goose/) |
 | [grex](https://pemistahl.github.io/grex-js/) | A command-line tool and Rust library with Python bindings for generating regular expressions from… | Rust | 8.3k | [Repo](https://github.com/pemistahl/grex), [Website](https://pemistahl.github.io/grex-js/) |
 | [hexyl](https://github.com/sharkdp/hexyl) | A command-line hex viewer | Rust | 10.4k (+50) | [Repo](https://github.com/sharkdp/hexyl) |
 | [hunk](https://hunk.dev) | Review-first terminal diff viewer for agentic coders | TypeScript | 9.9k | [Repo](https://github.com/modem-dev/hunk), [Website](https://hunk.dev) |
@@ -211,7 +201,7 @@
 | [jbang](https://jbang.dev) | Unleash the power of java | Java | 1.9k (+1) | [Repo](https://github.com/jbangdev/jbang), [Website](https://jbang.dev) |
 | [just](https://just.systems) | 🤖 Just a command runner | Rust | 36.9k (+155) | [Repo](https://github.com/casey/just), [Website](https://just.systems) |
 | [mise](https://mise.en.dev) | dev tools, env vars, task runner | Rust | 36.6k (+477) | [Repo](https://github.com/jdx/mise), [Website](https://mise.en.dev) |
-| [mycli](http://mycli.net) | Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes | Python | 12k | [Repo](https://github.com/dbcli/mycli), [Website](http://mycli.net) |
+| [reeve](https://yetidevworks.com/reeve) | A TUI based local web development stack for macOS and Linux. | Rust | 105 (+3) | [Repo](https://github.com/yetidevworks/reeve), [Website](https://yetidevworks.com/reeve) |
 | [regex-tui](https://github.com/vitor-mariano/regex-tui) | A terminal user interface (TUI) application for testing and visualizing regular expressions in… | Go | 370 | [Repo](https://github.com/vitor-mariano/regex-tui) |
 | [scc](https://github.com/boyter/scc) | Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and… | Go | 8.9k (+32) | [Repo](https://github.com/boyter/scc) |
 | [shellcheck](https://www.shellcheck.net) | ShellCheck, a static analysis tool for shell scripts | Haskell | 40.4k (+52) | [Repo](https://github.com/koalaman/shellcheck), [Website](https://www.shellcheck.net) |
@@ -278,6 +268,7 @@
 | [kyanos](https://kyanos.io) | Kyanos is a networking analysis tool using eBPF. It can visualize the time packets spend in the… | C | 5.1k | [Repo](https://github.com/hengyoush/kyanos), [Website](https://kyanos.io) |
 | [lazyssh](https://github.com/Adembc/lazyssh) | A terminal-based SSH manager inspired by lazydocker and k9s - Written in go | Go | 4k (+18) | [Repo](https://github.com/Adembc/lazyssh) |
 | [lsoff](https://github.com/yutat23/lsoff) | CLI / TUI that lists listening TCP/UDP ports | Go | 282 (+2) | [Repo](https://github.com/yutat23/lsoff) |
+| [nethogs](https://github.com/raboof/nethogs) | NetHogs is a lightweight Linux console utility that monitors network bandwidth usage grouped by… | C++ | 3.7k (+3) | [Repo](https://github.com/raboof/nethogs) |
 | [netop](https://crates.io/crates/netop) | Network Top -- Help you monitor network traffic with bpf | Rust | 268 (+1) | [Repo](https://github.com/ZingerLittleBee/netop), [Website](https://crates.io/crates/netop) |
 | [netwatch](https://www.netwatchlabs.com/labs/netwatch) | Real-time network diagnostics in your terminal. One command, zero config, instant visibility. | Rust | 3.9k (+280) | [Repo](https://github.com/matthart1983/netwatch), [Website](https://www.netwatchlabs.com/labs/netwatch) |
 | [portop](https://padovanl.github.io/portop/) | htop for your ports. Inspect processes, Docker & systemd, detect port drift, audit Compose, and… | Go | 312 (+4) | [Repo](https://github.com/padovanl/portop), [Website](https://padovanl.github.io/portop/) |
@@ -361,7 +352,6 @@
 | [termusic](https://github.com/tramhao/termusic) | Music Player TUI written in Rust | Rust | 2.3k (+5) | [Repo](https://github.com/tramhao/termusic) |
 | [waxon](https://waxon.danfry.dev) | A vim-modal Spotify client for the terminal | Go | 66 (+1) | [Repo](https://github.com/danfry1/waxon), [Website](https://waxon.danfry.dev) |
 | [wiremix](https://github.com/tsowell/wiremix) | Simple TUI audio mixer for PipeWire | Rust | 1.1k (+12) | [Repo](https://github.com/tsowell/wiremix) |
-| [yt-dlp](https://discord.gg/H5MNcFW63r) | A feature-rich command-line audio/video downloader | Python | 211k (+3.3k) | [Repo](https://github.com/yt-dlp/yt-dlp), [Website](https://discord.gg/H5MNcFW63r) |
 
 ### Media & Entertainment
 
@@ -378,6 +368,7 @@
 | [mpv](https://mpv.io) | 🎥 Command line media player | C | 38.3k (+224) | [Repo](https://github.com/mpv-player/mpv), [Website](https://mpv.io) |
 | [Terrascope](https://pypi.org/project/terrascope/) | Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers. | Python | 453 (+21) | [Repo](https://github.com/a-shygun/Terrascope), [Website](https://pypi.org/project/terrascope/) |
 | [weathr](https://github.com/veirt/weathr) | a terminal weather app with ascii animation | Rust | 3.1k (+3) | [Repo](https://github.com/veirt/weathr) |
+| [yt-dlp](https://discord.gg/H5MNcFW63r) | A feature-rich command-line audio/video downloader | Python | 211k (+3.3k) | [Repo](https://github.com/yt-dlp/yt-dlp), [Website](https://discord.gg/H5MNcFW63r) |
 
 ### Security
 
@@ -396,20 +387,19 @@
 
 | Name | Description | Language | ⭐ Stars | Links |
 |------|-------------|----------|---------|-------|
+| [act](https://nektosact.com) | Run your GitHub Actions locally 🚀 | Go | 72.8k (+122) | [Repo](https://github.com/nektos/act), [Website](https://nektosact.com) |
 | [bencher](https://bencher.dev) | 🐰 Bencher - Continuous Benchmarking | Rust | 938 (+7) | [Repo](https://github.com/bencherdev/bencher), [Website](https://bencher.dev) |
 | [cloudlens](https://one2n.gitbook.io/docs/) | k9s like CLI for AWS and GCP | Go | 596 | [Repo](https://github.com/one2nc/cloudlens), [Website](https://one2n.gitbook.io/docs/) |
 | [ctop](https://ctop.sh) | Top-like interface for container metrics | Go | 17.9k (+9) | [Repo](https://github.com/bcicen/ctop), [Website](https://ctop.sh) |
 | [dive](https://github.com/wagoodman/dive) | A tool for exploring each layer in a docker image | Go | 54.8k (+49) | [Repo](https://github.com/wagoodman/dive) |
 | [dtop](https://dtop.dev/) | Terminal dashboard for Docker monitoring across multiple hosts with Dozzle integration. | Rust | 1.5k (+10) | [Repo](https://github.com/amir20/dtop), [Website](https://dtop.dev/) |
-| [gws-cli](https://developers.google.com/workspace) | Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin,… | Rust | 32.6k (+166) | [Repo](https://github.com/googleworkspace/cli/), [Website](https://developers.google.com/workspace) |
+| [ephact](https://codeberg.org/gbrennon/ephact) | Rust crate that runs supported workflows locally in Linux containers. | Rust | 2 | [Repo](https://codeberg.org/gbrennon/ephact), [Website](https://codeberg.org/gbrennon/ephact) |
 | [k10s](http://oss.p10node.com) | Kubernetes TUI you can click. Instant search, logs/exec/port-forward, 7 themes, context-aware AI.… | Go | 311 | [Repo](https://github.com/p10node/k10s), [Website](http://oss.p10node.com) |
 | [k9s](https://k9scli.io) | 🐶 Kubernetes CLI To Manage Your Clusters In Style! | Go | 35.1k (+123) | [Repo](https://github.com/derailed/k9s), [Website](https://k9scli.io) |
 | [kdash](https://kdash-rs.github.io) | A simple and fast dashboard for Kubernetes | Rust | 2.6k | [Repo](https://github.com/kdash-rs/kdash), [Website](https://kdash-rs.github.io) |
 | [kudu](https://github.com/pythops/kudu) | 📦 TUI VM Manager on Linux | Rust | 214 (+6) | [Repo](https://github.com/pythops/kudu) |
 | [lazydocker](https://lazydocker.com) | The lazier way to manage everything docker | Go | 53.5k (+153) | [Repo](https://github.com/jesseduffield/lazydocker), [Website](https://lazydocker.com) |
 | [process-compose](https://f1bonacc1.github.io/process-compose/) | Process Compose is a simple and flexible scheduler and orchestrator to manage non-containerized… | Go | 3k (+23) | [Repo](https://github.com/F1bonacc1/process-compose), [Website](https://f1bonacc1.github.io/process-compose/) |
-| [reeve](https://yetidevworks.com/reeve) | A TUI based local web development stack for macOS and Linux. | Rust | 105 (+3) | [Repo](https://github.com/yetidevworks/reeve), [Website](https://yetidevworks.com/reeve) |
-| [restic](https://restic.net) | Fast, secure, efficient backup program | Go | 37.5k (+240) | [Repo](https://github.com/restic/restic), [Website](https://restic.net) |
 | [sake](https://sakecli.com) | 🤖 task runner for local and remote hosts | Go | 754 | [Repo](https://github.com/alajmo/sake), [Website](https://sakecli.com) |
 | [sidekick](https://www.sidekickdeploy.com) | Bare metal to production ready in mins; your own fly server on your VPS. | Go | 7.6k (+4) | [Repo](https://github.com/mightymoud/sidekick), [Website](https://www.sidekickdeploy.com) |
 | [sofka](https://sofka.rs) | A reimagining of k9s with one generic object pipeline instead of a renderer per resource kind | Rust | 1.9k (+62) | [Repo](https://github.com/nklmilojevic/sofka/), [Website](https://sofka.rs) |
@@ -427,6 +417,7 @@
 | [jnv](https://github.com/ynqa/jnv) | Interactive JSON filter using jq | Rust | 6.1k (+6) | [Repo](https://github.com/ynqa/jnv) |
 | [jq](https://jqlang.org) | Command-line JSON processor | C | 36.4k (+260) | [Repo](https://github.com/jqlang/jq), [Website](https://jqlang.org) |
 | [miller](https://miller.readthedocs.io) | Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular… | Go | 10.1k | [Repo](https://github.com/johnkerl/miller), [Website](https://miller.readthedocs.io) |
+| [mycli](http://mycli.net) | Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes | Python | 12k | [Repo](https://github.com/dbcli/mycli), [Website](http://mycli.net) |
 | [nothing-less](https://mpryor.github.io/nothing-less/) | A TUI pager with advanced support for tabular data, inferring/swapping delimiters, and real-time… | Python | 287 (+2) | [Repo](https://github.com/mpryor/nothing-less), [Website](https://mpryor.github.io/nothing-less/) |
 | [pgcli](http://pgcli.com) | Postgres CLI with autocompletion and syntax highlighting | Python | 13.5k (+18) | [Repo](https://github.com/dbcli/pgcli), [Website](http://pgcli.com) |
 | [qo](https://github.com/kiki-ki/go-qo) | qo is an interactive minimalist TUI to query JSON and CSV using SQL. | Go | 406 (+1) | [Repo](https://github.com/kiki-ki/go-qo) |
@@ -438,6 +429,7 @@
 | [tabiew](https://github.com/shshemi/tabiew) | A lightweight TUI application to view and query tabular data files, such as CSV, TSV, and parquet. | Rust | 3.2k (+8) | [Repo](https://github.com/shshemi/tabiew) |
 | [tennis](https://github.com/gurgeous/tennis) | stylish CSV tables in your terminal | Rust | 936 (+35) | [Repo](https://github.com/gurgeous/tennis) |
 | [textql](https://github.com/dinedal/textql) | Execute SQL against structured text like CSV or TSV | Go | 9.1k | [Repo](https://github.com/dinedal/textql) |
+| [up](https://github.com/akavel/up) | Ultimate Plumber is a tool for writing Linux pipes with instant live preview | Go | 8.9k | [Repo](https://github.com/akavel/up) |
 | [visidata](http://visidata.org) | A terminal spreadsheet multitool for discovering and arranging data | Python | 9.5k (+19) | [Repo](https://github.com/saulpw/visidata), [Website](http://visidata.org) |
 | [xan](https://github.com/medialab/xan) | The CSV magician | Rust | 4.6k (+15) | [Repo](https://github.com/medialab/xan) |
 | [xleak](https://github.com/bgreenwell/xleak) | A fast terminal Excel viewer with an interactive TUI. | Rust | 1.5k (+4) | [Repo](https://github.com/bgreenwell/xleak) |
@@ -493,14 +485,12 @@
 
 | Name | Description | Language | ⭐ Stars | Links |
 |------|-------------|----------|---------|-------|
-| [croc](https://getcroc.com) | Easily and securely send things from one computer to another 🐊 📦 | Go | 41.1k (+91) | [Repo](https://github.com/schollz/croc), [Website](https://getcroc.com) |
 | [fnt](https://github.com/alexmyczko/fnt) | apt for fonts, the missing font manager for macOS/linux | Shell | 657 (+6) | [Repo](https://github.com/alexmyczko/fnt) |
-| [goose](http://pressly.github.io/goose/) | A database migration tool. Supports SQL migrations and Go functions. | Go | 11.8k (+23) | [Repo](https://github.com/pressly/goose), [Website](http://pressly.github.io/goose/) |
 | [miru](https://blog.vaishnavs.is-a.dev/miru/) | Zooming daemon for wayland | C | 16 (+3) | [Repo](https://codeberg.org/Vaishnav-Sabari-Girish/miru), [Website](https://blog.vaishnavs.is-a.dev/miru/) |
 | [moji](https://moji.micr.dev/docs) | find and download fonts from the terminal | Go | 262 | [Repo](https://github.com/Microck/moji), [Website](https://moji.micr.dev/docs) |
 | [Mole](https://mole.fit) | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI,… | Shell | 76.5k (+1.3k) | [Repo](https://github.com/tw93/mole), [Website](https://mole.fit) |
 | [sauva](https://lusingander.github.io/sauva/) | Terminal Unicode Explorer 🪄 | Rust | 112 (+6) | [Repo](https://github.com/lusingander/sauva), [Website](https://lusingander.github.io/sauva/) |
-| [up](https://github.com/akavel/up) | Ultimate Plumber is a tool for writing Linux pipes with instant live preview | Go | 8.9k | [Repo](https://github.com/akavel/up) |
+| [snips.sh](https://snips.sh) | ✂️ passwordless, anonymous SSH-powered pastebin with a human-friendly TUI and web UI | Go | 1.3k | [Repo](https://github.com/robherley/snips.sh), [Website](https://snips.sh) |
 | [zerobrew](https://github.com/zerobrewhq/zerobrew) | An up to 10x faster Homebrew client | Rust | 8.3k (+3) | [Repo](https://github.com/zerobrewhq/zerobrew) |
 
 <!-- TOOLS:END -->

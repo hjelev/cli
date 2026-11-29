@@ -1,6 +1,6 @@
 ---
 name: pls
-category: Directory Listing
+category: File Management
 short_description: pls is a prettier and powerful ls(1) for the pros.
 description: >-
   pls is a prettier and powerful ls(1) for the pros. It is a modern alternative

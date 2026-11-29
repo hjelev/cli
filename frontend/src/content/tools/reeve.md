@@ -1,6 +1,6 @@
 ---
 name: reeve
-category: DevOps & Cloud
+category: Development Tools
 short_description: A TUI based local web development stack for macOS and Linux.
 description: >-
   Provisions and manages a local web stack from one CLI and TUI: Caddy, Apache

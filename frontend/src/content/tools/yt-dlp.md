@@ -1,6 +1,6 @@
 ---
 name: yt-dlp
-category: Music & Audio
+category: Media & Entertainment
 short_description: A feature-rich command-line audio/video downloader
 description: >-
   yt-dlp is a feature-rich, heavily updated command-line video download utility

@@ -1,6 +1,6 @@
 ---
 name: dutree
-category: Disk Usage
+category: File Management
 short_description: a tool to analyze file system usage written in Rust
 description: >-
   dutree is a fast, Rust-written command-line tool for analyzing disk usage that

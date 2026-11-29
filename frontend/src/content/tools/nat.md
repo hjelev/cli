@@ -1,6 +1,6 @@
 ---
 name: nat
-category: Directory Listing
+category: File Management
 short_description: ls alternative with useful info and a splash of color 🎨
 description: >-
   Why Natls?

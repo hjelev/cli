@@ -1,6 +1,6 @@
 ---
 name: restic
-category: DevOps & Cloud
+category: File Management
 short_description: Fast, secure, efficient backup program
 description: >-
   Secure backup program: Fast, efficient, and cryptographically secure backup

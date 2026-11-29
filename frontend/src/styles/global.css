@@ -48,6 +48,7 @@
 		--accent-ink: #1c0b02;
 		--amber-text: #e0a83a;
 		--pine: #132b21;
+		--tile-dark-logo: var(--fg);
 	}
 }
 

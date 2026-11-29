@@ -1,6 +1,6 @@
 ---
 name: nethogs
-category: System Monitoring
+category: Networking
 short_description: >-
   NetHogs is a lightweight Linux console utility that monitors network bandwidth
   usage grouped by process rather than by protocol or subnet.

@@ -1,6 +1,6 @@
 ---
 name: dust
-category: Disk Usage
+category: File Management
 short_description: A more intuitive version of du in rust
 description: >-
   Dust is an intuitive, Rust-based alternative to the traditional du command for

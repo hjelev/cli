@@ -23,6 +23,12 @@ export default defineConfig({
 	// Every page is emitted as <dir>/index.html and the host 301s the
 	// slash-less form, so make the canonical URL the one with the slash.
 	trailingSlash: 'always',
+	// Retired categories (merged into File Management) point at the guide
+	// that covers the same tools, so old links and search results keep working.
+	redirects: {
+		'/categories/directory-listing/': '/alternatives/ls/',
+		'/categories/disk-usage/': '/alternatives/du/',
+	},
 	integrations: [
 		sitemap({
 			filter: (page) => {

@@ -1,6 +1,6 @@
 ---
 name: ephact
-category: Development Tools
+category: DevOps & Cloud
 short_description: Rust crate that runs supported workflows locally in Linux containers.
 description: ephact is a Rust crate that runs supported Forgejo, GitHub, and Woodpecker workflows locally in Linux containers using Docker or Podman.
 repository_url: https://codeberg.org/gbrennon/ephact

@@ -1,6 +1,6 @@
 ---
 name: snips.sh
-category: Productivity
+category: Utilities & Other
 short_description: >-
   ✂️ passwordless, anonymous SSH-powered pastebin with a human-friendly TUI and
   web UI

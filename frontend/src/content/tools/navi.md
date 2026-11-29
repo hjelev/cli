@@ -1,6 +1,6 @@
 ---
 name: navi
-category: Productivity
+category: Shell & Terminal
 short_description: An interactive cheatsheet tool for the command-line
 description: >-
   Interactive command-line cheatsheet tool written in Rust that uses fzf or skim

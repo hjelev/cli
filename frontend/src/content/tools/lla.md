@@ -1,6 +1,6 @@
 ---
 name: lla
-category: Directory Listing
+category: File Management
 short_description: blazing fast `ls` replacement with superpowers
 description: >-
   lla is a modern ls replacement that transforms how developers interact with

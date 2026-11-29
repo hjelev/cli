@@ -1,6 +1,6 @@
 ---
 name: presenterm
-category: Productivity
+category: Notes & Documents
 short_description: A markdown terminal slideshow tool
 description: >-
   presenterm is a Rust-based terminal slideshow tool that turns plain Markdown

@@ -31,6 +31,15 @@ Regenerates the tool table between the `<!-- TOOLS:START -->`/`<!-- TOOLS:END --
 
 CI check for PRs: validates changed tool/category `.md` files against the zod schema (`src/lib/schema.ts`) and checks that `repository_url`/`website`/`media`/`logo` links are reachable. Runs via `.github/workflows/validate-pr.yml`, invoked with `BASE_SHA`/`HEAD_SHA` env vars.
 
+## check-guide-coverage.ts
+
+Reports tools that appear in no alternative or collection in `src/lib/guides.ts`, tools missing from a collection that claims to cover a whole category (`COMPLETE_COLLECTIONS`), and guides with duplicate ids or fewer than 3 tools. Runs non-blocking in `.github/workflows/validate-pr.yml`, where each problem becomes a PR warning annotation.
+
+```bash
+npx tsx scripts/check-guide-coverage.ts           # report, always exit 0
+npx tsx scripts/check-guide-coverage.ts --strict  # exit 1 on any problem
+```
+
 ## clean-orphan-uploads.ts
 
 Finds files in `public/uploads/` that nothing in `src/` references any more (an edit swapped an uploaded logo/media for a URL, a re-upload changed the extension, or the listing was removed — the edit flow never deletes old uploads). Runs via `.github/workflows/clean-orphan-uploads.yml` on every push to `master` touching tools or uploads, deleting orphans and committing the removal.

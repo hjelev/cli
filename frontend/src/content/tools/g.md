@@ -1,6 +1,6 @@
 ---
 name: g
-category: Directory Listing
+category: File Management
 short_description: powerful and cross-platform ls 🌈
 description: >-
   A feature-rich, customizable, and cross-platform ls alternative.  

@@ -1,6 +1,6 @@
 ---
 name: mycli
-category: Development Tools
+category: Data Processing
 short_description: >-
   Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and
   Dataframes

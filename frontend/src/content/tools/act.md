@@ -1,6 +1,6 @@
 ---
 name: act
-category: Development Tools
+category: DevOps & Cloud
 short_description: Run your GitHub Actions locally 🚀
 description: >-
   act is a popular command-line tool written in Go that allows developers to run

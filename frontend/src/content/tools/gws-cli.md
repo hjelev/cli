@@ -1,6 +1,6 @@
 ---
 name: gws-cli
-category: DevOps & Cloud
+category: Productivity
 short_description: >-
   Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar,
   Sheets, Docs, Chat, Admin, and more. Dynamically built from Google

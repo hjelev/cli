@@ -1,6 +1,6 @@
 ---
 name: up
-category: Utilities & Other
+category: Data Processing
 short_description: Ultimate Plumber is a tool for writing Linux pipes with instant live preview
 description: >-
   up (Ultimate Plumber) is a Go-based interactive terminal tool for iteratively

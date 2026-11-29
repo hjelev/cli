@@ -1,6 +1,6 @@
 ---
 name: wtf
-category: Notes & Documents
+category: Productivity
 short_description: The personal information dashboard for your terminal
 description: >-
   WTF (or wtfutil) is a highly customizable terminal-based user interface (TUI)

@@ -1,3 +1,3 @@
 ---
-description: Terminal file managers and tools for browsing, copying, moving, mounting, and syncing files and directories — locally and in the cloud.
+description: Terminal file managers, modern ls replacements, disk usage analyzers, and tools for browsing, listing, copying, mounting, syncing, and backing up files — locally and in the cloud.
 ---

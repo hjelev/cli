@@ -1,6 +1,6 @@
 ---
 name: lsix
-category: Directory Listing
+category: File Management
 short_description: Like "ls", but for images. Shows thumbnails in terminal using sixel graphics.
 description: >-
   lsix is a terminal command-line tool that displays six-pixel thumbnails of

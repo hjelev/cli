@@ -1,6 +1,6 @@
 ---
 name: goose
-category: Utilities & Other
+category: Development Tools
 short_description: A database migration tool. Supports SQL migrations and Go functions.
 description: >-
   Database schema migration tool available as both a CLI and a Go library,
