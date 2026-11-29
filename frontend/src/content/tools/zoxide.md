@@ -69,9 +69,9 @@ tags:
 media: https://github.com/ajeetdsouza/zoxide/raw/main/contrib/tutorial.webp
 logo: https://avatars.githubusercontent.com/u/1777663?v=4
 updated: '2026-07-19'
-repo_stars: 40834
-repo_stars_recent: 247
-repo_updated: "2026-11-25"
+repo_stars: 40849
+repo_stars_recent: 253
+repo_updated: "2026-11-29"
 repo_created: "2020-03-05"
 repo_release: "v0.10.0"
 repo_release_date: "2026-07-04"

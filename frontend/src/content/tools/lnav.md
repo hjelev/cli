@@ -43,8 +43,8 @@ tags:
 media: https://lnav.org/assets/images/lnav-open-help.mp4
 logo: https://cli.masoko.net/uploads/lnav/logo.svg
 updated: '2026-07-18'
-repo_stars: 10832
-repo_stars_recent: 32
+repo_stars: 10833
+repo_stars_recent: 31
 repo_updated: "2026-11-28"
 repo_created: "2009-09-14"
 repo_release: "v0.14.1"

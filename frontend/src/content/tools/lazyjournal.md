@@ -55,7 +55,7 @@ media: https://github.com/Lifailon/lazyjournal/raw/main/img/fuzzy.png
 logo: https://cli.masoko.net/uploads/lazyjournal/logo.png
 updated: '2026-07-13'
 repo_stars: 1457
-repo_stars_recent: 8
+repo_stars_recent: 6
 repo_updated: "2026-11-27"
 repo_created: "2024-11-12"
 repo_release: "0.8.7"

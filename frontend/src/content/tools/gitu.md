@@ -35,7 +35,7 @@ media: https://github.com/altsem/gitu/raw/master/vhs/rec.gif
 logo: https://avatars.githubusercontent.com/u/3618477?v=4
 updated: '2026-07-20'
 repo_stars: 2965
-repo_stars_recent: 17
+repo_stars_recent: 14
 repo_updated: "2026-11-26"
 repo_created: "2023-12-23"
 repo_release: "v0.44.0"
