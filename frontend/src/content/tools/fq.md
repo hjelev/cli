@@ -59,9 +59,9 @@ tags:
 media: https://raw.githubusercontent.com/wader/fq/master/doc/demo.svg
 logo: https://avatars.githubusercontent.com/u/185566?v=4
 updated: '2026-11-28'
-repo_stars: 10644
-repo_stars_recent: 2
-repo_updated: "2026-11-29"
+repo_stars: 10646
+repo_stars_recent: 4
+repo_updated: "2026-11-30"
 repo_created: "2021-02-07"
 repo_release: "v0.18.0"
 repo_release_date: "2026-08-25"

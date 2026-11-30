@@ -37,7 +37,7 @@ media: https://github.com/microsoft/edit/raw/main/assets/edit_hero_image.png
 logo: https://avatars.githubusercontent.com/u/6154722?s=200&v=4
 updated: '2026-07-12'
 repo_stars: 14828
-repo_stars_recent: 53
+repo_stars_recent: 54
 repo_updated: "2026-11-28"
 repo_created: "2025-03-21"
 repo_release: "v2.0.0"

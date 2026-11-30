@@ -30,12 +30,12 @@ tags:
 media: https://raw.githubusercontent.com/nol00p/Shoin/main/docs/media/hero.gif
 logo: https://avatars.githubusercontent.com/u/63861454?v=4
 updated: '2026-10-27'
-repo_stars: 90
-repo_stars_recent: 12
+repo_stars: 94
+repo_stars_recent: 16
 repo_updated: "2026-11-29"
 repo_created: "2026-08-28"
-repo_release: "v0.2.5"
-repo_release_date: "2026-11-20"
+repo_release: "v0.2.6"
+repo_release_date: "2026-11-29"
 repo_badge: true
 comments: []
 ---

@@ -36,9 +36,9 @@ tags:
 media: https://github.com/tconbeer/harlequin/raw/main/harlequin.svg
 logo: https://avatars.githubusercontent.com/u/705906?v=4
 updated: '2026-07-10'
-repo_stars: 6543
-repo_stars_recent: 21
-repo_updated: "2026-11-25"
+repo_stars: 6541
+repo_stars_recent: 19
+repo_updated: "2026-11-30"
 repo_created: "2023-05-02"
 repo_release: "v2.18.0"
 repo_release_date: "2026-11-25"

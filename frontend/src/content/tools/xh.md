@@ -59,8 +59,8 @@ tags:
 media: https://raw.githubusercontent.com/ducaale/xh/master/assets/xh-demo.gif
 logo: https://avatars.githubusercontent.com/u/16341131?v=4
 updated: '2026-11-28'
-repo_stars: 8261
-repo_stars_recent: 2
+repo_stars: 8265
+repo_stars_recent: 6
 repo_updated: "2026-11-06"
 repo_created: "2020-09-10"
 repo_release: "v0.26.3"

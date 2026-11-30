@@ -52,9 +52,9 @@ tags:
 media: https://github.com/domcyrus/rustnet/raw/main/assets/rustnet.gif
 logo: https://avatars.githubusercontent.com/u/884083?v=4
 updated: '2026-07-22'
-repo_stars: 5278
-repo_stars_recent: 38
-repo_updated: "2026-11-28"
+repo_stars: 5276
+repo_stars_recent: 33
+repo_updated: "2026-11-30"
 repo_created: "2025-04-27"
 repo_release: "v1.7.0"
 repo_release_date: "2026-10-06"
