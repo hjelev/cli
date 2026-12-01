@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-351-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-352-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**351 tools** across **21 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**352 tools** across **21 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (38) · [Shell & Terminal](#shell--terminal) (22) · [Search](#search) (7) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (19) · [Development Tools](#development-tools) (25) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (32) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (18) · [Media & Entertainment](#media--entertainment) (12) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (24) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (7)
+[File Management](#file-management) (38) · [Shell & Terminal](#shell--terminal) (22) · [Search](#search) (8) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (19) · [Development Tools](#development-tools) (25) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (32) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (18) · [Media & Entertainment](#media--entertainment) (12) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (24) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (7)
 
 ### File Management
 
@@ -114,6 +114,7 @@
 |------|-------------|----------|---------|-------|
 | [fd](https://github.com/sharkdp/fd) | A simple, fast and user-friendly alternative to 'find' | Rust | 45.3k (+237) | [Repo](https://github.com/sharkdp/fd) |
 | [igrep](https://github.com/konradsz/igrep) | Interactive Grep | Rust | 851 (+3) | [Repo](https://github.com/konradsz/igrep) |
+| [peco](https://github.com/peco/peco) | Simplistic interactive filtering tool | Go | – | [Repo](https://github.com/peco/peco) |
 | [ripgrep](https://ripgrep.dev) | ripgrep recursively searches directories for a regex pattern while respecting your gitignore | Rust | 70.6k (+618) | [Repo](https://github.com/BurntSushi/ripgrep), [Website](https://ripgrep.dev) |
 | [ripgrep-all](https://github.com/phiresky/ripgrep-all) | rga: ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, etc. | Rust | 10k (+11) | [Repo](https://github.com/phiresky/ripgrep-all) |
 | [scooter](https://github.com/thomasschafer/scooter) | Interactive find-and-replace in the terminal | Rust | 1.3k (+2) | [Repo](https://github.com/thomasschafer/scooter) |
