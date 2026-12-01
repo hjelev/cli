@@ -34,7 +34,7 @@ tags:
 media: https://github.com/antonmedv/walk/raw/master/.github/images/demo.gif
 logo: https://cli.masoko.net/uploads/walk/logo.png
 updated: '2026-07-15'
-repo_stars: 3651
+repo_stars: 3652
 repo_stars_recent: 0
 repo_updated: "2026-11-21"
 repo_created: "2021-12-08"

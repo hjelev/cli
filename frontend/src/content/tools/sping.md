@@ -82,8 +82,8 @@ media: >-
 logo: >-
   https://raw.githubusercontent.com/LambdaBytes/sping/HEAD/docs/brand/sping-logo-on-dark.png
 updated: '2026-10-20'
-repo_stars: 219
-repo_stars_recent: 30
+repo_stars: 221
+repo_stars_recent: 29
 repo_updated: "2026-11-16"
 repo_created: "2026-09-30"
 repo_release: "v1.9.0"

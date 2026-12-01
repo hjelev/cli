@@ -47,7 +47,7 @@ tags:
 media: https://bpftop.sh/assets/bpftop.gif
 logo: https://raw.githubusercontent.com/jfernandez/bpftop/main/bpftop-logo.png
 updated: '2026-11-07'
-repo_stars: 2714
+repo_stars: 2715
 repo_stars_recent: 3
 repo_updated: "2026-11-04"
 repo_created: "2024-02-10"

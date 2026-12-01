@@ -46,7 +46,7 @@ tags:
 media: https://raw.githubusercontent.com/hrkfdn/ncspot/main/images/screenshot.png
 logo: https://cli.masoko.net/uploads/ncspot/logo.svg
 updated: '2026-11-01'
-repo_stars: 6823
+repo_stars: 6822
 repo_stars_recent: 7
 repo_updated: "2026-11-30"
 repo_created: "2018-11-10"

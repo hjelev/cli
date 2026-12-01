@@ -51,9 +51,9 @@ tags:
 media: https://raw.githubusercontent.com/zsuroy/ctty/master/images/ctty.gif
 logo: https://raw.githubusercontent.com/zsuroy/ctty/master/images/logo.svg
 updated: '2026-10-20'
-repo_stars: 269
-repo_stars_recent: 8
-repo_updated: "2026-11-30"
+repo_stars: 270
+repo_stars_recent: 10
+repo_updated: "2026-12-01"
 repo_created: "2026-08-13"
 repo_release: "v1.4.2"
 repo_release_date: "2026-11-30"

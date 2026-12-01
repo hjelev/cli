@@ -42,8 +42,8 @@ tags:
 media: https://raw.githubusercontent.com/ashuttl/linecast/main/screenshots/hero.png
 logo: https://avatars.githubusercontent.com/u/2095936?v=4
 updated: '2026-11-02'
-repo_stars: 706
-repo_stars_recent: 21
+repo_stars: 707
+repo_stars_recent: 20
 repo_updated: "2026-11-30"
 repo_created: "2026-03-05"
 repo_release: "v2.13.1"

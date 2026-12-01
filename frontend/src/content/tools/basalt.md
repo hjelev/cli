@@ -37,8 +37,8 @@ media: https://basalt.page/assets/dark/demo.avif
 logo: >-
   https://raw.githubusercontent.com/erikjuhani/basalt/refs/heads/main/assets/basalt.png?raw=true
 updated: '2026-11-02'
-repo_stars: 1409
-repo_stars_recent: 14
+repo_stars: 1411
+repo_stars_recent: 16
 repo_updated: "2026-11-30"
 repo_created: "2023-09-19"
 repo_release: "basalt/v0.14.0"

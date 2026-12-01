@@ -62,9 +62,9 @@ tags:
 media: https://asciinema.org/a/23554
 logo: https://restic.net/apple-touch-icon-144-precomposed.png
 updated: '2026-11-18'
-repo_stars: 37571
-repo_stars_recent: 277
-repo_updated: "2026-11-29"
+repo_stars: 37613
+repo_stars_recent: 319
+repo_updated: "2026-12-01"
 repo_created: "2014-04-27"
 repo_release: "v0.20.0"
 repo_release_date: "2026-11-19"
