@@ -30,11 +30,17 @@ const reservedSlugs = getReservedSlugs(allTools);
 const countLabel =
 	page.lastPage > 1 ? `${page.total} tools, page ${page.currentPage} of ${page.lastPage}` : `${page.total} tools`;
 
-// The hero's logo wall: the most-starred tools that have a logo.
+// The hero's logo wall: the trending tools (most stars gained in the last 14
+// days, repo_stars_recent) that have a logo. Ties, and hosts that can't report
+// recent stars, fall back to total stars — same order as the "Trending" sort.
 const WALL_SIZE = 25;
 const wall = allTools
 	.filter((tool) => tool.data.logo)
-	.sort((a, b) => (b.data.repo_stars ?? 0) - (a.data.repo_stars ?? 0))
+	.sort(
+		(a, b) =>
+			(b.data.repo_stars_recent ?? -1) - (a.data.repo_stars_recent ?? -1) ||
+			(b.data.repo_stars ?? 0) - (a.data.repo_stars ?? 0),
+	)
 	.slice(0, WALL_SIZE);
 
 const siteDescription = `Discover ${page.total} terminal tools, curated by the developers who rely on them. Browse open-source CLI and TUI apps by category, language and tag.`;
