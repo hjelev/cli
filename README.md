@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-355-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-356-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**355 tools** across **21 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**356 tools** across **21 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (38) · [Shell & Terminal](#shell--terminal) (22) · [Search](#search) (9) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (20) · [Development Tools](#development-tools) (26) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (32) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (18) · [Media & Entertainment](#media--entertainment) (12) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (24) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (7)
+[File Management](#file-management) (38) · [Shell & Terminal](#shell--terminal) (22) · [Search](#search) (9) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (26) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (32) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (18) · [Media & Entertainment](#media--entertainment) (12) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (24) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (7)
 
 ### File Management
 
@@ -163,6 +163,7 @@
 |------|-------------|----------|---------|-------|
 | [basalt](https://basalt.page) | TUI Application to manage Obsidian notes directly from the terminal | Rust | 1.4k (+16) | [Repo](https://github.com/erikjuhani/basalt), [Website](https://basalt.page) |
 | [bookokrat](https://bugzmanov.github.io/bookokrat) | A terminal EPUB / PDF Book Reader (+djvu) | Rust | 1.3k (+25) | [Repo](https://github.com/bugzmanov/bookokrat), [Website](https://bugzmanov.github.io/bookokrat) |
+| [buku](https://github.com/jarun/buku) | 🔖 Personal mini-web in text | Python | – | [Repo](https://github.com/jarun/buku) |
 | [doxx](https://bgreenwell.github.io/doxx/) | Expose the contents of .docx files without leaving your terminal. Fast, safe, and smart — no Office… | Rust | 3.8k (+4) | [Repo](https://github.com/bgreenwell/doxx), [Website](https://bgreenwell.github.io/doxx/) |
 | [ekphos](https://ekphos.nostacks.xyz) | A lightweight, fast, terminal-based markdown research tool inspired by Obsidian | Rust | 1.1k | [Repo](https://github.com/nostacks/ekphos), [Website](https://ekphos.nostacks.xyz) |
 | [emeraldian](https://emeraldian-tui.github.io) | A terminal UI for your Obsidian vault: live-preview notes, backlinks, images, a force-directed… | Rust | 595 (+12) | [Repo](https://github.com/iamrohithrnair/emeraldian), [Website](https://emeraldian-tui.github.io) |
