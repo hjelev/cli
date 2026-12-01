@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-356-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-358-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**356 tools** across **21 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**358 tools** across **21 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (38) · [Shell & Terminal](#shell--terminal) (22) · [Search](#search) (9) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (26) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (32) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (18) · [Media & Entertainment](#media--entertainment) (12) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (24) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (7)
+[File Management](#file-management) (38) · [Shell & Terminal](#shell--terminal) (23) · [Search](#search) (9) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (32) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (18) · [Media & Entertainment](#media--entertainment) (12) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (24) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (7)
 
 ### File Management
 
@@ -104,6 +104,7 @@
 | [suvadu](https://suvadu.sh) | Shell history replacement with AI agent tracking and MCP server. Built in Rust, 100% local. | Rust | 134 (+4) | [Repo](https://github.com/AppachiTech/suvadu), [Website](https://suvadu.sh) |
 | [tldr](https://tldr.sh) | Collaborative cheatsheets for console commands 📚. | Markdown | 64.3k (+115) | [Repo](https://github.com/tldr-pages/tldr), [Website](https://tldr.sh) |
 | [tmux](https://tmux.us) | tmux is a terminal multiplexer: it enables a number of terminals to be created, accessed, and… | C | 50.7k (+278) | [Repo](https://github.com/tmux/tmux), [Website](https://tmux.us) |
+| [tuios](https://tuios.dev) | A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions… | Go | – | [Repo](https://github.com/Gaurav-Gosain/tuios), [Website](https://tuios.dev) |
 | [undo](https://undo.edaywalid.com) | Undo what the last shell command did to the filesystem | Go | 401 | [Repo](https://github.com/edaywalid/undo), [Website](https://undo.edaywalid.com) |
 | [zellij](https://zellij.dev) | A terminal workspace with batteries included | Rust | 36.4k (+289) | [Repo](https://github.com/zellij-org/zellij), [Website](https://zellij.dev) |
 | [zoxide](https://crates.io/crates/zoxide) | A smarter cd command. Supports all major shells. | Rust | 40.9k (+297) | [Repo](https://github.com/ajeetdsouza/zoxide), [Website](https://crates.io/crates/zoxide) |
@@ -204,6 +205,7 @@
 | [hunk](https://hunk.dev) | Review-first terminal diff viewer for agentic coders | TypeScript | 9.9k (+10) | [Repo](https://github.com/modem-dev/hunk), [Website](https://hunk.dev) |
 | [hyperfine](https://github.com/sharkdp/hyperfine) | A command-line benchmarking tool | Rust | 29.4k (+135) | [Repo](https://github.com/sharkdp/hyperfine) |
 | [jbang](https://jbang.dev) | Unleash the power of java | Java | 1.9k (+1) | [Repo](https://github.com/jbangdev/jbang), [Website](https://jbang.dev) |
+| [jid](https://github.com/simeji/jid) | json incremental digger | Go | – | [Repo](https://github.com/simeji/jid) |
 | [just](https://just.systems) | 🤖 Just a command runner | Rust | 37k (+217) | [Repo](https://github.com/casey/just), [Website](https://just.systems) |
 | [mise](https://mise.en.dev) | dev tools, env vars, task runner | Rust | 36.7k (+475) | [Repo](https://github.com/jdx/mise), [Website](https://mise.en.dev) |
 | [reeve](https://yetidevworks.com/reeve) | A TUI based local web development stack for macOS and Linux. | Rust | 106 (+3) | [Repo](https://github.com/yetidevworks/reeve), [Website](https://yetidevworks.com/reeve) |
