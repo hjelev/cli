@@ -42,5 +42,8 @@ tags:
   - tui
   - troubleshooting
 media: https://networkdoctor.dev/assets/hero.mp4
+logo: >-
+  https://github.com/heymaikol/network-doctor/raw/main/site/assets/network-doctor-logo-128.png
 updated: '2026-12-01'
+comments: []
 ---
