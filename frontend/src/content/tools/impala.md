@@ -40,8 +40,8 @@ tags:
 media: https://cli.masoko.net/uploads/impala/media.gif
 logo: https://avatars.githubusercontent.com/u/57548585?v=4
 updated: '2026-10-25'
-repo_stars: 2899
-repo_stars_recent: 7
+repo_stars: 2900
+repo_stars_recent: 8
 repo_updated: "2026-11-26"
 repo_created: "2024-06-09"
 repo_release: "v0.9.0"

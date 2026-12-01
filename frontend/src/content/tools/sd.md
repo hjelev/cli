@@ -51,4 +51,9 @@ tags:
   - text-processing
 logo: https://avatars.githubusercontent.com/u/11352152?v=4
 updated: '2026-12-01'
+repo_stars: 7504
+repo_updated: "2026-02-25"
+repo_created: "2018-12-23"
+repo_release: "v1.1.0"
+repo_release_date: "2026-02-25"
 ---
