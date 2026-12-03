@@ -1,0 +1,55 @@
+---
+name: tuimessenger
+category: Utilities & Other
+short_description: >-
+  WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local
+  bridges,
+description: >-
+  tuimessenger is a Go-based terminal user interface (TUI) chat client that
+  unifies messaging networks—including WhatsApp, Telegram, Slack, Instagram, and
+  Messenger—in one terminal inbox.  
+
+  It runs local bridges (built around mautrix bridges without needing Synapse)
+  to keep data local with a memory footprint under 100 MB, alongside AI reply
+  drafting and terminal image support via the Kitty graphics protocol.  
+
+  Licensed under AGPL-3.0, it targets terminal workflows (such as Ghostty) and
+  is distributed via release tarballs and the Arch User Repository
+  (tuimessenger-bin).
+repository_url: https://github.com/whyyor/tuimessenger
+author: whyyor
+license: AGPL-3.0
+language: Go
+installation:
+  - method: script
+    command: >-
+      curl -fsSL
+      https://raw.githubusercontent.com/whyyor/tuimessenger/main/install.sh | sh
+  - method: brew
+    command: brew install whyyor/tap/tuimessenger
+  - method: aur
+    command: 'yay -S tuimessenger-bin    # or paru, or any AUR helper'
+platforms:
+  - Linux
+  - macOS
+tags:
+  - chat
+  - cli
+  - go
+  - golang
+  - instagram
+  - kitty-graphics-protocol
+  - matrix
+  - mautrix
+  - messenger
+  - privacy
+  - self-hosted
+  - slack
+  - telegram
+  - terminal
+  - tui
+  - whatsapp
+media: https://cli.masoko.net/uploads/tuimessenger/media.png
+logo: https://github.com/whyyor/tuimessenger/raw/main/assets/icon.svg
+updated: '2026-12-03'
+---
