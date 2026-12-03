@@ -45,8 +45,8 @@ tags:
 media: https://raw.githubusercontent.com/lusingander/serie/master/img/demo.gif
 logo: https://avatars.githubusercontent.com/u/31386431?v=4
 updated: '2026-11-15'
-repo_stars: 2218
-repo_stars_recent: 33
+repo_stars: 2219
+repo_stars_recent: 30
 repo_updated: "2026-11-29"
 repo_created: "2024-07-28"
 repo_release: "v0.11.1"

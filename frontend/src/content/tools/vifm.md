@@ -51,9 +51,9 @@ media: >-
   https://raw.githubusercontent.com/vifm/vifm/master/data/graphics/screenshot.png
 logo: https://raw.githubusercontent.com/vifm/vifm/master/data/graphics/vifm.svg
 updated: '2026-07-13'
-repo_stars: 3291
+repo_stars: 3292
 repo_stars_recent: 1
-repo_updated: "2026-11-27"
+repo_updated: "2026-12-02"
 repo_created: "2009-01-21"
 repo_release: "v0.14.5"
 repo_release_date: "2026-10-20"

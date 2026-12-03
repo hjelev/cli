@@ -56,8 +56,8 @@ tags:
 media: https://github.com/pimalaya/himalaya/raw/master/screenshot.jpeg
 logo: https://github.com/pimalaya/himalaya/raw/master/logo.svg
 updated: '2026-10-21'
-repo_stars: 7755
-repo_stars_recent: 90
+repo_stars: 7762
+repo_stars_recent: 87
 repo_updated: "2026-11-28"
 repo_created: "2020-12-23"
 repo_release: "v3.0.0"

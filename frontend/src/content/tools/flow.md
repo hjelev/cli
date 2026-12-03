@@ -52,8 +52,8 @@ logo: https://cli.masoko.net/uploads/flow/logo.png
 updated: '2026-07-15'
 repo_stars: 471
 repo_stars_recent: 7
-repo_updated: "2026-11-28"
+repo_updated: "2026-12-02"
 repo_created: "2026-07-04"
-repo_release: "v0.4.0"
-repo_release_date: "2026-11-28"
+repo_release: "v0.4.1"
+repo_release_date: "2026-12-02"
 ---

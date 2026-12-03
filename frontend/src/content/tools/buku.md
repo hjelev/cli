@@ -58,7 +58,8 @@ media: https://asciinema.org/a/137065
 logo: https://avatars.githubusercontent.com/u/5959286?v=4
 updated: '2026-12-01'
 repo_stars: 7260
-repo_updated: "2026-11-27"
+repo_stars_recent: 0
+repo_updated: "2026-12-01"
 repo_created: "2015-11-01"
 repo_release: "v5.1"
 repo_release_date: "2025-12-07"

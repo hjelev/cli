@@ -31,8 +31,8 @@ logo: https://vostride.com/icon.png
 updated: '2026-11-01'
 repo_stars: 830
 repo_stars_recent: 0
-repo_updated: "2026-12-01"
+repo_updated: "2026-12-02"
 repo_created: "2026-05-07"
-repo_release: "v0.3.12"
-repo_release_date: "2026-11-24"
+repo_release: "v0.3.13"
+repo_release_date: "2026-12-02"
 ---

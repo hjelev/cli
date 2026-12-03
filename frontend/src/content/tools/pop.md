@@ -36,7 +36,7 @@ tags:
 media: https://cli.masoko.net/uploads/pop/media.gif
 logo: https://cli.masoko.net/uploads/pop/logo.png
 updated: '2026-10-29'
-repo_stars: 2936
+repo_stars: 2937
 repo_stars_recent: 8
 repo_updated: "2026-11-09"
 repo_created: "2023-06-21"

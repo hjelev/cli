@@ -50,10 +50,10 @@ tags:
 media: https://raw.githubusercontent.com/dbcli/mycli/main/doc/screenshots/main.gif
 logo: https://avatars.githubusercontent.com/u/11810727?s=200&v=4
 updated: '2026-11-25'
-repo_stars: 12006
-repo_stars_recent: 1
-repo_updated: "2026-12-01"
+repo_stars: 12007
+repo_stars_recent: 2
+repo_updated: "2026-12-02"
 repo_created: "2015-04-05"
-repo_release: "v2.32.2"
-repo_release_date: "2026-11-28"
+repo_release: "v2.32.3"
+repo_release_date: "2026-12-02"
 ---

@@ -35,7 +35,7 @@ logo: https://github.com/tlipinski/rura/raw/master/rura.svg
 updated: '2026-07-11'
 repo_stars: 347
 repo_stars_recent: 3
-repo_updated: "2026-12-01"
+repo_updated: "2026-12-02"
 repo_created: "2026-05-05"
 repo_release: "v1.14.0"
 repo_release_date: "2026-11-07"

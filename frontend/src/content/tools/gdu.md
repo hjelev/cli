@@ -34,9 +34,9 @@ tags:
 media: https://asciinema.org/a/382738
 logo: https://raw.githubusercontent.com/dundee/gdu/main/gdu.png
 updated: '2026-11-24'
-repo_stars: 6234
-repo_stars_recent: 26
-repo_updated: "2026-11-25"
+repo_stars: 6239
+repo_stars_recent: 25
+repo_updated: "2026-12-02"
 repo_created: "2018-02-24"
 repo_release: "v5.39.0"
 repo_release_date: "2026-11-06"

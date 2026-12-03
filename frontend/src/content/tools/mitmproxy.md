@@ -63,9 +63,9 @@ tags:
 media: https://www.mitmproxy.org/screenshot.png
 logo: https://avatars.githubusercontent.com/u/4652787?s=200&v=4
 updated: '2026-11-15'
-repo_stars: 47287
-repo_stars_recent: 239
-repo_updated: "2026-11-23"
+repo_stars: 47302
+repo_stars_recent: 230
+repo_updated: "2026-12-02"
 repo_created: "2010-02-16"
 repo_release: "v12.3.1"
 repo_release_date: "2026-10-25"

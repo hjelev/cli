@@ -49,6 +49,7 @@ media: https://cli.masoko.net/uploads/jid/media.gif
 logo: https://cli.masoko.net/uploads/jid/logo.png
 updated: '2026-12-01'
 repo_stars: 7212
+repo_stars_recent: 0
 repo_updated: "2026-08-02"
 repo_created: "2016-06-06"
 repo_release: "v1.1.3"

@@ -51,7 +51,7 @@ tags:
 media: https://raw.githubusercontent.com/graykode/abtop/main/assets/demo.gif
 logo: https://avatars.githubusercontent.com/u/10525011?v=4
 updated: '2026-11-02'
-repo_stars: 3893
+repo_stars: 3895
 repo_stars_recent: 34
 repo_updated: "2026-09-14"
 repo_created: "2026-03-29"
