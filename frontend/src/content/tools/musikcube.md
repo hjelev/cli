@@ -56,9 +56,9 @@ tags:
 media: https://asciinema.org/a/129748
 logo: https://cli.masoko.net/uploads/musikcube/logo.png
 updated: '2026-11-01'
-repo_stars: 4868
-repo_stars_recent: 3
-repo_updated: "2026-12-03"
+repo_stars: 4870
+repo_stars_recent: 5
+repo_updated: "2026-12-04"
 repo_created: "2015-03-18"
 repo_release: "3.0.5"
 repo_release_date: "2025-09-21"

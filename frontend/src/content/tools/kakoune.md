@@ -43,8 +43,8 @@ tags:
 media: https://kakoune.org/video/rename.webm
 logo: https://kakoune.org/img/kakoune_logo_full.png
 updated: '2026-07-11'
-repo_stars: 11163
-repo_stars_recent: 13
+repo_stars: 11164
+repo_stars_recent: 14
 repo_updated: "2026-11-25"
 repo_created: "2011-11-03"
 repo_release: "v2026.05.21"
