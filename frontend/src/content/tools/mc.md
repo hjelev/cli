@@ -37,7 +37,7 @@ tags:
   - midnight-commander
 logo: https://avatars.githubusercontent.com/u/1191610?v=4
 media: https://midnight-commander.org/img/mc-screenshot-cropped.png
-repo_stars: 1072
+repo_stars: 1073
 repo_stars_recent: 17
 repo_updated: "2026-11-30"
 repo_created: "2025-02-27"

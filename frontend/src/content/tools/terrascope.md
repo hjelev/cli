@@ -44,7 +44,7 @@ media: >-
   https://github.com/a-shygun/Terrascope/raw/main/docs/images/terrascope-ui-promo.gif
 logo: https://avatars.githubusercontent.com/u/70066717?v=4
 updated: '2026-10-15'
-repo_stars: 456
+repo_stars: 458
 repo_stars_recent: 9
 repo_updated: "2026-12-02"
 repo_created: "2026-09-28"

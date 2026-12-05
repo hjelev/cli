@@ -58,9 +58,9 @@ tags:
   - publishing
 logo: https://pandoc.org/pandoc-cartoon.svgz
 updated: '2026-11-15'
-repo_stars: 47194
-repo_stars_recent: 194
-repo_updated: "2026-12-02"
+repo_stars: 47223
+repo_stars_recent: 200
+repo_updated: "2026-12-05"
 repo_created: "2010-03-20"
 repo_release: "3.14"
 repo_release_date: "2026-11-12"

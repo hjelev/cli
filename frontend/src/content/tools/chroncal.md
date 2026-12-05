@@ -49,8 +49,8 @@ media: >-
 logo: >-
   https://raw.githubusercontent.com/DouglasdeMoura/chroncal/master/assets/chroncal-256.png
 updated: '2026-08-21'
-repo_stars: 247
-repo_stars_recent: 1
+repo_stars: 249
+repo_stars_recent: 2
 repo_updated: "2026-12-03"
 repo_created: "2026-03-31"
 repo_release: "v0.17.6"

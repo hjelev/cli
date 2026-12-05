@@ -29,7 +29,7 @@ logo: https://amp.rs/docs/images/logo.svg
 updated: '2026-07-11'
 repo_stars: 4144
 repo_stars_recent: 0
-repo_updated: "2026-06-10"
+repo_updated: "2026-12-05"
 repo_created: "2015-02-01"
 repo_release: "0.7.1"
 repo_release_date: "2024-09-27"

@@ -31,8 +31,8 @@ tags:
   - jq
 logo: https://jqlang.org/jq.svg
 updated: '2026-07-15'
-repo_stars: 36582
-repo_stars_recent: 408
+repo_stars: 36615
+repo_stars_recent: 414
 repo_updated: "2026-12-03"
 repo_created: "2012-07-18"
 repo_release: "jq-1.8.2"

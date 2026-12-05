@@ -41,8 +41,8 @@ tags:
 media: https://gitwig.dev/assets/preview-QQoAezg8.gif
 logo: https://github.com/tareqmy/gitwig/raw/master/resources/logo-dark.svg
 updated: '2026-08-21'
-repo_stars: 94
-repo_stars_recent: 0
+repo_stars: 95
+repo_stars_recent: 1
 repo_updated: "2026-11-28"
 repo_created: "2025-05-26"
 repo_release: "v2.8.3"

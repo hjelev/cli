@@ -45,9 +45,9 @@ media: >-
   https://raw.githubusercontent.com/homeport/dyff/main/.docs/dyff-between-kubectl-diff.png
 logo: https://raw.githubusercontent.com/homeport/dyff/main/.docs/logo.png
 updated: '2026-07-18'
-repo_stars: 1912
-repo_stars_recent: 4
-repo_updated: "2026-11-20"
+repo_stars: 1914
+repo_stars_recent: 6
+repo_updated: "2026-12-04"
 repo_created: "2018-03-09"
 repo_release: "v1.12.0"
 repo_release_date: "2026-04-26"

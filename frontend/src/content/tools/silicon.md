@@ -46,8 +46,8 @@ tags:
 media: https://github.com/Aloxaf/silicon/raw/master/example/example.png
 logo: https://avatars.githubusercontent.com/u/17017672?v=4
 updated: '2026-11-01'
-repo_stars: 3590
-repo_stars_recent: 0
+repo_stars: 3591
+repo_stars_recent: 1
 repo_updated: "2024-09-26"
 repo_created: "2019-07-07"
 repo_release: "v0.5.3"

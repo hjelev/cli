@@ -54,11 +54,11 @@ logo: >-
   https://github.com/Dhairya3391/kari/blob/main/assets/discord/kari_logo.png?raw=true
 updated: '2026-10-25'
 repo_stars: 81
-repo_stars_recent: 10
-repo_updated: "2026-12-01"
+repo_stars_recent: 7
+repo_updated: "2026-12-05"
 repo_created: "2026-06-08"
-repo_release: "v8.6.2"
-repo_release_date: "2026-12-01"
+repo_release: "v8.6.3"
+repo_release_date: "2026-12-05"
 repo_badge: true
 comments: []
 ---
