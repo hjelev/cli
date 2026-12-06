@@ -14,7 +14,7 @@ license: MIT
 language: Python
 installation:
   - method: uv
-    command: uv tool install https://github.com/thomasetienne/biblio/releases/download/v0.2.1/biblio_cli-0.2.1-py3-none-any.whl
+    command: uv tool install "https://github.com/thomasetienne/biblio/releases/download/v0.3.1/biblio_cli-0.3.1-py3-none-any.whl?download=1"
 platforms:
   - Linux
   - macOS
