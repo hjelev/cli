@@ -37,7 +37,7 @@ logo: https://sofka.rs/assets/favicon.svg
 updated: '2026-09-05'
 repo_stars: 1955
 repo_stars_recent: 62
-repo_updated: "2026-12-05"
+repo_updated: "2026-12-06"
 repo_created: "2026-07-01"
 repo_release: "v0.42.1"
 repo_release_date: "2026-12-05"

@@ -44,8 +44,8 @@ media: https://cli.masoko.net/uploads/iamb/media.gif
 logo: https://cli.masoko.net/uploads/iamb/logo.svg
 updated: '2026-07-21'
 repo_stars: 1344
-repo_stars_recent: 13
-repo_updated: "2026-11-28"
+repo_stars_recent: 12
+repo_updated: "2026-12-05"
 repo_created: "2021-08-25"
 repo_release: "v0.13.1"
 repo_release_date: "2026-10-21"

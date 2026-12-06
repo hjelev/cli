@@ -30,9 +30,9 @@ media: https://raw.githubusercontent.com/vostride/agent-qa/main/docs/assets/read
 logo: https://vostride.com/icon.png
 updated: '2026-11-01'
 repo_stars: 834
-repo_stars_recent: 15
+repo_stars_recent: 14
 repo_updated: "2026-12-05"
 repo_created: "2026-05-07"
-repo_release: "v0.3.13"
-repo_release_date: "2026-12-02"
+repo_release: "v0.3.14"
+repo_release_date: "2026-12-05"
 ---

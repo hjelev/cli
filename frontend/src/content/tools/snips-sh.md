@@ -40,7 +40,7 @@ logo: https://snips.sh/assets/img/logo.png
 updated: '2026-07-18'
 repo_stars: 1335
 repo_stars_recent: 5
-repo_updated: "2026-12-01"
+repo_updated: "2026-12-06"
 repo_created: "2023-01-21"
 repo_release: "v0.15.0"
 repo_release_date: "2026-10-25"

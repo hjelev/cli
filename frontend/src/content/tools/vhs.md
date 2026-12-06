@@ -34,8 +34,8 @@ tags:
 media: https://cli.masoko.net/uploads/vhs/media.gif
 logo: https://cli.masoko.net/uploads/vhs/logo.png
 updated: '2026-07-15'
-repo_stars: 21551
-repo_stars_recent: 188
+repo_stars: 21569
+repo_stars_recent: 197
 repo_updated: "2026-12-04"
 repo_created: "2022-07-19"
 repo_release: "v2.0.0"

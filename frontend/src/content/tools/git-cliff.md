@@ -71,8 +71,8 @@ logo: >-
   https://raw.githubusercontent.com/orhun/git-cliff/main/website/static/img/git-cliff-logo.png
 updated: '2026-11-15'
 repo_stars: 12456
-repo_stars_recent: 26
-repo_updated: "2026-11-28"
+repo_stars_recent: 25
+repo_updated: "2026-12-05"
 repo_created: "2021-05-30"
 repo_release: "v2.14.2"
 repo_release_date: "2026-09-18"

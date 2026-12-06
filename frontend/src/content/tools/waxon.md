@@ -35,8 +35,8 @@ tags:
 media: https://github.com/danfry1/waxon/raw/main/demo/recordings/full-tour.gif
 logo: https://github.com/danfry1/waxon/raw/main/assets/logo.png
 updated: '2026-10-30'
-repo_stars: 66
-repo_stars_recent: 0
+repo_stars: 67
+repo_stars_recent: 1
 repo_updated: "2026-12-01"
 repo_created: "2026-03-31"
 repo_release: "v1.14.3"

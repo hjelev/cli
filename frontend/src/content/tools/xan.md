@@ -46,7 +46,7 @@ tags:
 media: https://github.com/medialab/xan/raw/master/docs/img/grid/view.png
 logo: https://avatars.githubusercontent.com/u/534856?s=200&v=4
 updated: '2026-08-18'
-repo_stars: 4572
+repo_stars: 4573
 repo_stars_recent: 15
 repo_updated: "2026-12-02"
 repo_created: "2018-07-10"

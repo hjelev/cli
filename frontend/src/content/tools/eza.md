@@ -45,8 +45,8 @@ tags:
   - hacktoberfest
 logo: https://avatars.githubusercontent.com/u/141388427?v=4
 media: https://eza.rocks/demo.gif
-repo_stars: 24304
-repo_stars_recent: 319
+repo_stars: 24327
+repo_stars_recent: 335
 repo_updated: "2026-08-06"
 repo_created: "2023-07-28"
 repo_release: "v0.23.5"

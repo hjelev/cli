@@ -56,7 +56,7 @@ media: https://cli.masoko.net/uploads/nvitop/media.png
 logo: https://avatars.githubusercontent.com/u/16078332?v=4
 updated: '2026-11-07'
 repo_stars: 7278
-repo_stars_recent: 16
+repo_stars_recent: 14
 repo_updated: "2026-12-02"
 repo_created: "2021-01-25"
 repo_release: "v1.7.2"
