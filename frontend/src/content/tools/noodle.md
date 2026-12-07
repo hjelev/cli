@@ -32,7 +32,7 @@ media: >-
 logo: https://raw.githubusercontent.com/wilfredinni/noodle/main/assets/logo.png
 updated: '2026-07-09'
 repo_stars: 438
-repo_stars_recent: 31
+repo_stars_recent: 30
 repo_updated: "2026-12-04"
 repo_created: "2026-06-24"
 repo_release: "v1.0.2"

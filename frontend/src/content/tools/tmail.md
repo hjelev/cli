@@ -39,10 +39,10 @@ media: https://raw.githubusercontent.com/tuna4ll/tmail/refs/heads/main/docs/demo
 logo: https://avatars.githubusercontent.com/u/66411462?v=4
 updated: '2026-11-05'
 repo_stars: 75
-repo_stars_recent: 3
-repo_updated: "2026-12-05"
+repo_stars_recent: 2
+repo_updated: "2026-12-06"
 repo_created: "2026-09-24"
-repo_release: "v1.0.5"
-repo_release_date: "2026-11-16"
+repo_release: "v1.0.6"
+repo_release_date: "2026-12-06"
 comments: []
 ---

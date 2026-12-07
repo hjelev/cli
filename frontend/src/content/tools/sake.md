@@ -37,7 +37,7 @@ repo_stars: 754
 repo_stars_recent: 0
 repo_updated: "2026-12-06"
 repo_created: "2021-10-09"
-repo_release: "v0.16.0"
-repo_release_date: "2026-12-05"
+repo_release: "v0.18.0"
+repo_release_date: "2026-12-06"
 comments: []
 ---

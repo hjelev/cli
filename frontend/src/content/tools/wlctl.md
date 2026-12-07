@@ -35,8 +35,8 @@ tags:
 media: https://cli.masoko.net/uploads/wlctl/media.gif
 logo: https://cli.masoko.net/uploads/wlctl/logo.svg
 updated: '2026-07-18'
-repo_stars: 200
-repo_stars_recent: 8
+repo_stars: 202
+repo_stars_recent: 10
 repo_updated: "2026-12-02"
 repo_created: "2025-12-25"
 repo_release: "v0.1.10"

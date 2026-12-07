@@ -49,7 +49,7 @@ logo: https://raw.githubusercontent.com/amir20/dtop/main/docs/static/dtop-icon.s
 updated: '2026-10-20'
 repo_stars: 1512
 repo_stars_recent: 8
-repo_updated: "2026-12-01"
+repo_updated: "2026-12-07"
 repo_created: "2025-06-20"
 repo_release: "v0.11.4"
 repo_release_date: "2026-11-26"

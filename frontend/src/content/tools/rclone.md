@@ -66,9 +66,9 @@ tags:
   - webdav
 logo: https://rclone.org/img/rclone-32x32.png
 updated: '2026-09-05'
-repo_stars: 61574
-repo_stars_recent: 403
-repo_updated: "2026-12-04"
+repo_stars: 61594
+repo_stars_recent: 397
+repo_updated: "2026-12-07"
 repo_created: "2014-03-16"
 repo_release: "v1.76.0"
 repo_release_date: "2026-11-06"

@@ -26,8 +26,8 @@ media: >-
   https://raw.githubusercontent.com/dquigles/terminal_gameboy/main/media/terminal_gameboy.gif
 logo: https://avatars.githubusercontent.com/u/126037949?v=4
 updated: '2026-07-09'
-repo_stars: 83
-repo_stars_recent: 1
+repo_stars: 84
+repo_stars_recent: 2
 repo_updated: "2026-06-23"
 repo_created: "2026-01-04"
 ---

@@ -48,8 +48,8 @@ media: >-
   https://raw.githubusercontent.com/gnomeria/usbtree/main/docs/screenshots/demo.gif
 logo: https://cli.masoko.net/uploads/usbtree/logo.svg
 updated: '2026-11-07'
-repo_stars: 720
-repo_stars_recent: 7
+repo_stars: 719
+repo_stars_recent: 4
 repo_updated: "2026-12-01"
 repo_created: "2026-07-07"
 repo_release: "v0.1.4"

@@ -27,7 +27,7 @@ tags:
 media: https://github.com/jmacdonald/amp/raw/main/screenshot.png?raw=true
 logo: https://amp.rs/docs/images/logo.svg
 updated: '2026-07-11'
-repo_stars: 4144
+repo_stars: 4145
 repo_stars_recent: 0
 repo_updated: "2026-12-05"
 repo_created: "2015-02-01"

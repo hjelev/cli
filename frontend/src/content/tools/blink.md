@@ -39,9 +39,9 @@ tags:
 media: https://raw.githubusercontent.com/jart/blink/master/blink/blink-gcc.png
 logo: https://avatars.githubusercontent.com/u/49262?v=4
 updated: '2026-12-01'
-repo_stars: 7618
-repo_stars_recent: 3
-repo_updated: "2025-12-10"
+repo_stars: 7619
+repo_stars_recent: 4
+repo_updated: "2026-12-07"
 repo_created: "2022-11-03"
 repo_release: "1.1.0"
 repo_release_date: "2024-01-21"

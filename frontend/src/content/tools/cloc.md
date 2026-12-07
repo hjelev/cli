@@ -58,8 +58,8 @@ tags:
 media: https://cli.masoko.net/uploads/cloc/media.png
 logo: https://avatars.githubusercontent.com/u/1459933?v=4
 updated: '2026-07-15'
-repo_stars: 23709
-repo_stars_recent: 29
+repo_stars: 23708
+repo_stars_recent: 25
 repo_updated: "2026-12-05"
 repo_created: "2015-09-07"
 repo_release: "v2.12"

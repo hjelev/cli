@@ -52,9 +52,9 @@ tags:
 media: https://cli.masoko.net/uploads/tuimessenger/media.png
 logo: https://github.com/whyyor/tuimessenger/raw/main/assets/icon.svg
 updated: '2026-12-03'
-repo_stars: 192
-repo_stars_recent: 33
-repo_updated: "2026-12-04"
+repo_stars: 203
+repo_stars_recent: 44
+repo_updated: "2026-12-07"
 repo_created: "2026-11-07"
 repo_release: "v0.1.8"
 repo_release_date: "2026-12-03"

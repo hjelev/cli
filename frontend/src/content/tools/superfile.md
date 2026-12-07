@@ -52,8 +52,8 @@ tags:
 media: https://superfile.dev/_astro/demo.CvzVaHej_28nrJ.webp
 logo: https://superfile.dev/logo.svg
 updated: '2026-10-30'
-repo_stars: 24172
-repo_stars_recent: 56
+repo_stars: 24179
+repo_stars_recent: 62
 repo_updated: "2026-12-03"
 repo_created: "2024-03-19"
 repo_release: "v1.6.1"
