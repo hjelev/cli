@@ -10,22 +10,28 @@ description: |-
   4. Defmt logs viewer
   5. File logging (`.log` and `.csv`)
   6. Export plot to SVG
+  7. Rhai Scripting support
 
   and more....
 repository_url: https://github.com/Vaishnav-Sabari-Girish/ComChan
-website: https://blog.vaishnavs.is-a.dev/comchan/
+website: https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki
 author: Vaishnav-Sabari-Girish
 license: MIT
 language: Rust
 installation:
   - method: cargo
-    command: cargo install comchan --features ratty,ble
+    command: cargo install comchan --all-features
   - method: cargo
     command: cargo binstall comchan
   - method: aur
     command: paru -S comchan-bin
   - method: aur
     command: yay -S comchan-bin
+  - method: brew
+    command: >-
+      brew tap Vaishnav-Sabari-Girish/taps
+      https://codeberg.org/Vaishnav-Sabari-Girish/homebrew-taps &&  brew install
+      Vaishnav-Sabari-Girish/taps/comchan
 platforms:
   - Linux
   - macOS
@@ -37,6 +43,7 @@ tags:
   - embedded-systems
   - grindhouse
   - ratatui
+  - rhai
   - ratty
   - rtt
   - rust
