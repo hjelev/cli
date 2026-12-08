@@ -447,7 +447,7 @@ button[type='submit']:hover,
 	display: grid;
 	place-items: center;
 	height: 100%;
-	background: #f4f8f5;
+	background: #b4dcc4; /* light sage: white logos stay visible */
 	border-radius: 20px;
 	transition: scale 0.15s ease;
 }
