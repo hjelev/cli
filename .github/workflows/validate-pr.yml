@@ -32,3 +32,9 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: npx tsx scripts/validate-submission.ts
+
+      # Non-blocking: annotates the PR when a tool isn't in any alternative or
+      # collection (lib/guides.ts) so the maintainer can add it after merging.
+      - name: Check guide coverage
+        working-directory: frontend
+        run: npx tsx scripts/check-guide-coverage.ts

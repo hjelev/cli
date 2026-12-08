@@ -34,9 +34,31 @@ jobs:
         working-directory: frontend
         run: npm ci
 
+      # Rendered OG share cards, keyed by a hash of their content (see
+      # src/lib/og-image.ts). Each run saves a fresh cache under its own key
+      # and restores the newest one, so only changed tools get re-rendered.
+      - name: Restore OG image cache
+        uses: actions/cache/restore@v6
+        with:
+          path: frontend/.og-cache
+          key: og-cache-${{ github.run_id }}
+          restore-keys: og-cache-
+
       - name: Build
         working-directory: frontend
         run: npm run build
+
+      # Cache hits refresh mtime, so anything untouched by this build belongs
+      # to a removed tool or an old card version; drop it before saving.
+      - name: Prune OG image cache
+        working-directory: frontend
+        run: find .og-cache -name '*.png' -mmin +60 -delete 2>/dev/null || true
+
+      - name: Save OG image cache
+        uses: actions/cache/save@v6
+        with:
+          path: frontend/.og-cache
+          key: og-cache-${{ github.run_id }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

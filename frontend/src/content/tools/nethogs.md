@@ -1,6 +1,6 @@
 ---
 name: nethogs
-category: System Monitoring
+category: Networking
 short_description: >-
   NetHogs is a lightweight Linux console utility that monitors network bandwidth
   usage grouped by process rather than by protocol or subnet.
@@ -42,8 +42,8 @@ tags:
 media: https://raw.githubusercontent.com/raboof/nethogs/main/doc/screenshot.png
 logo: https://avatars.githubusercontent.com/u/131856?v=4
 updated: '2026-11-07'
-repo_stars: 3716
-repo_stars_recent: 2
+repo_stars: 3723
+repo_stars_recent: 7
 repo_updated: "2026-07-23"
 repo_created: "2013-10-27"
 repo_release: "v0.9.0"

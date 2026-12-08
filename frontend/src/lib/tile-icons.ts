@@ -4,7 +4,7 @@
 // fixed hues picked to read on both backgrounds. Rendered by TileIcon.astro.
 
 import type { SimpleIcon } from 'simple-icons';
-import { siDocker, siGnubash, siObsidian, siPostman, siSpotify, siThunderbird, siTmux, siVim, siWireshark } from 'simple-icons';
+import { siCurl, siDbeaver, siDocker, siGnubash, siLens, siObsidian, siPostman, siSpotify, siThunderbird, siTmux, siVim, siWireshark } from 'simple-icons';
 
 const RUST = '#f74c00';
 const AMBER = '#e0a83a';
@@ -151,6 +151,79 @@ export const COLLECTION_ICONS: Record<string, string> = {
 		<path d="M46 43V24a6 6 0 0 0-6-6H29" fill="none" stroke="${PURPLE}" stroke-width="4" stroke-linecap="round" />
 		<polyline points="34 12 28 18 34 24" fill="none" stroke="${PURPLE}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 		<circle cx="46" cy="49" r="5.5" fill="var(--bg-deep)" stroke="${GREEN}" stroke-width="3.5" />`,
+	// two-pane commander: file lists side by side, a highlighted row in each
+	'terminal-file-managers': `
+		<rect x="8" y="12" width="48" height="40" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<line x1="32" y1="12" x2="32" y2="52" stroke="var(--border)" stroke-width="2" />
+		<path d="M13 18a2 2 0 0 1 2-2h4l2 2.5h6a2 2 0 0 1 2 2V23H13z" fill="${AMBER}" />
+		<path d="M37 18a2 2 0 0 1 2-2h4l2 2.5h6a2 2 0 0 1 2 2V23H37z" fill="${AMBER}" />
+		<rect x="13" y="28" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<rect x="12" y="34" width="17" height="5" rx="1.5" fill="${BLUE}" />
+		<rect x="13" y="43" width="11" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<rect x="37" y="28" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<rect x="37" y="35" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<rect x="36" y="41" width="17" height="5" rx="1.5" fill="${GREEN}" />`,
+	// code brackets under a magnifying glass with a check mark
+	'code-analysis': `
+		<polyline points="16 18 8 28 16 38" fill="none" stroke="${BLUE}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+		<polyline points="34 18 42 28 34 38" fill="none" stroke="${BLUE}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+		<circle cx="36" cy="38" r="12" fill="var(--panel)" stroke="${AMBER}" stroke-width="4" />
+		<line x1="45" y1="47" x2="54" y2="56" stroke="${AMBER}" stroke-width="5" stroke-linecap="round" />
+		<polyline points="30 38 34.5 42.5 42 34" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />`,
+	// a gamepad with a d-pad and two buttons
+	'terminal-games': `
+		<path d="M18 20h28a12 12 0 0 1 12 12v4a10 10 0 0 1-18 6l-2-3H26l-2 3a10 10 0 0 1-18-6v-4a12 12 0 0 1 12-12z" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<rect x="16" y="28" width="4" height="12" rx="1" fill="${BLUE}" />
+		<rect x="12" y="32" width="12" height="4" rx="1" fill="${BLUE}" />
+		<circle cx="44" cy="30" r="3" fill="${RUST}" />
+		<circle cx="50" cy="36" r="3" fill="${GREEN}" />
+		<rect x="29" y="27" width="6" height="3" rx="1.5" fill="var(--fg-dim)" />`,
+	// a shield with a keyhole
+	'security-tools': `
+		<path d="M32 8l20 7v14c0 13-8.5 22-20 27C20.5 51 12 42 12 29V15z" fill="${GREEN}" />
+		<path d="M32 14l14 5v10c0 9.5-6 16.5-14 20.5C24 45.5 18 38.5 18 29V19z" fill="var(--panel)" />
+		<circle cx="32" cy="28" r="5" fill="${AMBER}" />
+		<path d="M29.5 31h5l1.5 10h-8z" fill="${AMBER}" />`,
+	// a prompt with a lightning bolt
+	'shell-power-ups': `
+		<rect x="8" y="12" width="48" height="40" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<polyline points="15 24 21 29 15 34" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+		<rect x="24" y="31" width="10" height="4" rx="2" fill="var(--fg-dim)" />
+		<path d="M44 16l-9 18h7l-3 14 11-20h-7l4-12z" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="1.5" stroke-linejoin="round" />`,
+	// a terminal window with a record dot and a camera shutter
+	'terminal-recording': `
+		<rect x="8" y="12" width="40" height="32" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<line x1="8" y1="22" x2="48" y2="22" stroke="var(--border)" stroke-width="2" />
+		<circle cx="14" cy="17" r="2.4" fill="${RUST}" />
+		<polyline points="14 28 19 32 14 36" fill="none" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+		<rect x="22" y="33" width="12" height="3.5" rx="1.75" fill="var(--fg-dim)" />
+		<circle cx="46" cy="44" r="11" fill="${RUST}" stroke="var(--bg-deep)" stroke-width="2.5" />
+		<circle cx="46" cy="44" r="4.5" fill="var(--bg-deep)" />`,
+	// a chip with a chat bubble
+	'local-llms': `
+		<rect x="12" y="16" width="30" height="30" rx="4" fill="${PURPLE}" />
+		<path d="M18 12v4M27 12v4M36 12v4M18 46v4M27 46v4M36 46v4M8 22h4M8 31h4M8 40h4" stroke="var(--fg-dim)" stroke-width="2.5" stroke-linecap="round" />
+		<rect x="19" y="23" width="16" height="16" rx="2" fill="var(--panel)" />
+		<path d="M38 30h16a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-6l-6 5v-5h-4a4 4 0 0 1-4-4V34a4 4 0 0 1 4-4z" fill="${TEAL}" stroke="var(--bg-deep)" stroke-width="2" />
+		<circle cx="41" cy="39" r="1.8" fill="var(--bg-deep)" />
+		<circle cx="46" cy="39" r="1.8" fill="var(--bg-deep)" />
+		<circle cx="51" cy="39" r="1.8" fill="var(--bg-deep)" />`,
+	// a cloud with sync arrows above a drive
+	'backup-sync': `
+		<path d="M20 30a10 10 0 0 1 1-20 13 13 0 0 1 24 3 8.5 8.5 0 0 1-1 17z" fill="${BLUE}" />
+		<path d="M27 19a6 6 0 0 1 10 0" fill="none" stroke="var(--bg-deep)" stroke-width="2.5" stroke-linecap="round" />
+		<polyline points="37 15 37 19 33 19" fill="none" stroke="var(--bg-deep)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+		<line x1="32" y1="30" x2="32" y2="38" stroke="var(--fg-dim)" stroke-width="3" stroke-dasharray="2 3" />
+		<rect x="10" y="38" width="44" height="16" rx="4" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<circle cx="46" cy="46" r="2.5" fill="${GREEN}" />
+		<rect x="16" y="44.5" width="18" height="3" rx="1.5" fill="var(--fg-dim)" />`,
+	// stacked runtime boxes and a wrench
+	'dev-environment': `
+		<rect x="10" y="38" width="30" height="14" rx="3" fill="${GREEN}" />
+		<rect x="14" y="24" width="30" height="14" rx="3" fill="${BLUE}" stroke="var(--bg-deep)" stroke-width="2" />
+		<rect x="18" y="10" width="30" height="14" rx="3" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2" />
+		<rect x="22" y="15.5" width="10" height="3" rx="1.5" fill="var(--bg-deep)" />
+		<path d="M50 30a6 6 0 0 0-7.5 7.5L33 47l4 4 9.5-9.5A6 6 0 0 0 54 34l-3.5 3.5-3-1-1-3z" fill="var(--fg-dim)" stroke="var(--bg-deep)" stroke-width="1.5" stroke-linejoin="round" />`,
 };
 
 // Keyed by slugified category name (see CATEGORIES in lib/schema.ts).
@@ -161,24 +234,6 @@ export const CATEGORY_ICONS: Record<string, string> = {
 		<rect x="16" y="17" width="32" height="22" rx="2" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
 		<rect x="20" y="22" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
 		<path d="M8 29a3 3 0 0 1 3-3h42a3 3 0 0 1 3 3l-2 18a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z" fill="${AMBER}" />`,
-	// an ls listing: colored entry markers and names
-	'directory-listing': `
-		<rect x="11" y="12" width="8" height="8" rx="2" fill="${BLUE}" />
-		<rect x="23" y="13.5" width="28" height="5" rx="2.5" fill="var(--fg)" />
-		<rect x="11" y="23" width="8" height="8" rx="2" fill="${BLUE}" />
-		<rect x="23" y="24.5" width="20" height="5" rx="2.5" fill="var(--fg-dim)" />
-		<rect x="11" y="34" width="8" height="8" rx="2" fill="${GREEN}" />
-		<rect x="23" y="35.5" width="30" height="5" rx="2.5" fill="var(--fg-dim)" />
-		<rect x="11" y="45" width="8" height="8" rx="2" fill="${RUST}" />
-		<rect x="23" y="46.5" width="16" height="5" rx="2.5" fill="var(--fg-dim)" />`,
-	// donut chart of used space
-	'disk-usage': `
-		<circle cx="32" cy="32" r="17" fill="none" stroke="var(--border)" stroke-width="10" />
-		<g transform="rotate(-90 32 32)" fill="none" stroke-width="10">
-			<circle cx="32" cy="32" r="17" pathLength="100" stroke="${RUST}" stroke-dasharray="38 62" />
-			<circle cx="32" cy="32" r="17" pathLength="100" stroke="${AMBER}" stroke-dasharray="24 76" stroke-dashoffset="-40" />
-			<circle cx="32" cy="32" r="17" pathLength="100" stroke="${BLUE}" stroke-dasharray="18 82" stroke-dashoffset="-66" />
-		</g>`,
 	// split terminal panes, tmux style
 	'shell-terminal': `
 		<rect x="8" y="10" width="48" height="44" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
@@ -377,6 +432,9 @@ export const ALTERNATIVE_BRANDS: Record<string, SimpleIcon> = {
 	'obsidian': siObsidian,
 	'wireshark': siWireshark,
 	'thunderbird': siThunderbird,
+	'curl': siCurl,
+	'dbeaver': siDbeaver,
+	'lens': siLens,
 };
 
 export const ALTERNATIVE_ICONS: Record<string, string> = {
@@ -524,4 +582,54 @@ export const ALTERNATIVE_ICONS: Record<string, string> = {
 		<line x1="50" y1="13" x2="50" y2="43" stroke="${AMBER}" stroke-width="4" stroke-linecap="round" />
 		<polyline points="44 38 50 44 56 38" fill="none" stroke="${AMBER}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
 		<rect x="44" y="49" width="12" height="4" rx="2" fill="${AMBER}" />`,
+	// a page of highlighted code being printed to the screen
+	'cat': `
+		<rect x="10" y="10" width="44" height="44" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<path d="M16 18h4M16 25h4M16 32h4M16 39h4M16 46h4" stroke="var(--fg-dim)" stroke-opacity="0.6" stroke-width="2.5" stroke-linecap="round" />
+		<path d="M25 18h8" stroke="${PURPLE}" stroke-width="3" stroke-linecap="round" />
+		<path d="M36 18h12" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
+		<path d="M29 25h10" stroke="${BLUE}" stroke-width="3" stroke-linecap="round" />
+		<path d="M29 32h6" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
+		<path d="M38 32h8" stroke="${AMBER}" stroke-width="3" stroke-linecap="round" />
+		<path d="M29 39h14" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" />
+		<path d="M25 46h10" stroke="${RUST}" stroke-width="3" stroke-linecap="round" />`,
+	// a grid of hex bytes with one selected
+	'hexdump': `
+		<rect x="8" y="12" width="48" height="40" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<path d="M14 21h6M14 31h6M14 41h6" stroke="var(--fg-dim)" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round" />
+		<path d="M25 21h5M34 21h5M43 21h5M25 31h5M43 31h5M25 41h5M34 41h5M43 41h5" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
+		<rect x="32" y="27" width="9" height="8" rx="2" fill="${AMBER}" />
+		<path d="M25 21h5" stroke="${BLUE}" stroke-width="3" stroke-linecap="round" />
+		<path d="M43 41h5" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" />`,
+	// a checklist of recipes with a play button
+	'make': `
+		<rect x="10" y="10" width="34" height="44" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<polyline points="15 20 18 23 23 17" fill="none" stroke="${GREEN}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+		<rect x="26" y="18.5" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<polyline points="15 31 18 34 23 28" fill="none" stroke="${GREEN}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+		<rect x="26" y="29.5" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<circle cx="19" cy="42" r="3" fill="none" stroke="var(--fg-dim)" stroke-width="2" />
+		<rect x="26" y="40.5" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<circle cx="46" cy="44" r="11" fill="${RUST}" stroke="var(--bg-deep)" stroke-width="2.5" />
+		<path d="M43 38.5v11l9-5.5z" fill="var(--bg-deep)" />`,
+	// a radar sweep with discovered hosts
+	'nmap': `
+		<circle cx="32" cy="32" r="22" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<circle cx="32" cy="32" r="14" fill="none" stroke="var(--border)" stroke-width="2" />
+		<circle cx="32" cy="32" r="6" fill="none" stroke="var(--border)" stroke-width="2" />
+		<path d="M32 32L32 10A22 22 0 0 1 51 21z" fill="${GREEN}" fill-opacity="0.35" />
+		<line x1="32" y1="32" x2="51" y2="21" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" />
+		<circle cx="42" cy="17" r="3" fill="${AMBER}" />
+		<circle cx="20" cy="40" r="3" fill="${BLUE}" />
+		<circle cx="44" cy="42" r="3" fill="${RUST}" />`,
+	// a cheatsheet card with a lightbulb
+	'man': `
+		<rect x="10" y="10" width="36" height="44" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<rect x="16" y="17" width="16" height="4" rx="2" fill="${BLUE}" />
+		<polyline points="16 28 19 30.5 16 33" fill="none" stroke="${GREEN}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+		<rect x="22" y="29" width="16" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<polyline points="16 38 19 40.5 16 43" fill="none" stroke="${GREEN}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+		<rect x="22" y="39" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<circle cx="47" cy="40" r="9" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2.5" />
+		<rect x="43.5" y="48" width="7" height="6" rx="1.5" fill="var(--fg-dim)" stroke="var(--bg-deep)" stroke-width="1.5" />`,
 };

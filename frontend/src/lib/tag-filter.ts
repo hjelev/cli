@@ -26,6 +26,8 @@ function isFuzzyMatch(a: string, b: string): boolean {
 	const minLen = Math.min(a.length, b.length);
 	if (minLen < 4) return false;
 	const threshold = minLen <= 6 ? 1 : 2;
+	// Edit distance is at least the length difference, so skip the DP table.
+	if (Math.abs(a.length - b.length) > threshold) return false;
 	return levenshtein(a, b) <= threshold;
 }
 
@@ -38,13 +40,30 @@ export function getReservedSlugs(tools: CollectionEntry<'tools'>[]): Set<string>
 	return slugs;
 }
 
+// Every page that lists tags asks this for every tag, so memoize per reserved
+// set. Pages build their own Set, so key on its contents (the sets are tiny),
+// not its identity.
+const redundantCache = new Map<string, Map<string, boolean>>();
+
 export function isRedundantTag(tag: string, reservedSlugs: Set<string>): boolean {
+	const setKey = [...reservedSlugs].join('\0');
+	let cache = redundantCache.get(setKey);
+	if (!cache) redundantCache.set(setKey, (cache = new Map()));
+	const cached = cache.get(tag);
+	if (cached !== undefined) return cached;
+
 	const tagSlug = slugify(tag);
-	if (reservedSlugs.has(tagSlug)) return true;
-	for (const reserved of reservedSlugs) {
-		if (isFuzzyMatch(tagSlug, reserved)) return true;
+	let result = reservedSlugs.has(tagSlug);
+	if (!result) {
+		for (const reserved of reservedSlugs) {
+			if (isFuzzyMatch(tagSlug, reserved)) {
+				result = true;
+				break;
+			}
+		}
 	}
-	return false;
+	cache.set(tag, result);
+	return result;
 }
 
 export function filterDisplayTags(tags: string[], reservedSlugs: Set<string>): string[] {

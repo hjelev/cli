@@ -1,6 +1,6 @@
 ---
 name: yt-dlp
-category: Music & Audio
+category: Media & Entertainment
 short_description: A feature-rich command-line audio/video downloader
 description: >-
   yt-dlp is a feature-rich, heavily updated command-line video download utility
@@ -58,10 +58,10 @@ tags:
   - yt-dlp
 logo: https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/.github/banner.svg
 updated: '2026-11-15'
-repo_stars: 208243
-repo_stars_recent: 137
-repo_updated: "2026-11-15"
+repo_stars: 213569
+repo_stars_recent: 3445
+repo_updated: "2026-12-06"
 repo_created: "2020-10-26"
-repo_release: "2026.10.26"
-repo_release_date: "2026-10-26"
+repo_release: "2026.12.06"
+repo_release_date: "2026-12-06"
 ---

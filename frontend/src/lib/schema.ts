@@ -5,8 +5,6 @@ import { z } from 'zod';
 // `astro:content` itself is server-only and breaks the browser bundle.
 export const CATEGORIES = [
 	'File Management',
-	'Directory Listing',
-	'Disk Usage',
 	'Shell & Terminal',
 	'Search',
 	'System Monitoring',

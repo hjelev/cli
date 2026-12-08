@@ -1,6 +1,6 @@
 ---
 name: nls
-category: Directory Listing
+category: File Management
 short_description: A modern ls with useful tables
 description: >-
   A fast, cross-platform file listing tool that feels familiar in scripts and

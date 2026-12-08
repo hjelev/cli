@@ -38,10 +38,10 @@ tags:
 media: https://cleecode.marunja.com/assets/demo.gif
 logo: https://cleecode.marunja.com/icon-180.png
 updated: '2026-09-05'
-repo_stars: 91
-repo_stars_recent: 1
-repo_updated: "2026-11-09"
+repo_stars: 93
+repo_stars_recent: 2
+repo_updated: "2026-11-30"
 repo_created: "2026-07-31"
-repo_release: "v0.30.1"
-repo_release_date: "2026-10-29"
+repo_release: "v0.30.2"
+repo_release_date: "2026-11-19"
 ---

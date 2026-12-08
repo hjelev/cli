@@ -1,6 +1,6 @@
 ---
 name: nat
-category: Directory Listing
+category: File Management
 short_description: ls alternative with useful info and a splash of color 🎨
 description: >-
   Why Natls?
@@ -52,7 +52,7 @@ tags:
 media: https://github.com/willdoescode/nat/raw/main/assets/example.png
 logo: https://cli.masoko.net/uploads/nat/logo.svg
 updated: '2026-07-18'
-repo_stars: 1265
+repo_stars: 1264
 repo_stars_recent: 0
 repo_updated: "2021-05-28"
 repo_created: "2020-10-22"

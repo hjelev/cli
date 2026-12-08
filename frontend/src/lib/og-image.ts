@@ -1,4 +1,6 @@
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
+import path from 'node:path';
 import { createRequire } from 'node:module';
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
@@ -76,8 +78,47 @@ export interface OgCard {
 	meta: string;
 }
 
-// The embedded font only covers Latin; drop emoji so they don't render as tofu.
+// Rendering is ~140ms per card and there's one per tool, so finished PNGs are
+// kept in a content-addressed cache (restored between CI runs by deploy.yml).
+// The key covers this file's source and the renderer versions, so changing the
+// card design or upgrading satori/resvg invalidates it automatically.
+const CACHE_DIR = path.resolve('.og-cache');
+const RENDERER_ID = (() => {
+	const read = (p: string) => {
+		try {
+			return fs.readFileSync(p, 'utf8');
+		} catch {
+			return String(Math.random()); // unknown → never reuse
+		}
+	};
+	const version = (pkg: string) => read(require.resolve(`${pkg}/package.json`)).match(/"version":\s*"([^"]+)"/)?.[1];
+	return [read(path.resolve('src/lib/og-image.ts')), version('satori'), version('@resvg/resvg-js')].join('\0');
+})();
+
 export async function renderOgImage(card: OgCard): Promise<Buffer> {
+	const key = createHash('sha256').update(RENDERER_ID).update(JSON.stringify(card)).digest('hex');
+	const file = path.join(CACHE_DIR, `${key}.png`);
+	try {
+		const cached = fs.readFileSync(file);
+		// Refresh mtime so deploy.yml's prune step keeps entries still in use.
+		const now = new Date();
+		fs.utimesSync(file, now, now);
+		return cached;
+	} catch {
+		// cache miss
+	}
+	const png = await renderCard(card);
+	try {
+		fs.mkdirSync(CACHE_DIR, { recursive: true });
+		fs.writeFileSync(file, png);
+	} catch {
+		// cache is best-effort
+	}
+	return png;
+}
+
+// The embedded font only covers Latin; drop emoji so they don't render as tofu.
+async function renderCard(card: OgCard): Promise<Buffer> {
 	const title = truncate(stripEmoji(card.title), 40);
 	const titleSize = title.length > 26 ? 64 : title.length > 14 ? 84 : 104;
 	const tags = card.tags.slice(0, 5).map((tag) => `#${tag.toLowerCase().replace(/\s+/g, '-')}`).join(' ');

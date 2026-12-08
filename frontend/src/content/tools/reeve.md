@@ -1,6 +1,6 @@
 ---
 name: reeve
-category: DevOps & Cloud
+category: Development Tools
 short_description: A TUI based local web development stack for macOS and Linux.
 description: >-
   Provisions and manages a local web stack from one CLI and TUI: Caddy, Apache
@@ -48,10 +48,10 @@ tags:
 media: https://raw.githubusercontent.com/yetidevworks/reeve/main/screenshot.png
 logo: https://avatars.githubusercontent.com/u/220336074?v=4
 updated: '2026-08-21'
-repo_stars: 103
-repo_stars_recent: 8
-repo_updated: "2026-11-13"
+repo_stars: 107
+repo_stars_recent: 3
+repo_updated: "2026-12-06"
 repo_created: "2026-06-15"
-repo_release: "v1.1.4"
-repo_release_date: "2026-11-13"
+repo_release: "v1.1.6"
+repo_release_date: "2026-12-06"
 ---

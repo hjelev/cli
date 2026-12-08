@@ -9,7 +9,7 @@ description: >-
   compares their answers, and shows the propagation of your record on a world
   map.
 repository_url: https://github.com/514-labs/dnsglobe
-author: Tim Delisle
+author: Nicolas Joseph
 license: MIT
 language: Rust
 installation:
@@ -35,10 +35,10 @@ tags:
 media: https://raw.githubusercontent.com/514-labs/dnsglobe/main/demo/demo.gif
 logo: https://avatars.githubusercontent.com/u/140028474?s=200&v=4
 updated: '2026-07-07'
-repo_stars: 1598
-repo_stars_recent: 229
-repo_updated: "2026-09-10"
+repo_stars: 1710
+repo_stars_recent: 39
+repo_updated: "2026-11-29"
 repo_created: "2026-07-05"
-repo_release: "v0.5.0"
-repo_release_date: "2026-08-07"
+repo_release: "v0.5.1"
+repo_release_date: "2026-11-29"
 ---

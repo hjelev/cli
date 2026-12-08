@@ -13,6 +13,15 @@ interface Props {
 const { kind, slug, size = 64 } = Astro.props;
 const icons = { collection: COLLECTION_ICONS, alternative: ALTERNATIVE_ICONS, category: CATEGORY_ICONS }[kind];
 const brand = kind === 'alternative' ? ALTERNATIVE_BRANDS[slug] : undefined;
+// Dark logos (curl's navy, DBeaver's brown) vanish on the dark theme, so they
+// take the foreground color there via --tile-dark-logo (see global.css).
+const darkLogo = brand ? luminance(brand.hex) < 0.3 : false;
+const brandFill = brand ? (darkLogo ? `var(--tile-dark-logo, #${brand.hex})` : `#${brand.hex}`) : undefined;
+
+function luminance(hex: string): number {
+	const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16));
+	return (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+}
 ---
 
 {
@@ -25,7 +34,7 @@ const brand = kind === 'alternative' ? ALTERNATIVE_BRANDS[slug] : undefined;
 				width="36"
 				height="36"
 				viewBox="0 0 24 24"
-				fill={`#${brand.hex}`}
+				fill={brandFill}
 				stroke={isNearBlack(brand.hex) ? 'var(--fg-dim)' : 'none'}
 				stroke-width={isNearBlack(brand.hex) ? '0.5' : '0'}
 			>

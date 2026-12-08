@@ -46,11 +46,11 @@ tags:
 media: https://cli.masoko.net/uploads/bat/media.png
 logo: https://cli.masoko.net/uploads/bat/logo.png
 updated: '2026-07-11'
-repo_stars: 61279
-repo_stars_recent: 258
-repo_updated: "2026-11-16"
+repo_stars: 61870
+repo_stars_recent: 493
+repo_updated: "2026-12-06"
 repo_created: "2018-04-21"
-repo_release: "v0.26.1"
-repo_release_date: "2025-12-02"
+repo_release: "v0.27.0"
+repo_release_date: "2026-11-28"
 comments: []
 ---

@@ -1,7 +1,7 @@
 ---
 updated: '2026-07-02'
 name: eza
-category: Directory Listing
+category: File Management
 short_description: A modern, maintained replacement for ls.
 description: |
   eza is a modern replacement for ls, written in Rust. It adds colors for
@@ -45,8 +45,8 @@ tags:
   - hacktoberfest
 logo: https://avatars.githubusercontent.com/u/141388427?v=4
 media: https://eza.rocks/demo.gif
-repo_stars: 23925
-repo_stars_recent: 187
+repo_stars: 24349
+repo_stars_recent: 340
 repo_updated: "2026-08-06"
 repo_created: "2023-07-28"
 repo_release: "v0.23.5"

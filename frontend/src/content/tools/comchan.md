@@ -52,13 +52,12 @@ tags:
   - tui
 media: https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki/videos/normal.gif
 logo: https://cli.masoko.net/uploads/comchan/logo.png
-updated: '2026-12-08'
-comments: []
-repo_stars: 178
-repo_stars_recent: 1
-repo_updated: '2026-11-16'
-repo_created: '2025-06-28'
-repo_release: v0.15.0
-repo_release_date: '2026-08-26'
+updated: '2026-07-21'
+repo_stars: 180
+repo_stars_recent: 2
+repo_updated: "2026-12-07"
+repo_created: "2025-06-28"
+repo_release: "v0.15.0"
+repo_release_date: "2026-08-26"
 repo_badge: true
 ---

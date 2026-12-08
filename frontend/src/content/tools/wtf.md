@@ -1,6 +1,6 @@
 ---
 name: wtf
-category: Notes & Documents
+category: Productivity
 short_description: The personal information dashboard for your terminal
 description: >-
   WTF (or wtfutil) is a highly customizable terminal-based user interface (TUI)
@@ -46,10 +46,10 @@ tags:
 media: https://raw.githubusercontent.com/wtfutil/wtf/trunk/images/screenshot.jpg
 logo: https://github.com/wtfutil/wtf/raw/trunk/images/logo_transparent.png?raw=true
 updated: '2026-11-07'
-repo_stars: 17152
-repo_stars_recent: 9
-repo_updated: "2026-11-14"
+repo_stars: 17158
+repo_stars_recent: 4
+repo_updated: "2026-12-03"
 repo_created: "2018-03-29"
-repo_release: "v0.51.0"
-repo_release_date: "2026-09-29"
+repo_release: "v0.51.1"
+repo_release_date: "2026-11-28"
 ---

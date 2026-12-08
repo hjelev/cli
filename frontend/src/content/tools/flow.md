@@ -50,10 +50,10 @@ tags:
 media: https://github.com/programmersd21/flow/raw/main/assets/demo.gif
 logo: https://cli.masoko.net/uploads/flow/logo.png
 updated: '2026-07-15'
-repo_stars: 464
-repo_stars_recent: 4
-repo_updated: "2026-10-18"
+repo_stars: 552
+repo_stars_recent: 88
+repo_updated: "2026-12-06"
 repo_created: "2026-07-04"
-repo_release: "v0.3.5"
-repo_release_date: "2026-10-18"
+repo_release: "v0.4.4"
+repo_release_date: "2026-12-06"
 ---

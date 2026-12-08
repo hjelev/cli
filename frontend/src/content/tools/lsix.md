@@ -1,6 +1,6 @@
 ---
 name: lsix
-category: Directory Listing
+category: File Management
 short_description: Like "ls", but for images. Shows thumbnails in terminal using sixel graphics.
 description: >-
   lsix is a terminal command-line tool that displays six-pixel thumbnails of
@@ -47,7 +47,7 @@ media: >-
   https://raw.githubusercontent.com/hackerb9/lsix/master/README.md.d/example1.png
 logo: https://avatars.githubusercontent.com/u/10174223?v=4
 updated: '2026-11-01'
-repo_stars: 4176
+repo_stars: 4174
 repo_stars_recent: 0
 repo_updated: "2024-06-20"
 repo_created: "2017-06-06"

@@ -55,11 +55,11 @@ tags:
 media: https://cli.masoko.net/uploads/age/media.gif
 logo: https://cli.masoko.net/uploads/age/logo.png
 updated: '2026-07-08'
-repo_stars: 24336
-repo_stars_recent: 168
-repo_updated: "2026-08-29"
+repo_stars: 24821
+repo_stars_recent: 381
+repo_updated: "2026-12-01"
 repo_created: "2019-05-18"
-repo_release: "v1.3.2"
-repo_release_date: "2026-08-29"
+repo_release: "v1.4.0"
+repo_release_date: "2026-12-01"
 comments: []
 ---

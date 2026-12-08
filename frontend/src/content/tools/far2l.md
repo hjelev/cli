@@ -38,9 +38,9 @@ media: >-
   https://raw.githubusercontent.com/elfmz/far2l/master/far2l/DE/screenshots/far2l.png
 logo: https://avatars.githubusercontent.com/u/20957349?v=4
 updated: '2026-07-13'
-repo_stars: 2240
-repo_stars_recent: 10
-repo_updated: "2026-10-27"
+repo_stars: 2250
+repo_stars_recent: 5
+repo_updated: "2026-11-29"
 repo_created: "2016-08-10"
 repo_release: "v_2.9.1"
 repo_release_date: "2026-10-07"
