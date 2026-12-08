@@ -70,7 +70,7 @@ logo: https://miller.readthedocs.io/en/6.23.0/images/favicon.png
 updated: '2026-11-28'
 repo_stars: 10074
 repo_stars_recent: 4
-repo_updated: "2026-12-06"
+repo_updated: "2026-12-08"
 repo_created: "2015-05-03"
 repo_release: "v6.24.0"
 repo_release_date: "2026-12-06"

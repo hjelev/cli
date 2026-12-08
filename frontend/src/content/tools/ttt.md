@@ -50,8 +50,8 @@ tags:
   - text
 media: https://github.com/eugenioenko/ttt/raw/main/docs-web/public/demo/demo.gif
 logo: https://tttedit.dev/_astro/logo.9JdCUVB0.svg
-repo_stars: 1253
-repo_stars_recent: 85
+repo_stars: 1254
+repo_stars_recent: 86
 repo_updated: "2026-12-08"
 repo_created: "2026-01-16"
 repo_release: "v1.14.0"
