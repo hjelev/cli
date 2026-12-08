@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-369-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-370-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**369 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**370 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (40) · [Shell & Terminal](#shell--terminal) (25) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (26) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (6) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (19) · [Databases & SQL](#databases--sql) (6) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (15) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (8)
+[File Management](#file-management) (40) · [Shell & Terminal](#shell--terminal) (25) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (27) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (6) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (19) · [Databases & SQL](#databases--sql) (6) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (15) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (8)
 
 ### File Management
 
@@ -275,6 +275,7 @@
 | [doggo](https://doggo.mrkaran.dev/) | 🐶 Command-line DNS Client for Humans. Written in Golang | Go | 4.6k (+16) | [Repo](https://github.com/mr-karan/doggo), [Website](https://doggo.mrkaran.dev/) |
 | [flow](https://github.com/programmersd21/flow) | 🌊 see your network breathe | Go | 567 (+102) | [Repo](https://github.com/programmersd21/flow) |
 | [gping](https://github.com/orf/gping) | Ping, but with a graph | Rust | 12.8k (+10) | [Repo](https://github.com/orf/gping) |
+| [httpstat](https://github.com/reorx/httpstat) | curl statistics made simple | Python | – | [Repo](https://github.com/reorx/httpstat) |
 | [impala](https://github.com/pythops/impala) | 🛜 TUI for managing wifi on Linux | Rust | 2.9k (+9) | [Repo](https://github.com/pythops/impala) |
 | [kyanos](https://kyanos.io) | Kyanos is a networking analysis tool using eBPF. It can visualize the time packets spend in the… | C | 5.1k (+4) | [Repo](https://github.com/hengyoush/kyanos), [Website](https://kyanos.io) |
 | [lsoff](https://github.com/yutat23/lsoff) | CLI / TUI that lists listening TCP/UDP ports | Go | 285 (+3) | [Repo](https://github.com/yutat23/lsoff) |
