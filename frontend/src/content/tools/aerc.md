@@ -1,6 +1,6 @@
 ---
 name: aerc
-category: Email & Messaging
+category: Email, Chat & Feeds
 short_description: aerc is an email client for your terminal.
 description: >-
   A modern, TUI-based terminal email client featuring a tabbed interface,
@@ -35,7 +35,7 @@ platforms:
 tags:
   - email
   - tui
-  - IMAP
+  - imap
   - html
 media: https://aerc-mail.org/aerc-intro.webm
 logo: https://cli.masoko.net/uploads/aerc/logo.svg

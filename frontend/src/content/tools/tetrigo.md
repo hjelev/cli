@@ -1,6 +1,6 @@
 ---
 name: tetrigo
-category: Games & Fun
+category: Fun & Eye Candy
 short_description: Play Tetris in your terminal.
 description: >-
   tetrigo is a fully-featured, Go-based implementation of Tetris designed to
@@ -27,8 +27,6 @@ tags:
   - bubbletea
   - cli
   - go
-  - golang
-  - hacktoberfest
   - tetris
   - tui
 media: >-

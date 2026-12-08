@@ -33,7 +33,7 @@ platforms:
   - Windows
 tags:
   - text-editor
-  - IDE
+  - ide
   - editor
   - terminal-based
 media: https://raw.githubusercontent.com/sinelaw/fresh/master/docs/fresh-demo2.gif

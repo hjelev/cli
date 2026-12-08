@@ -1,7 +1,7 @@
 ---
 updated: '2026-07-02'
 name: ascii patrol
-category: Games & Fun
+category: Fun & Eye Candy
 short_description: >-
   Ascii Patrol is an ASCII game project. It was mainly inspired by "Moon
   Patrol", Msokalski favorite arcade game at the times he was a child.

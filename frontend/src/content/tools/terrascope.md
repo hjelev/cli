@@ -1,6 +1,6 @@
 ---
 name: Terrascope
-category: Media & Entertainment
+category: Fun & Eye Candy
 short_description: >-
   Braille-rendered terminal world map with live weather, aircraft, earthquakes,
   and day/night layers.

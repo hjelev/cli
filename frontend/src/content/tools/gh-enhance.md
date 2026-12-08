@@ -27,7 +27,7 @@ tags:
   - github
   - github-actions
   - cli
-  - golang
+  - go
   - bubbletea
 media: https://github.com/dlvhdr/gh-enhance/raw/main/tapes/demo.gif
 logo: https://avatars.githubusercontent.com/u/6196971?v=4

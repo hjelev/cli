@@ -46,7 +46,7 @@ tags:
   - cloc
   - code
   - complexity
-  - golang
+  - go
   - linux
   - macos
   - scc

@@ -34,8 +34,6 @@ tags:
   - herdr-plugins
   - rust
   - rust-cli
-  - rust-lang
-  - rustlang
   - terminal
   - tui
 media: https://github.com/rsdlt/levi/raw/main/docs/demo.gif

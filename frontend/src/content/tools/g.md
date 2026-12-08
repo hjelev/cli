@@ -34,7 +34,7 @@ tags:
   - cli
   - command-line-tool
   - ls
-  - golang
+  - go
   - utility
   - darwin
   - linux-shell

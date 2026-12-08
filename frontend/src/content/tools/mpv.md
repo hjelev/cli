@@ -1,6 +1,6 @@
 ---
 name: mpv
-category: Media & Entertainment
+category: Video & Images
 short_description: 🎥 Command line media player
 description: >-
   mpv is a free (as in freedom) media player for the command line. It supports a

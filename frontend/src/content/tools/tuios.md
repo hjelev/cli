@@ -48,7 +48,6 @@ tags:
   - coding-agents
   - developer-tools
   - go
-  - golang
   - multiplexer
   - omarchy
   - ssh

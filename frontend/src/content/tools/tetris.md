@@ -1,6 +1,6 @@
 ---
 name: tetris
-category: Games & Fun
+category: Fun & Eye Candy
 short_description: A terminal interface for Tetris
 description: >-
   samtay/tetris is a slick, terminal-based implementation of Tetris built

@@ -36,8 +36,6 @@ platforms:
   - Windows
 tags:
   - dashboard
-  - hacktoberfest
-  - k8s
   - kubernetes
   - monitoring
   - rust

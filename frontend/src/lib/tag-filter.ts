@@ -2,6 +2,7 @@ import type { CollectionEntry } from 'astro:content';
 import { CATEGORIES } from './schema';
 import { slugify } from './slug';
 import { MIN_INDEXABLE_LISTINGS } from './config';
+import { NOISE_TAGS } from './tag-noise';
 
 // Standard Levenshtein edit distance (DP table).
 function levenshtein(a: string, b: string): number {
@@ -53,7 +54,7 @@ export function isRedundantTag(tag: string, reservedSlugs: Set<string>): boolean
 	if (cached !== undefined) return cached;
 
 	const tagSlug = slugify(tag);
-	let result = reservedSlugs.has(tagSlug);
+	let result = NOISE_TAGS.has(tagSlug) || reservedSlugs.has(tagSlug);
 	if (!result) {
 		for (const reserved of reservedSlugs) {
 			if (isFuzzyMatch(tagSlug, reserved)) {

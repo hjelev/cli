@@ -1,6 +1,6 @@
 ---
 name: ffsend
-category: Utilities & Other
+category: File Management
 short_description: >-
   📬 Easily and securely share files from the command line. A fully featured
   Firefox Send client.
@@ -43,7 +43,6 @@ tags:
   - file-sharing
   - file-upload
   - firefox-send
-  - hacktoberfest
   - rust
 media: https://cli.masoko.net/uploads/ffsend/media.svg
 logo: https://avatars.githubusercontent.com/u/856222?v=4

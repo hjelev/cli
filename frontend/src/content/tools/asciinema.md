@@ -40,7 +40,7 @@ tags:
   - asciinema
   - cli
   - recording
-  - rustlang
+  - rust
   - streaming
   - terminal
 media: https://asciinema.org/a/756853

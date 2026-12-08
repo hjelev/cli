@@ -1,6 +1,6 @@
 ---
 name: sttr
-category: Data Processing
+category: Development Tools
 short_description: cross-platform, cli app to perform various operations on string
 description: >-
   sttr is command line software that allows you to quickly run various

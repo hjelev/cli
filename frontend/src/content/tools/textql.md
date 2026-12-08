@@ -1,6 +1,6 @@
 ---
 name: textql
-category: Data Processing
+category: Databases & SQL
 short_description: Execute SQL against structured text like CSV or TSV
 description: >-
   textql is a Go-based CLI tool that lets you run SQL queries directly against

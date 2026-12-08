@@ -39,7 +39,6 @@ tags:
   - ls-alternative
   - cli
   - rust
-  - rust-lang
   - ls
   - command-line-tool
   - open-source
@@ -47,8 +46,6 @@ tags:
   - easy-to-use
   - cargo
   - zshrc
-  - stargazers
-  - hacktoberfest
 media: https://github.com/willdoescode/nat/raw/main/assets/example.png
 logo: https://cli.masoko.net/uploads/nat/logo.svg
 updated: '2026-07-18'

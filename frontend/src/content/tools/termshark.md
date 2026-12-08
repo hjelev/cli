@@ -31,7 +31,6 @@ platforms:
   - macOS
 tags:
   - go
-  - golang
   - gowid
   - pcap
   - tcell

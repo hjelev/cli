@@ -1,6 +1,6 @@
 ---
 name: pgcli
-category: Data Processing
+category: Databases & SQL
 short_description: Postgres CLI with autocompletion and syntax highlighting
 description: >-
   pgcli is a command-line interface for PostgreSQL that features auto-completion

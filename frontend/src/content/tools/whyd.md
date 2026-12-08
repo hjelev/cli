@@ -37,7 +37,6 @@ tags:
   - crash
   - diagnostics
   - go
-  - hacktoberfest
   - journalctl
   - journald
   - linux

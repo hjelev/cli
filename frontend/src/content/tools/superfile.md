@@ -43,12 +43,10 @@ tags:
   - bubbletea
   - cli
   - filesystem
-  - golang
+  - go
   - linux-app
   - terminal-app
-  - filemanager
   - terminal-based
-  - hacktoberfest
 media: https://superfile.dev/_astro/demo.CvzVaHej_28nrJ.webp
 logo: https://superfile.dev/logo.svg
 updated: '2026-10-30'

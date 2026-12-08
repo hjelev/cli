@@ -38,7 +38,7 @@ platforms:
   - Windows
 tags:
   - bubbletea
-  - golang
+  - go
   - jj
   - tui
 media: https://idursun.github.io/jjui/gifs/jjui_details_split.gif

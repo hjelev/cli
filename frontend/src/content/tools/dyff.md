@@ -33,7 +33,7 @@ tags:
   - diff
   - dyff
   - go-patch
-  - golang
+  - go
   - json
   - json2yaml
   - spruce

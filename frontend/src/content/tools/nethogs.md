@@ -38,7 +38,9 @@ platforms:
   - Linux
   - macOS
 tags:
-  - net top
+  - bandwidth
+  - network-monitoring
+  - process-monitoring
 media: https://raw.githubusercontent.com/raboof/nethogs/main/doc/screenshot.png
 logo: https://avatars.githubusercontent.com/u/131856?v=4
 updated: '2026-11-07'

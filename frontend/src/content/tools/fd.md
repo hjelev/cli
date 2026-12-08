@@ -51,7 +51,6 @@ tags:
   - cli
   - command-line
   - filesystem
-  - hacktoberfest
   - regex
   - rust
   - search

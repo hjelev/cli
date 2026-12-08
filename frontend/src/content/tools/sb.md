@@ -26,7 +26,6 @@ tags:
   - tui
   - file-manager
   - productivity
-  - filemanager
   - tui-app
   - tui-rs
   - cli-tool

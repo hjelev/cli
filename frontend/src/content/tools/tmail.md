@@ -1,6 +1,6 @@
 ---
 name: tmail
-category: Email & Messaging
+category: Email, Chat & Feeds
 short_description: A terminal email client with a spatial workspace for conversations.
 description: >-
   A fast, keyboard- and mouse-friendly terminal email client that stores mail in

@@ -1,6 +1,6 @@
 ---
 name: cava
-category: Media & Entertainment
+category: Music & Audio
 short_description: Cross-platform Audio Visualizer
 description: >-
   Cross-platform bar-spectrum audio visualizer written in C for terminal

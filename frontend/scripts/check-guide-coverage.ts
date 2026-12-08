@@ -18,7 +18,6 @@ const MIN_GUIDE_TOOLS = 3;
 // Collections whose intro claims to cover every tool in a category.
 const COMPLETE_COLLECTIONS: Record<string, string> = {
 	'terminal-text-editors': 'Text Editors',
-	'terminal-games': 'Games & Fun',
 };
 
 const strict = process.argv.includes('--strict');

@@ -1,6 +1,6 @@
 ---
 name: astroterm
-category: Media & Entertainment
+category: Fun & Eye Candy
 short_description: >-
   A planetarium for your terminal! Explore stars, planets, constellations, and
   more, all rendered right in the command line ✨🪐

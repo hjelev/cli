@@ -29,7 +29,7 @@ tags:
   - diff
   - git
   - github
-  - golang
+  - go
   - tui
 media: https://cli.masoko.net/uploads/diffnav/media.gif
 logo: https://cli.masoko.net/uploads/diffnav/logo.png

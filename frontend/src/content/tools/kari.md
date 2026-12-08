@@ -1,6 +1,6 @@
 ---
 name: kari
-category: Media & Entertainment
+category: Video & Images
 short_description: >-
   Kari just a tui for getting media from providers and playing it in your media
   player with nice to have features.
@@ -34,7 +34,6 @@ tags:
   - cartoons
   - cli
   - go
-  - golang
   - hls
   - linux
   - macos

@@ -35,7 +35,6 @@ tags:
   - github
   - glamour
   - go
-  - golang
   - lipgloss
   - terminal
   - tui

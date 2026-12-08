@@ -36,7 +36,6 @@ platforms:
 tags:
   - docker
   - go
-  - golang
   - open-source
   - orchestration
   - orchestrator

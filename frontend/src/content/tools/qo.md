@@ -38,7 +38,6 @@ tags:
   - csv
   - filter
   - go
-  - golang
   - interactive
   - jq
   - json

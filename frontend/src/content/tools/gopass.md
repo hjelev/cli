@@ -41,7 +41,6 @@ tags:
   - git
   - go
   - gpg
-  - hacktoberfest
   - password-manager
   - security
 media: https://github.com/gopasspw/gopass/raw/master/docs/showcase.png

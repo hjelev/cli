@@ -1,6 +1,6 @@
 ---
 name: slack-term
-category: Utilities & Other
+category: Email, Chat & Feeds
 short_description: Slack client for your terminal
 description: >-
   Terminal Slack client written in Go offering Vim-style keybindings, channel
@@ -25,7 +25,6 @@ platforms:
 tags:
   - cli
   - go
-  - golang
   - slack
   - terminal
   - tui

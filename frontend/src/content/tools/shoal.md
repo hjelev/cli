@@ -24,7 +24,9 @@ platforms:
   - Linux
   - macOS
 tags:
-  - LAN discovery
+  - lan
+  - network-scanner
+  - networking
 media: https://cli.masoko.net/uploads/shoal/media.png
 logo: https://avatars.githubusercontent.com/u/149542775?v=4
 updated: '2026-10-15'

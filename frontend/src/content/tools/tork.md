@@ -1,6 +1,6 @@
 ---
 name: tork
-category: Networking
+category: Video & Images
 short_description: cli for searching and downloading torrents
 description: >-
   A command-line interface (CLI) tool for searching and downloading torrents

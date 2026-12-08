@@ -31,10 +31,10 @@ platforms:
   - Linux
   - macOS
 tags:
-  - Coding-Agent
-  - Developer-Tools
-  - Terminal
-  - Automation
+  - coding-agents
+  - developer-tools
+  - terminal
+  - automation
 media: >-
   https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/public/v1/docs/assets/lander/screenshot.png
 logo: https://cli.masoko.net/uploads/opencode/logo.png

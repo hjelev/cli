@@ -33,7 +33,6 @@ tags:
   - cli
   - curl
   - go
-  - golang
   - http
   - http-inspection
   - inspector

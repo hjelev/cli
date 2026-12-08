@@ -1,6 +1,6 @@
 ---
 name: mapscii
-category: Media & Entertainment
+category: Fun & Eye Candy
 short_description: 🗺  MapSCII is a Braille & ASCII world map renderer for your console.
 description: >-
   MapSCII is a terminal-based world map renderer that transforms vector tiles

@@ -43,9 +43,6 @@ tags:
   - cleanmymac
   - command-line
   - daisydisk
-  - deepseek-harness
-  - dsh-plugin
-  - dsh-skill
   - gemini-cli-extension
   - istat
   - macos

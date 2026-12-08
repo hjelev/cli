@@ -1,6 +1,6 @@
 ---
 name: rust-stakeholder
-category: Games & Fun
+category: Fun & Eye Candy
 short_description: >-
   Generate impressive-looking terminal output to look busy when stakeholders
   walk by

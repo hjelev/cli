@@ -36,7 +36,7 @@ platforms:
 tags:
   - devops
   - docker
-  - golang
+  - go
   - linux
   - network-monitoring
   - network-tools

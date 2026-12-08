@@ -37,7 +37,6 @@ tags:
   - ide
   - cli
   - go
-  - golang
   - lsp
   - terminal
   - terminal-emulator

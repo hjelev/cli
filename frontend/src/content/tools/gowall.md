@@ -1,6 +1,6 @@
 ---
 name: gowall
-category: Media & Entertainment
+category: Video & Images
 short_description: >-
   Convert any wallpaper to your color scheme (Catppuccin, Nord, Gruvbox and
   more), plus palette extraction, upscaling, compression and OCR.

@@ -54,7 +54,6 @@ tags:
   - ftp
   - fuse-filesystem
   - go
-  - golang
   - google-cloud-storage
   - google-drive
   - onedrive

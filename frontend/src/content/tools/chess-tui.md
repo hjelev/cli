@@ -1,6 +1,6 @@
 ---
 name: chess-tui
-category: Games & Fun
+category: Fun & Eye Candy
 short_description: Play chess in any terminal. Rust TUI, Stockfish, Lichess.
 description: >-
   Chess in the terminal. Free, cross-platform terminal chess game in Rust. Local

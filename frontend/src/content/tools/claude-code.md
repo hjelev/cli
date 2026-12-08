@@ -36,7 +36,7 @@ platforms:
   - Windows
 tags:
   - agentic-ai
-  - ai-agent
+  - ai-agents
   - anthropic
 media: https://github.com/anthropics/claude-code/raw/main/demo.gif
 logo: https://cli.masoko.net/uploads/claude-code/logo.png

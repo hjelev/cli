@@ -62,7 +62,6 @@ tags:
   - generator
   - git
   - git-cliff
-  - hacktoberfest
   - keepachangelog
   - rust
   - semver

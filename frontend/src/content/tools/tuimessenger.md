@@ -1,6 +1,6 @@
 ---
 name: tuimessenger
-category: Utilities & Other
+category: Email, Chat & Feeds
 short_description: >-
   WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local
   bridges,
@@ -36,7 +36,6 @@ tags:
   - chat
   - cli
   - go
-  - golang
   - instagram
   - kitty-graphics-protocol
   - matrix

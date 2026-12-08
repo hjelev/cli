@@ -1,6 +1,6 @@
 ---
 name: sshfs
-category: Networking
+category: SSH & Remote Access
 short_description: A network filesystem client to connect to SSH servers
 description: >-
   SSHFS (libfuse/sshfs) is a client application that lets you mount and interact

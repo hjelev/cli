@@ -38,7 +38,6 @@ tags:
   - cli
   - command-line
   - git
-  - hacktoberfest
   - rust
   - syntax-highlighting
   - terminal

@@ -41,7 +41,6 @@ tags:
   - console
   - documentation
   - examples
-  - hacktoberfest
   - help
   - linux
   - macos

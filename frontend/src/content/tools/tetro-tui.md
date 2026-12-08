@@ -1,7 +1,7 @@
 ---
 updated: '2026-07-02'
 name: tetro-tui
-category: Games & Fun
+category: Fun & Eye Candy
 short_description: A modern, highly customizable tetromino-stacking game for the terminal.
 description: |
   Tetro TUI is a terminal-based but modern tetromino-stacking game that is

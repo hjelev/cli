@@ -29,7 +29,7 @@ platforms:
 tags:
   - bubbletea
   - cli
-  - golang
+  - go
   - kanban
   - markdown
   - mcp

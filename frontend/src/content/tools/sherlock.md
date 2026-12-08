@@ -38,7 +38,6 @@ tags:
   - cti
   - cybersecurity
   - forensics
-  - hacktoberfest
   - information-gathering
   - infosec
   - linux

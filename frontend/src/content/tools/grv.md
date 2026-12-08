@@ -30,7 +30,6 @@ platforms:
 tags:
   - git
   - go
-  - golang
   - ncurses-tui
   - terminal-based
 media: https://raw.githubusercontent.com/rgburke/grv/master/doc/grv-history-view.png

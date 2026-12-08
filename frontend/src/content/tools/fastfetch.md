@@ -40,7 +40,6 @@ tags:
   - fastfetch
   - fetch
   - flashfetch
-  - hacktoberfest
   - macfetch
   - neofetch
   - terminal

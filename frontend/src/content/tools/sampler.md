@@ -41,7 +41,7 @@ tags:
   - command-line
   - command-line-tool
   - dashbord
-  - golang
+  - go
   - monitoring
   - sampler
   - shell

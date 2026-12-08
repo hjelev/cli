@@ -33,7 +33,6 @@ tags:
   - dashboard
   - devops
   - go
-  - golang
   - htop
   - linux
   - macos

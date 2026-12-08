@@ -36,7 +36,6 @@ tags:
   - icons
   - color
   - nerd-fonts
-  - hacktoberfest
 logo: https://github.com/TabbyML/pochi/raw/main/packages/vscode/assets/icons/logo128.png?raw=true
 media: https://raw.githubusercontent.com/lsd-rs/lsd/assets/screen_lsd.png
 repo_stars: 16449

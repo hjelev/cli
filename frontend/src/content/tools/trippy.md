@@ -66,7 +66,6 @@ tags:
   - ping
   - ratatui
   - rust
-  - rustlang
   - tool
   - traceroute
   - tui

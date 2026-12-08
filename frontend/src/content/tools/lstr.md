@@ -29,7 +29,7 @@ tags:
   - command-line-tool
   - filesystem
   - ls
-  - rust-lang
+  - rust
   - tree
   - developer-tools
   - git

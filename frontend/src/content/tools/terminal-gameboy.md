@@ -1,6 +1,6 @@
 ---
 name: terminal_gameboy
-category: Games & Fun
+category: Fun & Eye Candy
 short_description: >-
   A rust, terminal-based Game Boy and Game Boy Color emulator with ASCII art and
   block rendering modes.

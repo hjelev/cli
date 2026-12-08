@@ -37,7 +37,7 @@ platforms:
   - macOS
 tags:
   - agent-skills
-  - ai-agent
+  - ai-agents
   - automation
   - cli
   - discovery-api

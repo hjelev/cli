@@ -1,6 +1,6 @@
 ---
 name: matcha
-category: Email & Messaging
+category: Email, Chat & Feeds
 short_description: >-
   A beautiful and functional email client for your terminal, built with Go and
   the charming Bubble Tea TUI library. Never leave your command l
@@ -37,7 +37,6 @@ platforms:
   - Windows
 tags:
   - aerc
-  - awesome
   - bubbletea
   - cli
   - client

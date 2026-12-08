@@ -30,7 +30,7 @@ platforms:
   - Linux
   - macOS
 tags:
-  - commandline-interface
+  - command-line-interface
   - console-application
   - moc
   - music-player

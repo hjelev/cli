@@ -41,7 +41,6 @@ tags:
   - excel
   - ratatui
   - rust
-  - rust-lang
   - spreadsheet
   - spreadsheets
   - tui

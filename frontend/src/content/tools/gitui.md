@@ -32,7 +32,6 @@ tags:
   - command-line-interface
   - command-line-tool
   - git
-  - hacktoberfest
   - rust
   - terminal
   - tui

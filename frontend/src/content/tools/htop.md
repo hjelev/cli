@@ -49,7 +49,6 @@ tags:
   - macos
   - bsd
   - c
-  - hacktoberfest
 media: >-
   https://raw.githubusercontent.com/htop-dev/htop/main/docs/images/screenshot.png
 logo: >-

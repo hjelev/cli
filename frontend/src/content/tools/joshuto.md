@@ -40,7 +40,6 @@ tags:
   - clipboard
   - concurrency
   - file-manager
-  - hacktoberfest
   - joshuto
   - linux
   - ncurses

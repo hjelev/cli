@@ -1,6 +1,6 @@
 ---
 name: sake
-category: DevOps & Cloud
+category: SSH & Remote Access
 short_description: 🤖 task runner for local and remote hosts
 description: >-
   sake is a command runner for local and remote hosts. You define servers and
@@ -27,7 +27,7 @@ platforms:
 tags:
   - cli
   - config
-  - golang
+  - go
   - server
   - ssh
 media: https://raw.githubusercontent.com/alajmo/sake/main/res/output.gif

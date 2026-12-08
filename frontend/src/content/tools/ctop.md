@@ -35,7 +35,6 @@ platforms:
   - Windows
 tags:
   - command-line
-  - commandline
   - containers
   - docker
   - monitoring

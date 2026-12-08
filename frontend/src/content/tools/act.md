@@ -43,7 +43,7 @@ tags:
   - ci
   - devops
   - github-actions
-  - golang
+  - go
 media: https://raw.githubusercontent.com/nektos/act/main/docs/img/act-quickstart.gif
 logo: https://github.com/nektos/act/raw/main/docs/img/act-logo.svg
 updated: '2026-11-02'

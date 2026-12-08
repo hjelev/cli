@@ -5,6 +5,7 @@ import matter from 'gray-matter';
 import { fetchWithRetry, parseRepoUrl } from './lib/github.ts';
 import { replaceFrontmatterListField } from './lib/frontmatter.ts';
 import { chunk } from './lib/util.ts';
+import { normalizeTags } from '../src/lib/tag-noise.ts';
 
 const frontendRoot = path.resolve(import.meta.dirname, '..');
 const toolsDir = path.join(frontendRoot, 'src/content/tools');
@@ -128,9 +129,11 @@ for (const tool of toolFiles) {
 	const raw = fs.readFileSync(tool.fullPath, 'utf8');
 	const { data } = matter(raw);
 	const existingTags = (data.tags as string[] | undefined) ?? [];
-	const existingLower = new Set(existingTags.map((tag) => tag.toLowerCase()));
+	const existingNormalized = new Set(normalizeTags(existingTags));
 
-	const newTopics = topics.filter((topic) => !existingLower.has(topic.toLowerCase()));
+	// Fold aliases (golang → go) and drop noise topics (hacktoberfest) so a
+	// tag cleaned out of a file isn't re-added on the next sync.
+	const newTopics = normalizeTags(topics).filter((topic) => !existingNormalized.has(topic));
 	if (newTopics.length === 0) {
 		continue;
 	}

@@ -34,10 +34,10 @@ platforms:
   - macOS
   - Windows
 tags:
-  - Coding-Agent
-  - Developer-Tools
-  - CLI
-  - Automation
+  - coding-agents
+  - developer-tools
+  - cli
+  - automation
 media: https://github.com/openai/codex/raw/main/.github/codex-cli-splash.png
 logo: https://avatars.githubusercontent.com/u/14957082?s=200&v=4
 updated: '2026-07-18'

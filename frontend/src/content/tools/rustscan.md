@@ -43,7 +43,6 @@ platforms:
 tags:
   - docker
   - hacking
-  - hacktoberfest
   - networking
   - nmap
   - pentesting

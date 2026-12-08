@@ -1,6 +1,6 @@
 ---
 name: dua-cli
-category: Shell & Terminal
+category: File Management
 short_description: View disk space usage and delete unwanted data, fast.
 description: >-
   Rust disk space analyzer and directory usage cleaner with both a fast CLI mode

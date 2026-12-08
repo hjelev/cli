@@ -1,6 +1,6 @@
 ---
 name: pop
-category: Email & Messaging
+category: Email, Chat & Feeds
 short_description: Send emails from your terminal 📬
 description: >-
   pop is a terminal utility by Charm for composing and sending emails via an

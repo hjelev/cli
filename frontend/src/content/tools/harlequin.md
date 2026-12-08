@@ -1,6 +1,6 @@
 ---
 name: harlequin
-category: Data Processing
+category: Databases & SQL
 short_description: The SQL IDE for Your Terminal.
 description: >-
   Python terminal SQL IDE (harlequin) paired with the headless hsql CLI sharing

@@ -1,6 +1,6 @@
 ---
 name: typepper
-category: Games & Fun
+category: Fun & Eye Candy
 short_description: >-
   A spicy little typing game & typing test for your terminal and browser —
   sprint, blitz, zen, survival and floor-is-lava modes

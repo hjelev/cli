@@ -32,7 +32,11 @@ platforms:
   - Linux
   - macOS
 tags:
-  - ps
+  - containers
+  - troubleshooting
+  - system-calls
+  - monitoring
+  - linux
 media: https://cli.masoko.net/uploads/sysdig/media.png
 logo: https://cli.masoko.net/uploads/sysdig/logo.png
 updated: '2026-10-28'

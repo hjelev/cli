@@ -1,6 +1,6 @@
 ---
 name: meli
-category: Email & Messaging
+category: Email, Chat & Feeds
 short_description: >-
   meli is a modal terminal email client written in Rust that offers
   multi-account support across various backends (IMAP, JMAP, notmuch)

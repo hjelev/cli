@@ -1,6 +1,6 @@
 ---
 name: weathr
-category: Media & Entertainment
+category: Fun & Eye Candy
 short_description: a terminal weather app with ascii animation
 description: >-
   A terminal weather app with ASCII animations driven by real-time weather data.
@@ -34,7 +34,7 @@ platforms:
   - Windows
 tags:
   - cli
-  - rust-lang
+  - rust
   - terminal
   - tui
   - weather

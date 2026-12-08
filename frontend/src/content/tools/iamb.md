@@ -1,6 +1,6 @@
 ---
 name: iamb
-category: Email & Messaging
+category: Email, Chat & Feeds
 short_description: A Matrix client for Vim addicts
 description: >-
   iamb is a terminal-based Matrix chat client designed specifically for Vim

@@ -1,6 +1,6 @@
 ---
 name: jid
-category: Development Tools
+category: Data Processing
 short_description: json incremental digger
 description: >-
   jid (JSON Incremental Digger) is an interactive terminal JSON explorer written
@@ -41,7 +41,6 @@ platforms:
 tags:
   - cli
   - go
-  - golang
   - jid
   - json
   - tool

@@ -1,6 +1,6 @@
 ---
 name: linecast
-category: Media & Entertainment
+category: Fun & Eye Candy
 short_description: >-
   Weather, tides, the sun, the moon, maps, and a planetarium, in your terminal.
   The Old Farmer's Almanac meets Minitel.

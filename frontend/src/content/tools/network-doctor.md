@@ -32,7 +32,7 @@ tags:
   - cross-platform
   - dns
   - diagnostics
-  - golang
+  - go
   - network-diagnostics
   - network-tools
   - network-troubleshooting

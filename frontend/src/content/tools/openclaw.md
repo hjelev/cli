@@ -32,8 +32,6 @@ platforms:
 tags:
   - ai
   - assistant
-  - crustacean
-  - molty
   - openclaw
   - own-your-data
   - personal

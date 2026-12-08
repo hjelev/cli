@@ -39,7 +39,6 @@ tags:
   - agentic-ai
   - ai
   - llms
-  - ravishing
 media: https://cli.masoko.net/uploads/crush/media.gif
 logo: https://avatars.githubusercontent.com/u/57376114?s=200&v=4
 updated: '2026-07-18'

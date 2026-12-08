@@ -41,7 +41,6 @@ tags:
   - cross-platform
   - defmt
   - embedded-systems
-  - grindhouse
   - ratatui
   - rhai
   - ratty

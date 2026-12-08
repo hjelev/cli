@@ -38,11 +38,9 @@ platforms:
   - Windows
 tags:
   - go
-  - golang
-  - k8s
+  - kubernetes
   - k8s-cluster
   - k9s
-  - kubernetes
   - kubernetes-cli
   - kubernetes-clusters
 media: https://raw.githubusercontent.com/derailed/k9s/master/assets/screen_po.png

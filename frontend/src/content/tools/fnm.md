@@ -34,7 +34,6 @@ platforms:
   - MacOS
   - Windows
 tags:
-  - hacktoberfest
   - javascript
   - nodejs
   - nvm

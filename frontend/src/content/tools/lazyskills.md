@@ -31,7 +31,7 @@ platforms:
   - macOS
   - Windows
 tags:
-  - AI
+  - ai
   - skill-management
   - agent-skills
   - ai-agents

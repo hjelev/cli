@@ -51,7 +51,6 @@ platforms:
   - Windows
 tags:
   - age-encryption
-  - built-at-rc
 media: https://cli.masoko.net/uploads/age/media.gif
 logo: https://cli.masoko.net/uploads/age/logo.png
 updated: '2026-07-08'

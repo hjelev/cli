@@ -30,7 +30,6 @@ tags:
   - cli
   - disk-usage
   - filesystem
-  - hacktoberfest
 media: https://asciinema.org/a/382738
 logo: https://raw.githubusercontent.com/dundee/gdu/main/gdu.png
 updated: '2026-11-24'

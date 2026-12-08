@@ -37,8 +37,6 @@ tags:
   - dashboard
   - devops
   - go
-  - golang
-  - hacktoberfest
   - terminal
   - tui
   - wtf

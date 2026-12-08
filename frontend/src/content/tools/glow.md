@@ -31,8 +31,6 @@ platforms:
   - Windows
 tags:
   - cli
-  - excitement
-  - hacktoberfest
   - markdown
 media: https://cli.masoko.net/uploads/glow/media.webp
 logo: https://avatars.githubusercontent.com/u/57376114?s=200&v=4

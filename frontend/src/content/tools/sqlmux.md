@@ -1,6 +1,6 @@
 ---
 name: sqlmux
-category: Data Processing
+category: Databases & SQL
 short_description: >-
   A tmux-style terminal database client with Vim keybindings for PostgreSQL,
   MySQL, SqlServer, Redis, and more.

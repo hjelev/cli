@@ -1,6 +1,6 @@
 ---
 name: lazyssh
-category: Networking
+category: SSH & Remote Access
 short_description: A terminal-based SSH manager inspired by lazydocker and k9s - Written in go
 description: >-
   lazyssh is a terminal-based, interactive SSH manager written in Go, inspired
@@ -29,7 +29,6 @@ platforms:
 tags:
   - cli
   - go
-  - golang
   - lazyssh
   - scp
   - ssh

@@ -46,7 +46,6 @@ tags:
   - command-line
   - command-line-tool
   - daemon
-  - hacktoberfest
   - queue-manager
   - queue-tasks
   - rust

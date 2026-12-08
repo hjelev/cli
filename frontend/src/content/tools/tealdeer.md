@@ -26,7 +26,6 @@ platforms:
   - macOS
   - Windows
 tags:
-  - hacktoberfest
   - rust
   - tldr
 media: >-

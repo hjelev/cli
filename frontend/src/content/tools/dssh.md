@@ -1,6 +1,6 @@
 ---
 name: dssh
-category: Networking
+category: SSH & Remote Access
 short_description: The dead-simple SSH connection manager. CLI & TUI.
 description: >-
   The only SSH connection management tool you'll ever need. CLI & TUI. No
@@ -44,7 +44,7 @@ tags:
   - cli
   - cross-platform
   - dead-simple
-  - golang
+  - go
   - ssh
   - ssh-management-cli
   - ssh-manager

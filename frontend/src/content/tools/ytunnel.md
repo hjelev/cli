@@ -1,6 +1,6 @@
 ---
 name: YTunnel
-category: Networking
+category: SSH & Remote Access
 short_description: A TUI-first CLI for managing Cloudflare Tunnels with custom domains.
 description: >-
   Gives a local port a real URL on a domain you already own, using your own

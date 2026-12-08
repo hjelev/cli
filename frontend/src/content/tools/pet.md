@@ -38,7 +38,6 @@ platforms:
 tags:
   - command-line
   - go
-  - golang
   - linux
   - snippets
   - standalone

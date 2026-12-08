@@ -47,7 +47,6 @@ tags:
   - cli
   - decode
   - go
-  - golang
   - hexdump
   - jq
   - json

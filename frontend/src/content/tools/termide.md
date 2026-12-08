@@ -35,7 +35,7 @@ platforms:
   - Windows
 tags:
   - cli
-  - coding-agent
+  - coding-agents
   - devops
   - file-manager
   - git

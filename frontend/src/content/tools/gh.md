@@ -43,7 +43,7 @@ tags:
   - cli
   - git
   - github-api-v4
-  - golang
+  - go
 media: https://cli.masoko.net/uploads/gh/media.png
 logo: https://avatars.githubusercontent.com/u/59704711?s=200&v=4
 updated: '2026-07-21'

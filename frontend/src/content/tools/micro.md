@@ -44,7 +44,6 @@ tags:
   - editor
   - command-line
   - go
-  - golang
   - cross-platform
   - terminal
 media: https://github.com/micro-editor/micro/raw/master/assets/micro-solarized.png

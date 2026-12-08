@@ -48,7 +48,6 @@ tags:
   - gemma
   - glm
   - go
-  - golang
   - gpt-oss
   - llama
   - llm

@@ -44,7 +44,6 @@ tags:
   - gpg-keys
   - gpg-signatures
   - gpg-tui
-  - hacktoberfest
   - key-management
   - linux
   - openpgp

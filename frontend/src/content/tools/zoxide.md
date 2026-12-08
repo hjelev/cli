@@ -56,7 +56,6 @@ tags:
   - fish
   - fish-shell
   - fzf
-  - hacktoberfest
   - jump
   - nushell
   - powershell

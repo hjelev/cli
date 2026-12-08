@@ -49,7 +49,7 @@ platforms:
 tags:
   - data-transfer
   - file-sharing
-  - golang
+  - go
   - pake
   - peer-to-peer
   - tcp

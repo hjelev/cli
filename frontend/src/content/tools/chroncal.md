@@ -38,7 +38,7 @@ tags:
   - caldav
   - calendar
   - cli
-  - golang
+  - go
   - icalendar
   - journal
   - rfc5545

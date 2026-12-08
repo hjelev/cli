@@ -23,11 +23,26 @@ export default defineConfig({
 	// Every page is emitted as <dir>/index.html and the host 301s the
 	// slash-less form, so make the canonical URL the one with the slash.
 	trailingSlash: 'always',
-	// Retired categories (merged into File Management) point at the guide
-	// that covers the same tools, so old links and search results keep working.
+	// Retired or renamed categories and collections point at the page that now
+	// covers the same tools, so old links and search results keep working.
 	redirects: {
 		'/categories/directory-listing/': '/alternatives/ls/',
 		'/categories/disk-usage/': '/alternatives/du/',
+		// Renamed categories (2026-12).
+		'/categories/email-messaging/': '/categories/email-chat-feeds/',
+		'/categories/media-entertainment/': '/categories/video-images/',
+		'/categories/games-fun/': '/categories/fun-eye-candy/',
+		// Split into json-tools and csv-spreadsheet-tools; the category covers both.
+		'/collections/json-csv-data-tools/': '/categories/data-processing/',
+		// Tag spellings folded together by lib/tag-noise.ts.
+		'/tags/golang/': '/languages/go/',
+		'/tags/rust-lang/': '/languages/rust/',
+		'/tags/rustlang/': '/languages/rust/',
+		'/tags/k8s/': '/tags/kubernetes/',
+		'/tags/coding-agent/': '/tags/coding-agents/',
+		'/tags/commandline/': '/tags/command-line/',
+		'/tags/filemanager/': '/tags/file-manager/',
+		'/tags/hacktoberfest/': '/',
 	},
 	integrations: [
 		sitemap({

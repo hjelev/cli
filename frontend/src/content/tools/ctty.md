@@ -1,6 +1,6 @@
 ---
 name: ctty
-category: Networking
+category: SSH & Remote Access
 short_description: >-
   A lightweight, all-in-one connection manager — SSH, Serial, SFTP, Telnet, FTP,
   WebDAV and S3 in a single TUI 🔥

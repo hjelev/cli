@@ -30,7 +30,6 @@ tags:
   - gdb
   - gleam
   - go
-  - golang
   - ide
   - image-viewer
   - linux

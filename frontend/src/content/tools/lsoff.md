@@ -21,7 +21,7 @@ platforms:
   - Windows
 tags:
   - cli
-  - golang
+  - go
   - linux
   - lsof
   - macos

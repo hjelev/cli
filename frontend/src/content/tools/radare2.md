@@ -49,10 +49,9 @@ platforms:
 tags:
   - binary-analysis
   - c
-  - commandline
+  - command-line
   - disassembler
   - forensics
-  - hacktoberfest
   - malware-analysis
   - radare2
   - reverse-engineering

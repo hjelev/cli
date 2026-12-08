@@ -34,7 +34,6 @@ platforms:
   - Windows
 tags:
   - go
-  - golang
   - lan
   - network
   - network-analysis

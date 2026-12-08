@@ -29,7 +29,7 @@ platforms:
   - Linux
   - macOS
 tags:
-  - filemanager
+  - file-manager
   - linux
   - macos
   - osx

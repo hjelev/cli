@@ -1,6 +1,6 @@
 ---
 name: ditto
-category: Media & Entertainment
+category: Fun & Eye Candy
 short_description: a system-wide ascii keyboard visualizer in the terminal
 description: >-
   Ditto is a system-wide ASCII keyboard visualizer that mirrors your live
