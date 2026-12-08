@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-375-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-376-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**375 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**376 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (40) · [Shell & Terminal](#shell--terminal) (26) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (9) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (27) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (19) · [Databases & SQL](#databases--sql) (6) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (15) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (8)
+[File Management](#file-management) (40) · [Shell & Terminal](#shell--terminal) (27) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (9) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (27) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (19) · [Databases & SQL](#databases--sql) (6) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (15) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (8)
 
 ### File Management
 
@@ -111,6 +111,7 @@
 | [tmux](https://tmux.us) | tmux is a terminal multiplexer: it enables a number of terminals to be created, accessed, and… | C | 50.9k (+447) | [Repo](https://github.com/tmux/tmux), [Website](https://tmux.us) |
 | [tuios](https://tuios.dev) | A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions… | Go | 6.9k (+62) | [Repo](https://github.com/Gaurav-Gosain/tuios), [Website](https://tuios.dev) |
 | [undo](https://undo.edaywalid.com) | Undo what the last shell command did to the filesystem | Go | 401 | [Repo](https://github.com/edaywalid/undo), [Website](https://undo.edaywalid.com) |
+| [viddy](https://github.com/sachaos/viddy) | 👀 A modern watch command. Time machine and pager etc. | Rust | – | [Repo](https://github.com/sachaos/viddy) |
 | [zellij](https://zellij.dev) | A terminal workspace with batteries included | Rust | 36.6k (+400) | [Repo](https://github.com/zellij-org/zellij), [Website](https://zellij.dev) |
 | [zoxide](https://crates.io/crates/zoxide) | A smarter cd command. Supports all major shells. | Rust | 41.1k (+382) | [Repo](https://github.com/ajeetdsouza/zoxide), [Website](https://crates.io/crates/zoxide) |
 
