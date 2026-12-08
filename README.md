@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-364-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-365-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**364 tools** across **21 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**365 tools** across **21 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (38) · [Shell & Terminal](#shell--terminal) (25) · [Search](#search) (9) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (33) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (18) · [Media & Entertainment](#media--entertainment) (12) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (24) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (10)
+[File Management](#file-management) (38) · [Shell & Terminal](#shell--terminal) (25) · [Search](#search) (9) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (8) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (33) · [Email & Messaging](#email--messaging) (11) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (18) · [Media & Entertainment](#media--entertainment) (12) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (24) · [Logs](#logs) (8) · [Games & Fun](#games--fun) (8) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (11)
 
 ### File Management
 
@@ -503,6 +503,7 @@
 | [Mole](https://mole.fit) | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI,… | Shell | 77.6k (+1.5k) | [Repo](https://github.com/tw93/mole), [Website](https://mole.fit) |
 | [pastel](https://github.com/sharkdp/pastel) | A command-line tool to generate, analyze, convert and manipulate colors | Rust | – | [Repo](https://github.com/sharkdp/pastel) |
 | [sauva](https://lusingander.github.io/sauva/) | Terminal Unicode Explorer 🪄 | Rust | 112 (+1) | [Repo](https://github.com/lusingander/sauva), [Website](https://lusingander.github.io/sauva/) |
+| [slack-term](https://github.com/jpbruinsslot/slack-term) | Slack client for your terminal | Go | – | [Repo](https://github.com/jpbruinsslot/slack-term) |
 | [snips.sh](https://snips.sh) | ✂️ passwordless, anonymous SSH-powered pastebin with a human-friendly TUI and web UI | Go | 1.3k (+5) | [Repo](https://github.com/robherley/snips.sh), [Website](https://snips.sh) |
 | [tuimessenger](https://github.com/whyyor/tuimessenger) | WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges, | Go | 221 (+62) | [Repo](https://github.com/whyyor/tuimessenger) |
 | [zerobrew](https://github.com/zerobrewhq/zerobrew) | An up to 10x faster Homebrew client | Rust | 8.3k (+14) | [Repo](https://github.com/zerobrewhq/zerobrew) |
