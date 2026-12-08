@@ -38,8 +38,8 @@ tags:
 media: https://github.com/thomas-mauran/chess-tui/raw/main/examples/ratatui.gif
 logo: https://thomas-mauran.github.io/chess-tui/img/logo.png
 updated: '2026-07-15'
-repo_stars: 1238
-repo_stars_recent: 11
+repo_stars: 1240
+repo_stars_recent: 12
 repo_updated: "2026-12-03"
 repo_created: "2023-11-14"
 repo_release: "2.9.0"

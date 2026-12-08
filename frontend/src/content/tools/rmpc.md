@@ -43,9 +43,9 @@ tags:
 media: https://github.com/mierak/rmpc/raw/master/assets/preview.png
 logo: https://rmpc.mierak.dev/favicon.svg
 updated: '2026-07-21'
-repo_stars: 3575
-repo_stars_recent: 34
-repo_updated: "2026-12-06"
+repo_stars: 3581
+repo_stars_recent: 38
+repo_updated: "2026-12-08"
 repo_created: "2024-03-12"
 repo_release: "v0.12.0"
 repo_release_date: "2026-12-06"

@@ -40,12 +40,12 @@ tags:
 media: https://raw.githubusercontent.com/makeev/alphai-tui/main/assets/demo.gif
 logo: https://alphai.io/assets/logo-icon.svg
 updated: '2026-10-15'
-repo_stars: 103
+repo_stars: 104
 repo_stars_recent: 5
-repo_updated: "2026-12-05"
+repo_updated: "2026-12-08"
 repo_created: "2026-07-10"
-repo_release: "v0.45.2"
-repo_release_date: "2026-12-05"
+repo_release: "v0.46.0"
+repo_release_date: "2026-12-08"
 repo_badge: true
 comments: []
 ---

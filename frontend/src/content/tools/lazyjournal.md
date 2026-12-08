@@ -56,7 +56,7 @@ logo: https://cli.masoko.net/uploads/lazyjournal/logo.png
 updated: '2026-07-13'
 repo_stars: 1463
 repo_stars_recent: 10
-repo_updated: "2026-12-07"
+repo_updated: "2026-12-08"
 repo_created: "2024-11-12"
 repo_release: "0.8.8"
 repo_release_date: "2026-12-01"

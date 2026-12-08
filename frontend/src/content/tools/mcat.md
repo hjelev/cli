@@ -48,7 +48,7 @@ tags:
 media: https://github.com/Skardyy/assets-for-repos/raw/main/mcat_opt.gif
 logo: https://cli.masoko.net/uploads/mcat/logo.png
 updated: '2026-11-01'
-repo_stars: 1489
+repo_stars: 1491
 repo_stars_recent: 11
 repo_updated: "2026-12-05"
 repo_created: "2025-04-14"
