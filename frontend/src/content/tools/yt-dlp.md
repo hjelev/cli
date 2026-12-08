@@ -56,7 +56,7 @@ tags:
   - youtube-dl
   - youtube-downloader
   - yt-dlp
-logo: https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/.github/banner.svg
+logo: https://avatars.githubusercontent.com/u/79589310?s=200&v=4
 updated: '2026-11-15'
 repo_stars: 213907
 repo_stars_recent: 3540

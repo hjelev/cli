@@ -51,7 +51,7 @@ tags:
   - version-manager
   - task-runner
 media: https://github.com/jdx/mise/raw/main/docs/tapes/demo.gif
-logo: https://github.com/jdx/mise/raw/main/docs/public/logo-dark.svg
+logo: https://github.com/jdx/mise/raw/main/docs/public/logo-light.svg
 updated: '2026-07-19'
 repo_stars: 36886
 repo_stars_recent: 428
