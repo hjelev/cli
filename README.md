@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-374-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-375-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**374 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**375 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (40) · [Shell & Terminal](#shell--terminal) (26) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (9) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (27) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (19) · [Databases & SQL](#databases--sql) (6) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (15) · [AI](#ai) (16) · [Utilities & Other](#utilities--other) (8)
+[File Management](#file-management) (40) · [Shell & Terminal](#shell--terminal) (26) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (9) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (27) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (19) · [Databases & SQL](#databases--sql) (6) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (15) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (8)
 
 ### File Management
 
@@ -508,6 +508,7 @@
 | [herdr](https://herdr.dev) | agent multiplexer that lives in your terminal. | Rust | 54.8k (+2.2k) | [Repo](https://github.com/ogulcancelik/herdr), [Website](https://herdr.dev) |
 | [lazyskills](https://lazyskills.sh) | mission control for agent skills | Go | 341 | [Repo](https://github.com/alvinunreal/lazyskills), [Website](https://lazyskills.sh) |
 | [llmfit](https://github.com/AlexsJones/llmfit) | Hundreds of models & providers. One command to find what runs on your hardware. | Rust | 39.7k (+393) | [Repo](https://github.com/AlexsJones/llmfit) |
+| [mistral-vibe](https://github.com/mistralai/mistral-vibe) | Minimal CLI coding agent by Mistral | Python | – | [Repo](https://github.com/mistralai/mistral-vibe) |
 | [ollama](https://ollama.com) | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | Go | 190k (+1.6k) | [Repo](https://github.com/ollama/ollama), [Website](https://ollama.com) |
 | [openclaw](https://openclaw.ai) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | TypeScript | 396k (+718) | [Repo](https://github.com/openclaw/openclaw), [Website](https://openclaw.ai) |
 | [opencode](https://opencode.ai) | The open source coding agent. | TypeScript | 232k (+2.9k) | [Repo](https://github.com/anomalyco/opencode), [Website](https://opencode.ai) |
