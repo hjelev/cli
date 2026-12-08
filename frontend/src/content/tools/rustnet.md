@@ -50,12 +50,13 @@ tags:
   - tui
   - windows
 media: https://github.com/domcyrus/rustnet/raw/main/assets/rustnet.gif
-logo: https://avatars.githubusercontent.com/u/884083?v=4
-updated: '2026-07-22'
+logo: https://cli.masoko.net/uploads/rustnet/logo.svg
+updated: '2026-12-08'
+comments: []
 repo_stars: 5610
 repo_stars_recent: 351
-repo_updated: "2026-12-08"
-repo_created: "2025-04-27"
-repo_release: "v1.8.0"
-repo_release_date: "2026-11-30"
+repo_updated: '2026-12-08'
+repo_created: '2025-04-27'
+repo_release: v1.8.0
+repo_release_date: '2026-11-30'
 ---
