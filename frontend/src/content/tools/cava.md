@@ -1,0 +1,53 @@
+---
+name: cava
+category: Media & Entertainment
+short_description: Cross-platform Audio Visualizer
+description: >-
+  Cross-platform bar-spectrum audio visualizer written in C for terminal
+  (ncurses), desktop (SDL), and GLSL shader outputs.  
+
+  Captures audio from sources such as ALSA, PipeWire, PulseAudio, and FIFO
+  streams with customizable colors, gradients, and smoothing.  
+
+  Distributes across Linux, FreeBSD, macOS, and Windows via system package
+  managers, Homebrew, Winget, and source builds.
+repository_url: https://github.com/karlstav/cava
+author: karlstav
+license: MIT
+language: C
+installation:
+  - method: apt
+    command: apt install cava
+  - method: pacman
+    command: pacman -S cava
+  - method: dnf
+    command: dnf install cava
+  - method: zypper
+    command: zypper in cava
+  - method: apk
+    command: apk add cava
+  - method: brew
+    command: brew install cava
+  - method: pkg
+    command: pkg install cava
+platforms:
+  - Linux
+  - macOS
+tags:
+  - alsa
+  - audio-visualizer
+  - freebsd
+  - glsl-shaders
+  - linux
+  - macos
+  - ncurses
+  - pipewire
+  - portaudio
+  - pulseaudio
+  - sdl2
+  - sndio
+  - windows
+media: https://raw.githubusercontent.com/karlstav/cava/master/example_files/cava.gif
+logo: https://avatars.githubusercontent.com/u/6968928?v=4
+updated: '2026-12-08'
+---
