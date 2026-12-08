@@ -121,7 +121,7 @@ const installation = initialData?.installation?.length ? initialData.installatio
 
 	<div class="field optional">
 		<span class="flag">Screenshot or demo <span class="type">optional</span></span>
-		<div class="source-toggle" role="radiogroup" aria-label="Media source">
+		<div class="source-toggle" role="radiogroup" aria-label="Media source" data-owner-only hidden>
 			<label class="source-option">
 				<input type="radio" name="media_source" value="url" checked />
 				Link
@@ -147,7 +147,7 @@ const installation = initialData?.installation?.length ? initialData.installatio
 
 	<div class="field optional">
 		<span class="flag">Logo <span class="type">optional</span></span>
-		<div class="source-toggle" role="radiogroup" aria-label="Logo source">
+		<div class="source-toggle" role="radiogroup" aria-label="Logo source" data-owner-only hidden>
 			<label class="source-option">
 				<input type="radio" name="logo_source" value="url" checked />
 				Link

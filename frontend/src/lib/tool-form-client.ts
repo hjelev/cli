@@ -212,6 +212,26 @@ export function extractUploadFiles(form: HTMLFormElement): Partial<Record<Upload
 	return result;
 }
 
+// File uploads are reserved for the repo owner; everyone else can only link
+// to an image/video URL. The toggles ship hidden and are revealed once the
+// signed-in user is confirmed to be the owner. When disallowed, both fields
+// are forced back to "url" so no stale upload selection can be submitted.
+export function setUploadsAllowed(form: HTMLFormElement, allowed: boolean): void {
+	form.querySelectorAll<HTMLElement>('[data-owner-only]').forEach((el) => {
+		el.hidden = !allowed;
+	});
+	if (allowed) return;
+	for (const field of UPLOADABLE_FIELDS) {
+		const urlRadio = form.querySelector<HTMLInputElement>(`input[name="${field}_source"][value="url"]`);
+		if (urlRadio && !urlRadio.checked) {
+			urlRadio.checked = true;
+			urlRadio.dispatchEvent(new Event('change'));
+		}
+		const fileInput = form.elements.namedItem(`${field}_file`) as HTMLInputElement | null;
+		if (fileInput) fileInput.value = '';
+	}
+}
+
 // Wires the URL/Upload radio toggle for both media and logo: shows/hides the
 // matching panel and validates a selected file immediately (clearing it and
 // showing an error if it fails), so a bad file can never reach

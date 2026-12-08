@@ -281,12 +281,21 @@ async function autoMergeOwnPullRequest(token: string, prNumber: number, branch: 
 	return false;
 }
 
+// Uploads are owner-only; the form hides the option for everyone else, but
+// guard here too so a crafted call can't commit binaries from a fork.
+function assertUploadsAllowed(login: string, files?: Partial<Record<UploadableField, File>>): void {
+	if (files && Object.values(files).some(Boolean) && login.toLowerCase() !== TARGET_OWNER.toLowerCase()) {
+		throw new Error('Image uploads are restricted — please provide an image URL instead.');
+	}
+}
+
 export async function submitTool(
 	token: string,
 	data: ToolFormData,
 	files?: Partial<Record<UploadableField, File>>,
 ): Promise<{ prUrl: string; merged: boolean }> {
 	const login = await getAuthenticatedLogin(token);
+	assertUploadsAllowed(login, files);
 	await ensureFork(token, login);
 	const sha = await getForkBranchSha(token, login);
 
@@ -337,6 +346,7 @@ export async function editTool(
 	files?: Partial<Record<UploadableField, File>>,
 ): Promise<{ prUrl: string; merged: boolean }> {
 	const login = await getAuthenticatedLogin(token);
+	assertUploadsAllowed(login, files);
 	await ensureFork(token, login);
 	await syncForkWithUpstream(token, login);
 	const sha = await getForkBranchSha(token, login);

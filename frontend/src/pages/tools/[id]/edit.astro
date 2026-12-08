@@ -38,6 +38,7 @@ const { data } = tool;
 		import { getStoredToken, redirectToGitHubSignIn, signOut, fetchGitHubUser } from '../../../lib/github-auth';
 		import { fetchRepoAutofill } from '../../../lib/github-repo';
 		import { editTool } from '../../../lib/github-submit';
+		import { TARGET_OWNER } from '../../../lib/config';
 		import { toolFormSchema } from '../../../lib/schema';
 		import {
 			extractUploadFiles,
@@ -45,6 +46,7 @@ const { data } = tool;
 			initInstallationRows,
 			initPreview,
 			initUploadToggles,
+			setUploadsAllowed,
 			readCandidate,
 		} from '../../../lib/tool-form-client';
 		import { validateUploadFile } from '../../../lib/upload';
@@ -85,6 +87,7 @@ const { data } = tool;
 			try {
 				const user = await fetchGitHubUser(token);
 				signedInAs.textContent = `Signed in as @${user.login}`;
+				setUploadsAllowed(form, user.login.toLowerCase() === TARGET_OWNER.toLowerCase());
 				signedOutSection.hidden = true;
 				signedInSection.hidden = false;
 			} catch {
