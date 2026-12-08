@@ -194,7 +194,7 @@
 | [ast-grep](https://ast-grep.github.io/) | ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust | Rust | 17.1k (+367) | [Repo](https://github.com/ast-grep/ast-grep), [Website](https://ast-grep.github.io/) |
 | [blink](https://github.com/jart/blink) | tiniest x86-64-linux emulator | C | 7.6k (+6) | [Repo](https://github.com/jart/blink) |
 | [cloc](https://github.com/AlDanial/cloc) | cloc counts blank lines, comment lines, and physical lines of source code in many programming… | Perl | 23.7k (+25) | [Repo](https://github.com/AlDanial/cloc) |
-| [ComChan](https://blog.vaishnavs.is-a.dev/comchan/) | A Blazingly Fast Minimal Serial Monitor with serial plottter TUI and more | Rust | 180 (+2) | [Repo](https://github.com/Vaishnav-Sabari-Girish/ComChan), [Website](https://blog.vaishnavs.is-a.dev/comchan/) |
+| [ComChan](https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki) | A Blazingly Fast Minimal Serial Monitor with serial plottter TUI and more | Rust | 180 (+2) | [Repo](https://github.com/Vaishnav-Sabari-Girish/ComChan), [Website](https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki) |
 | [difftastic](https://difftastic.wilfred.me.uk/) | a structural diff that understands syntax 🟥🟩 | Rust | 26.4k (+169) | [Repo](https://github.com/Wilfred/difftastic), [Website](https://difftastic.wilfred.me.uk/) |
 | [dyff](https://github.com/homeport/dyff) | /ˈdʏf/ - diff tool for YAML files, and sometimes JSON | Go | 1.9k (+8) | [Repo](https://github.com/homeport/dyff) |
 | [dz6](https://dz6.dev.br) | Fast Vim-inspired hex editor for the terminal | Rust | 222 (+1) | [Repo](https://github.com/mentebinaria/dz6), [Website](https://dz6.dev.br) |
