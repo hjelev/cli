@@ -33,6 +33,7 @@ media: >-
 logo: https://avatars.githubusercontent.com/u/1571710?v=4
 updated: '2026-12-08'
 repo_stars: 6612
+repo_stars_recent: 0
 repo_updated: "2024-04-23"
 repo_created: "2016-09-11"
 repo_release: "v0.5.0"

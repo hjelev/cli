@@ -46,8 +46,8 @@ tags:
 media: https://raw.githubusercontent.com/Syllo/nvtop/master/screenshot/NVTOP_ex1.png
 logo: https://avatars.githubusercontent.com/u/2741868?v=4
 updated: '2026-11-25'
-repo_stars: 11204
-repo_stars_recent: 28
+repo_stars: 11205
+repo_stars_recent: 29
 repo_updated: "2026-12-08"
 repo_created: "2017-06-16"
 repo_release: "3.4.0"

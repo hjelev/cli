@@ -54,8 +54,8 @@ media: >-
   https://raw.githubusercontent.com/mfontanini/presenterm/master/docs/src/assets/demo.gif
 logo: https://avatars.githubusercontent.com/u/969090?v=4
 updated: '2026-11-28'
-repo_stars: 9028
-repo_stars_recent: 21
+repo_stars: 9027
+repo_stars_recent: 20
 repo_updated: "2026-11-24"
 repo_created: "2023-08-27"
 repo_release: "v0.16.1"

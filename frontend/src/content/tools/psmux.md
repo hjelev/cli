@@ -49,8 +49,8 @@ tags:
 media: https://github.com/psmux/psmux/raw/master/demo.gif
 logo: https://avatars.githubusercontent.com/u/52248669?v=4
 updated: '2026-07-18'
-repo_stars: 3958
-repo_stars_recent: 55
+repo_stars: 3961
+repo_stars_recent: 58
 repo_updated: "2026-12-08"
 repo_created: "2025-11-30"
 repo_release: "v3.4.0"

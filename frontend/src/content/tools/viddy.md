@@ -46,4 +46,9 @@ tags:
 media: https://raw.githubusercontent.com/sachaos/viddy/master/images/demo.gif
 logo: https://raw.githubusercontent.com/sachaos/viddy/master/images/logo.png
 updated: '2026-12-08'
+repo_stars: 5463
+repo_updated: "2026-08-16"
+repo_created: "2021-08-14"
+repo_release: "v1.3.1"
+repo_release_date: "2026-06-14"
 ---

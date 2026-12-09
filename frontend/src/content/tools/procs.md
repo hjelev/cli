@@ -41,8 +41,8 @@ tags:
 media: https://cli.masoko.net/uploads/procs/media.png
 logo: https://avatars.githubusercontent.com/u/4331004?v=4
 updated: '2026-07-11'
-repo_stars: 6370
-repo_stars_recent: 115
+repo_stars: 6372
+repo_stars_recent: 117
 repo_updated: "2026-12-07"
 repo_created: "2019-01-28"
 repo_release: "v0.14.12"

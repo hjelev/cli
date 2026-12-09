@@ -42,8 +42,8 @@ tags:
 media: https://github.com/tconbeer/harlequin/raw/main/harlequin.svg
 logo: https://fav.farm/🦆
 updated: '2026-12-08'
-repo_stars: 6557
-repo_stars_recent: 22
+repo_stars: 6561
+repo_stars_recent: 26
 repo_updated: "2026-11-30"
 repo_created: "2023-05-02"
 repo_release: "v2.18.0"

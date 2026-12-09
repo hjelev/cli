@@ -41,7 +41,7 @@ logo: https://avatars.githubusercontent.com/u/49262?v=4
 updated: '2026-12-01'
 repo_stars: 7621
 repo_stars_recent: 6
-repo_updated: "2026-12-08"
+repo_updated: "2026-12-09"
 repo_created: "2022-11-03"
 repo_release: "1.1.0"
 repo_release_date: "2024-01-21"

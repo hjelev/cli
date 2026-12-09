@@ -49,8 +49,8 @@ tags:
 media: https://github.com/programmersd21/flow/raw/main/assets/demo.gif
 logo: https://cli.masoko.net/uploads/flow/logo.png
 updated: '2026-07-15'
-repo_stars: 567
-repo_stars_recent: 102
+repo_stars: 579
+repo_stars_recent: 114
 repo_updated: "2026-12-08"
 repo_created: "2026-07-04"
 repo_release: "v1.1.0"

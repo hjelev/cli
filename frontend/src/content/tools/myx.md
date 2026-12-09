@@ -48,8 +48,8 @@ tags:
 media: https://cli.masoko.net/uploads/myx/media.gif
 logo: https://avatars.githubusercontent.com/u/57045294?v=4
 updated: '2026-08-10'
-repo_stars: 272
-repo_stars_recent: 5
+repo_stars: 273
+repo_stars_recent: 6
 repo_updated: "2026-11-30"
 repo_created: "2026-07-23"
 repo_release: "v0.6.0"

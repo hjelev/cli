@@ -50,7 +50,8 @@ tags:
 media: https://raw.githubusercontent.com/karlstav/cava/master/example_files/cava.gif
 logo: https://avatars.githubusercontent.com/u/6968928?v=4
 updated: '2026-12-08'
-repo_stars: 6587
+repo_stars: 6590
+repo_stars_recent: 3
 repo_updated: "2026-11-11"
 repo_created: "2014-03-16"
 repo_release: "1.0.0"

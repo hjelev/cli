@@ -39,4 +39,9 @@ tags:
 media: https://raw.githubusercontent.com/reorx/httpstat/master/screenshot.png
 logo: https://avatars.githubusercontent.com/u/405972?v=4
 updated: '2026-12-08'
+repo_stars: 6222
+repo_updated: "2026-04-08"
+repo_created: "2016-08-30"
+repo_release: "1.3.0"
+repo_release_date: "2020-10-15"
 ---

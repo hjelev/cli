@@ -43,9 +43,9 @@ logo: https://avatars.githubusercontent.com/yylo-dev?s=200&v=4
 updated: '2026-09-26'
 repo_stars: 69
 repo_stars_recent: 0
-repo_updated: "2026-11-27"
+repo_updated: "2026-12-09"
 repo_created: "2026-01-06"
-repo_release: "v0.2.16"
-repo_release_date: "2026-11-24"
+repo_release: "v0.2.17"
+repo_release_date: "2026-12-09"
 comments: []
 ---
