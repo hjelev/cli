@@ -51,8 +51,8 @@ media: https://github.com/LargeModGames/spotatui/raw/main/.github/demo.gif
 logo: https://avatars.githubusercontent.com/u/84450916?v=4
 updated: '2026-07-09'
 repo_stars: 1924
-repo_stars_recent: 64
-repo_updated: "2026-12-08"
+repo_stars_recent: 61
+repo_updated: "2026-12-09"
 repo_created: "2025-11-10"
 repo_release: "v0.49.0"
 repo_release_date: "2026-11-25"

@@ -38,7 +38,7 @@ media: https://raw.githubusercontent.com/bootandy/dust/master/media/demo.gif
 logo: https://avatars.githubusercontent.com/u/311785?v=4
 updated: '2026-09-26'
 repo_stars: 12954
-repo_stars_recent: 251
+repo_stars_recent: 241
 repo_updated: "2026-11-25"
 repo_created: "2018-03-16"
 repo_release: "v1.2.8"

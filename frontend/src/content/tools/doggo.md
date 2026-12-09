@@ -49,8 +49,8 @@ tags:
 media: https://raw.githubusercontent.com/mr-karan/doggo/main/www/static/doggo.png
 logo: https://cli.masoko.net/uploads/doggo/logo.png
 updated: '2026-10-25'
-repo_stars: 4580
-repo_stars_recent: 19
+repo_stars: 4582
+repo_stars_recent: 21
 repo_updated: "2026-12-07"
 repo_created: "2020-12-09"
 repo_release: "v1.4.2"

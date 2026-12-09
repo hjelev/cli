@@ -36,7 +36,7 @@ tags:
 media: https://raw.githubusercontent.com/kackerx/sqlmux/main/assets/demo.gif
 logo: https://cli.masoko.net/uploads/sqlmux/logo.png
 updated: '2026-11-01'
-repo_stars: 343
+repo_stars: 344
 repo_stars_recent: 13
 repo_updated: "2026-11-25"
 repo_created: "2026-09-29"

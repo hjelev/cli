@@ -53,8 +53,8 @@ tags:
 media: https://raw.githubusercontent.com/Nukesor/images/main/pueue-v2.0.0.gif
 logo: https://avatars.githubusercontent.com/u/3322822?v=4
 updated: '2026-12-08'
-repo_stars: 6481
-repo_stars_recent: 3
+repo_stars: 6482
+repo_stars_recent: 4
 repo_updated: "2026-11-18"
 repo_created: "2015-09-04"
 repo_release: "v4.0.5"

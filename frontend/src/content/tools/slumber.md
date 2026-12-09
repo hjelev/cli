@@ -47,7 +47,7 @@ github_updated: "2026-07-04"
 github_created: "2023-08-28"
 github_release: "v5.3.0"
 repo_stars: 1241
-repo_stars_recent: 2
+repo_stars_recent: 1
 repo_updated: "2026-12-06"
 repo_created: "2023-08-28"
 repo_release: "v5.4.4"

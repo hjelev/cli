@@ -54,8 +54,8 @@ tags:
 media: https://cli.masoko.net/uploads/cliamp/media.mp4
 logo: https://cli.masoko.net/uploads/cliamp/logo.png
 updated: '2026-07-20'
-repo_stars: 4779
-repo_stars_recent: 104
+repo_stars: 4781
+repo_stars_recent: 98
 repo_updated: "2026-12-06"
 repo_created: "2026-02-24"
 repo_release: "v2.5.0"

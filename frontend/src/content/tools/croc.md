@@ -57,8 +57,8 @@ tags:
 media: https://github.com/schollz/croc/raw/main/src/install/customization.gif
 logo: https://cli.masoko.net/uploads/croc/logo.png
 updated: '2026-11-24'
-repo_stars: 41133
-repo_stars_recent: 101
+repo_stars: 41138
+repo_stars_recent: 92
 repo_updated: "2026-12-08"
 repo_created: "2017-10-17"
 repo_release: "v11.7.2"

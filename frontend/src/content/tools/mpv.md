@@ -55,7 +55,7 @@ logo: >-
   https://raw.githubusercontent.com/mpv-player/mpv.io/master/source/images/mpv-logo-128.png
 updated: '2026-07-18'
 repo_stars: 38510
-repo_stars_recent: 234
+repo_stars_recent: 213
 repo_updated: "2026-12-06"
 repo_created: "2012-10-13"
 repo_release: "v0.42.0"
