@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-391-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-392-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**391 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**392 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (28) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (11) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (28) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (21) · [Databases & SQL](#databases--sql) (9) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (9)
+[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (28) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (11) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (28) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (21) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (9)
 
 ### File Management
 
@@ -466,6 +466,7 @@
 |------|-------------|----------|---------|-------|
 | [goose](http://pressly.github.io/goose/) | A database migration tool. Supports SQL migrations and Go functions. | Go | 11.9k (+147) | [Repo](https://github.com/pressly/goose), [Website](http://pressly.github.io/goose/) |
 | [harlequin](https://harlequin.sh) | The SQL IDE for Your Terminal. | Python | 6.6k (+22) | [Repo](https://github.com/tconbeer/harlequin), [Website](https://harlequin.sh) |
+| [lazysql](https://github.com/jorgerojas26/lazysql) | A cross-platform TUI database management tool written in Go. | Go | – | [Repo](https://github.com/jorgerojas26/lazysql) |
 | [mycli](http://mycli.net) | Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes | Python | 12k (+6) | [Repo](https://github.com/dbcli/mycli), [Website](http://mycli.net) |
 | [octosql](https://github.com/cube2222/octosql) | OctoSQL is a query tool that allows you to join, analyse and transform data from multiple databases… | Go | 5.3k | [Repo](https://github.com/cube2222/octosql) |
 | [pgcli](http://pgcli.com) | Postgres CLI with autocompletion and syntax highlighting | Python | 13.5k (+5) | [Repo](https://github.com/dbcli/pgcli), [Website](http://pgcli.com) |
