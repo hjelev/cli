@@ -213,8 +213,8 @@ export function extractUploadFiles(form: HTMLFormElement): Partial<Record<Upload
 	return result;
 }
 
-// File uploads are reserved for the repo owner; everyone else can only link
-// to an image/video URL. The toggles ship hidden and are revealed once the
+// File uploads and repo autofill are reserved for the repo owner; everyone else
+// can only link to an image/video URL. Owner-only controls ship hidden and are revealed once the
 // signed-in user is confirmed to be the owner. When disallowed, both fields
 // are forced back to "url" so no stale upload selection can be submitted.
 export function setUploadsAllowed(form: HTMLFormElement, allowed: boolean): void {

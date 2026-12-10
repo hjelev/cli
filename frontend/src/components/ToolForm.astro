@@ -48,7 +48,7 @@ const installation = initialData?.installation?.length ? initialData.installatio
 				placeholder="https://github.com/you/tool"
 				value={initialData?.repository_url ?? ''}
 			/>
-			<button type="button" id="autofill-btn">Autofill from repo</button>
+			<button type="button" id="autofill-btn" data-owner-only hidden>Autofill from repo</button>
 		</div>
 		<span id="autofill-status" class="field-hint"></span>
 	</label>
