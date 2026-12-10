@@ -1,5 +1,6 @@
 import { dump, load } from 'js-yaml';
 import { TARGET_BRANCH, TARGET_OWNER, TARGET_REPO } from './config';
+import { checkRepoStars } from './repo-stars';
 import { slugify } from './slug';
 import { buildUploadUrl, extensionForFile, fileToBase64, type UploadableField } from './upload';
 import type { CategoryFormData, LanguageFormData, PreservedToolFields, ToolFormData } from './schema';
@@ -289,6 +290,17 @@ function assertUploadsAllowed(login: string, files?: Partial<Record<UploadableFi
 	}
 }
 
+// Extra rules for new listings from anyone but the repo owner. Mirrors the PR
+// check in validate-submission.ts.
+async function assertSubmissionAllowed(token: string, login: string, data: ToolFormData): Promise<void> {
+	if (login.toLowerCase() === TARGET_OWNER.toLowerCase()) return;
+	if (!(data.logo && data.media)) {
+		throw new Error('Please provide both a logo and a screenshot or demo.');
+	}
+	const starsError = await checkRepoStars(data.repository_url, token);
+	if (starsError) throw new Error(starsError);
+}
+
 export async function submitTool(
 	token: string,
 	data: ToolFormData,
@@ -296,6 +308,7 @@ export async function submitTool(
 ): Promise<{ prUrl: string; merged: boolean }> {
 	const login = await getAuthenticatedLogin(token);
 	assertUploadsAllowed(login, files);
+	await assertSubmissionAllowed(token, login, data);
 	await ensureFork(token, login);
 	const sha = await getForkBranchSha(token, login);
 

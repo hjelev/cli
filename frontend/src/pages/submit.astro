@@ -2,11 +2,12 @@
 import ToolForm from '../components/ToolForm.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { renderBadge } from '../lib/badge';
+import { MIN_REPO_STARS } from '../lib/repo-stars';
 ---
 
 <BaseLayout title="Submit a tool — The Terminal Index" noindex narrow>
 	<h1>Submit a tool</h1>
-	<p class="form-note" id="submit-intro">Sign in with GitHub to submit a tool. Submitting opens a pull request from your own fork.</p>
+	<p class="form-note" id="submit-intro">Sign in with GitHub to submit a tool. Submitting opens a pull request from your own fork. The tool's repository needs at least {MIN_REPO_STARS} stars.</p>
 
 	<section id="submit-success" hidden>
 		<p id="submit-success-message" role="status"></p>
@@ -57,6 +58,7 @@ import { renderBadge } from '../lib/badge';
 			initInstallationRows,
 			initPreview,
 			initUploadToggles,
+			requireImages,
 			setUploadsAllowed,
 			readCandidate,
 			resetInstallationRows,
@@ -113,6 +115,7 @@ import { renderBadge } from '../lib/badge';
 				signedInAs.textContent = `Signed in as @${user.login}`;
 				const isOwner = user.login.toLowerCase() === TARGET_OWNER.toLowerCase();
 				setUploadsAllowed(form, isOwner);
+				if (!isOwner) requireImages(form);
 				canSuggest = isOwner;
 				signedOutSection.hidden = true;
 				signedInSection.hidden = false;

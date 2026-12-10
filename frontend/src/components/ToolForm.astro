@@ -119,8 +119,8 @@ const installation = initialData?.installation?.length ? initialData.installatio
 		<input name="tags" required placeholder="tui, productivity" value={(initialData?.tags ?? []).join(', ')} />
 	</label>
 
-	<div class="field optional">
-		<span class="flag">Screenshot or demo <span class="type">optional</span></span>
+	<div class="field optional" data-image-field>
+		<span class="flag">Screenshot or demo <span class="type" data-optional-label>optional</span></span>
 		<div class="source-toggle" role="radiogroup" aria-label="Media source" data-owner-only hidden>
 			<label class="source-option">
 				<input type="radio" name="media_source" value="url" checked />
@@ -145,8 +145,8 @@ const installation = initialData?.installation?.length ? initialData.installatio
 		</div>
 	</div>
 
-	<div class="field optional">
-		<span class="flag">Logo <span class="type">optional</span></span>
+	<div class="field optional" data-image-field>
+		<span class="flag">Logo <span class="type" data-optional-label>optional</span></span>
 		<div class="source-toggle" role="radiogroup" aria-label="Logo source" data-owner-only hidden>
 			<label class="source-option">
 				<input type="radio" name="logo_source" value="url" checked />

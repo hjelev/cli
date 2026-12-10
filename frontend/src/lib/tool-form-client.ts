@@ -233,6 +233,20 @@ export function setUploadsAllowed(form: HTMLFormElement, allowed: boolean): void
 	}
 }
 
+// New submissions from anyone but the repo owner must include a logo and a
+// screenshot/demo. Both fields ship marked optional; the submit page calls
+// this once the signed-in user is known not to be the owner.
+export function requireImages(form: HTMLFormElement): void {
+	form.querySelectorAll<HTMLElement>('[data-image-field]').forEach((field) => {
+		field.classList.remove('optional');
+		field.querySelector('[data-optional-label]')?.remove();
+	});
+	for (const field of UPLOADABLE_FIELDS) {
+		const input = form.elements.namedItem(field);
+		if (input instanceof HTMLInputElement) input.required = true;
+	}
+}
+
 // Wires the URL/Upload radio toggle for both media and logo: shows/hides the
 // matching panel and validates a selected file immediately (clearing it and
 // showing an error if it fails), so a bad file can never reach
