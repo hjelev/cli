@@ -42,6 +42,7 @@ tags:
   - zero-trust
 media: >-
   https://raw.githubusercontent.com/openziti/zrok/main/website/docs/images/zrok_share_public.png
-logo: https://zrok.io/wp-content/uploads/2026/09/logo-zrok-legacy2.svg
+logo: https://netfoundry.io/docs/img/zrok-1.0.0-rocket-purple.svg
 updated: '2026-12-10'
+comments: []
 ---
