@@ -19,7 +19,7 @@ export async function fetchListingSuggestion(
 		method: 'POST',
 		headers: { 'Content-Type': 'application/json' },
 		body: JSON.stringify({ token, host, owner, repo, categories: CATEGORIES }),
-		signal: AbortSignal.timeout(30_000),
+		signal: AbortSignal.timeout(60_000),
 	});
 	if (!res.ok) throw new Error('Could not generate a suggestion.');
 	return (await res.json()) as ListingSuggestion;
