@@ -1,4 +1,5 @@
 import { load, dump } from 'js-yaml';
+import { RepoNotFoundError, suggestListing } from './suggest';
 
 export interface Env {
 	GITHUB_CLIENT_ID: string;
@@ -6,6 +7,7 @@ export interface Env {
 	// Fine-grained PAT (or GitHub App installation token) with contents:write
 	// on the target repo. Used only server-side to commit user feedback.
 	GITHUB_BOT_TOKEN: string;
+	AI: Ai;
 }
 
 const ALLOWED_ORIGINS = new Set(['https://cli.masoko.net', 'http://localhost:4321']);
@@ -56,6 +58,10 @@ export default {
 
 		if (url.pathname === '/feedback') {
 			return handleFeedback(request, env, origin);
+		}
+
+		if (url.pathname === '/suggest') {
+			return handleSuggest(request, env, origin);
 		}
 
 		return json({ error: 'not_found' }, 404, origin);
@@ -168,6 +174,55 @@ async function handleFeedback(request: Request, env: Env, origin: string | null)
 	}
 
 	return json({ ok: true, user, comment, date }, 200, origin);
+}
+
+// Drafts a description and category for a repository. Restricted to the repo
+// owner so nobody else can spend the daily Workers AI allocation.
+async function handleSuggest(request: Request, env: Env, origin: string | null): Promise<Response> {
+	let body: { token?: unknown; host?: unknown; owner?: unknown; repo?: unknown; categories?: unknown };
+	try {
+		body = (await request.json()) as typeof body;
+	} catch {
+		return json({ error: 'invalid_json_body' }, 400, origin);
+	}
+
+	const { token, host, owner, repo, categories } = body;
+	if (typeof token !== 'string' || token.length === 0) {
+		return json({ error: 'missing_token' }, 400, origin);
+	}
+	if (
+		(host !== 'github' && host !== 'codeberg') ||
+		!isRepoSegment(owner) ||
+		!isRepoSegment(repo) ||
+		!Array.isArray(categories) ||
+		categories.length === 0 ||
+		!categories.every((c) => typeof c === 'string')
+	) {
+		return json({ error: 'invalid_request' }, 400, origin);
+	}
+
+	const user = await fetchGitHubUser(token);
+	if (!user) {
+		return json({ error: 'invalid_credentials' }, 401, origin);
+	}
+	if (user.login.toLowerCase() !== REPO_OWNER) {
+		return json({ error: 'forbidden' }, 403, origin);
+	}
+
+	try {
+		return json(await suggestListing(env.AI, token, { host, owner, repo, categories }), 200, origin);
+	} catch (err) {
+		if (err instanceof RepoNotFoundError) {
+			return json({ error: 'repo_not_found' }, 404, origin);
+		}
+		console.error('suggest failed', err);
+		return json({ error: 'suggest_failed' }, 502, origin);
+	}
+}
+
+// Rejects "." and ".." so the value can't traverse the API path.
+function isRepoSegment(value: unknown): value is string {
+	return typeof value === 'string' && /^[\w.-]+$/.test(value) && !/^\.+$/.test(value);
 }
 
 // Near-twin of fetchGitHubUser in frontend/src/lib/github-auth.ts (separate

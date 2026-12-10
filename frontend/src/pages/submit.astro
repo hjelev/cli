@@ -48,6 +48,7 @@ import { renderBadge } from '../lib/badge';
 		import { getStoredToken, redirectToGitHubSignIn, signOut, fetchGitHubUser } from '../lib/github-auth';
 		import { fetchRepoAutofill } from '../lib/github-repo';
 		import { submitTool } from '../lib/github-submit';
+		import { fetchListingSuggestion } from '../lib/suggest';
 		import { TARGET_OWNER } from '../lib/config';
 		import { toolFormSchema } from '../lib/schema';
 		import {
@@ -78,7 +79,16 @@ import { renderBadge } from '../lib/badge';
 
 		initInstallationRows(installationRows, addInstallationRowBtn);
 		initUploadToggles(form);
-		initAutofill(form, (host, owner, repo) => fetchRepoAutofill(getStoredToken(), host, owner, repo));
+		// AI suggestions are reserved for the repo owner; set once signed in.
+		let canSuggest = false;
+		initAutofill(
+			form,
+			(host, owner, repo) => fetchRepoAutofill(getStoredToken(), host, owner, repo),
+			(host, owner, repo) => {
+				const token = getStoredToken();
+				return canSuggest && token ? fetchListingSuggestion(token, host, owner, repo) : null;
+			},
+		);
 		initPreview(form, previewDialog);
 
 		document.getElementById('sign-in-btn')?.addEventListener('click', () => {
@@ -101,7 +111,9 @@ import { renderBadge } from '../lib/badge';
 			try {
 				const user = await fetchGitHubUser(token);
 				signedInAs.textContent = `Signed in as @${user.login}`;
-				setUploadsAllowed(form, user.login.toLowerCase() === TARGET_OWNER.toLowerCase());
+				const isOwner = user.login.toLowerCase() === TARGET_OWNER.toLowerCase();
+				setUploadsAllowed(form, isOwner);
+				canSuggest = isOwner;
 				signedOutSection.hidden = true;
 				signedInSection.hidden = false;
 			} catch {

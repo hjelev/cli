@@ -2,6 +2,10 @@ name = "cli-directory-worker"
 main = "src/index.ts"
 compatibility_date = "2026-07-01"
 
+# Workers AI, used by /suggest to draft listing descriptions (free tier).
+[ai]
+binding = "AI"
+
 [vars]
 # Not secret — the frontend embeds the same client ID in its public OAuth
 # redirect URL, so there's no confidentiality benefit to storing it as a
