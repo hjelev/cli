@@ -53,6 +53,7 @@ tags:
   - file-sync
   - backup
   - incremental-transfer
-logo: https://rsync.samba.org/newrsynclogo.jpg
+logo: https://cli.masoko.net/uploads/rsync/logo.png
 updated: '2026-12-10'
+comments: []
 ---
