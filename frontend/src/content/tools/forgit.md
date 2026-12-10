@@ -43,13 +43,13 @@ tags:
   - zsh
   - zsh-plugin
 media: https://raw.githubusercontent.com/wfxr/i/master/forgit-glo.png
-logo: https://avatars.githubusercontent.com/u/6105425?v=4
+logo: https://fav.farm/%F0%9F%92%A4
 updated: '2026-12-10'
+comments: []
 repo_stars: 5100
 repo_stars_recent: 3
-repo_updated: "2026-12-02"
-repo_created: "2017-11-15"
-repo_release: "26.11.0"
-repo_release_date: "2026-11-01"
-comments: []
+repo_updated: '2026-12-02'
+repo_created: '2017-11-15'
+repo_release: 26.11.0
+repo_release_date: '2026-11-01'
 ---
