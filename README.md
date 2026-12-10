@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-382-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-383-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**382 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**383 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (41) · [Shell & Terminal](#shell--terminal) (27) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (17) · [Productivity](#productivity) (10) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (27) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (20) · [Databases & SQL](#databases--sql) (8) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (8)
+[File Management](#file-management) (41) · [Shell & Terminal](#shell--terminal) (27) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (10) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (27) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (20) · [Databases & SQL](#databases--sql) (8) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (8)
 
 ### File Management
 
@@ -149,6 +149,7 @@
 | [nvitop](https://nvitop.readthedocs.io) | An interactive NVIDIA-GPU process viewer and beyond, the one-stop solution for GPU process… | Python | 7.3k (+14) | [Repo](https://github.com/XuehaiPan/nvitop), [Website](https://nvitop.readthedocs.io) |
 | [nvtop](https://github.com/Syllo/nvtop) | GPU & Accelerator process monitoring for AMD, Apple, Huawei, Intel, NVIDIA and Qualcomm | C | 11.2k (+27) | [Repo](https://github.com/Syllo/nvtop) |
 | [procs](https://github.com/dalance/procs) | A modern replacement for ps written in Rust | Rust | 6.4k (+115) | [Repo](https://github.com/dalance/procs) |
+| [s-tui](https://amanusk.github.io/s-tui/) | Terminal-based CPU stress and monitoring utility | Python | – | [Repo](https://github.com/amanusk/s-tui), [Website](https://amanusk.github.io/s-tui/) |
 | [sampler](https://sampler.dev) | Tool for shell commands execution, visualization and alerting. Configured with a simple YAML file. | Go | 14.8k (+4) | [Repo](https://github.com/sqshq/sampler), [Website](https://sampler.dev) |
 | [sysdig](http://www.sysdig.com/) | Linux system exploration and troubleshooting tool with first class support for containers | C++ | 8.3k (+3) | [Repo](https://github.com/draios/sysdig), [Website](http://www.sysdig.com/) |
 | [usbtree](https://gnomeria.github.io/usbtree/) | Live USB device tree in your terminal. Rust TUI, no root, no libusb. Full activity metrics on… | Rust | 720 (+3) | [Repo](https://github.com/gnomeria/usbtree), [Website](https://gnomeria.github.io/usbtree/) |
