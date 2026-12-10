@@ -248,7 +248,7 @@
 | [delta](https://dandavison.github.io/delta/) | A syntax-highlighting pager for git, diff, grep, rg --json, and blame output | Rust | 33.2k (+321) | [Repo](https://github.com/dandavison/delta), [Website](https://dandavison.github.io/delta/) |
 | [diffnav](https://github.com/dlvhdr/diffnav) | A git diff pager based on delta but with a file tree, à la GitHub. | Go | 1.7k (+11) | [Repo](https://github.com/dlvhdr/diffnav) |
 | [DryDock](https://yetidevworks.com/drydock) | What's uncommitted, unpushed, and unreleased across every repo you own. | Rust | 373 (+1) | [Repo](https://github.com/yetidevworks/drydock), [Website](https://yetidevworks.com/drydock) |
-| [forgit](https://github.com/wfxr/forgit) | :zzz: A utility tool powered by fzf for using git interactively. | Shell | 5.1k (+3) | [Repo](https://github.com/wfxr/forgit) |
+| [forgit](https://github.com/wfxr/forgit) | 💤 A utility tool powered by fzf for using git interactively. | Shell | 5.1k (+3) | [Repo](https://github.com/wfxr/forgit) |
 | [gh](https://cli.github.com) | GitHub’s official command line tool | Go | 47.6k (+420) | [Repo](https://github.com/cli/cli), [Website](https://cli.github.com) |
 | [gh-dash](https://gh-dash.dev) | A rich terminal UI for GitHub that doesn't break your flow. | Go | 12.8k (+46) | [Repo](https://github.com/dlvhdr/gh-dash), [Website](https://gh-dash.dev) |
 | [gh-enhance](https://www.gh-dash.dev/enhance) | A Blazingly Fast Terminal UI for GitHub Actions | Go | 259 (+4) | [Repo](https://github.com/dlvhdr/gh-enhance), [Website](https://www.gh-dash.dev/enhance) |
