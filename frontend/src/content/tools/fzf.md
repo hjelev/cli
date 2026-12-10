@@ -45,7 +45,7 @@ media: https://junegunn.github.io/fzf/images/fzf.gif
 logo: https://cli.masoko.net/uploads/fzf/logo.webp
 updated: '2026-10-25'
 repo_stars: 85002
-repo_stars_recent: 527
+repo_stars_recent: 501
 repo_updated: "2026-12-09"
 repo_created: "2013-10-23"
 repo_release: "v0.75.0"

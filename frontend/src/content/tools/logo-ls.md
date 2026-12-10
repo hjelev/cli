@@ -22,7 +22,7 @@ tags: [ls-alternative, file-listing, cli, go, logo-ls, ls, eyecandy, git, icons,
 logo: "https://avatars.githubusercontent.com/u/32840183?v=4"
 media: "https://github.com/Yash-Handa/logo-ls/raw/master/.github/images/ls-R.png"
 repo_stars: 1184
-repo_stars_recent: 1
+repo_stars_recent: 2
 repo_updated: "2023-05-10"
 repo_created: "2020-08-23"
 repo_release: "v1.3.7"

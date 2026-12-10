@@ -30,8 +30,8 @@ media: >-
   https://raw.githubusercontent.com/tramhao/termusic/master/screenshots/tageditor.png
 logo: https://avatars.githubusercontent.com/u/7751505?v=4
 updated: '2026-07-18'
-repo_stars: 2261
-repo_stars_recent: 11
+repo_stars: 2262
+repo_stars_recent: 8
 repo_updated: "2026-12-08"
 repo_created: "2021-06-01"
 repo_release: "v0.13.2"

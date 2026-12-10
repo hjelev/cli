@@ -30,7 +30,7 @@ logo: https://github.com/gurgeous/tennis/raw/main/assets/logo.png
 updated: '2026-11-05'
 repo_stars: 940
 repo_stars_recent: 5
-repo_updated: "2026-11-22"
+repo_updated: "2026-12-09"
 repo_created: "2026-02-25"
 repo_release: "v0.8.1"
 repo_release_date: "2026-11-22"

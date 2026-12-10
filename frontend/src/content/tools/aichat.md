@@ -54,8 +54,8 @@ tags:
 media: https://cli.masoko.net/uploads/aichat/media.png
 logo: https://avatars.githubusercontent.com/u/4012553?v=4
 updated: '2026-11-28'
-repo_stars: 10643
-repo_stars_recent: 31
+repo_stars: 10648
+repo_stars_recent: 36
 repo_updated: "2026-02-23"
 repo_created: "2023-03-03"
 repo_release: "v0.30.0"

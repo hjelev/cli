@@ -39,7 +39,7 @@ media: >-
 logo: https://cowlark.com/wordgrinder/image-selection.jpg
 updated: '2026-08-10'
 repo_stars: 1286
-repo_stars_recent: 4
+repo_stars_recent: 3
 repo_updated: "2026-12-07"
 repo_created: "2015-06-07"
 repo_release: "dev"

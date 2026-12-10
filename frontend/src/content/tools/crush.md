@@ -42,10 +42,10 @@ tags:
 media: https://cli.masoko.net/uploads/crush/media.gif
 logo: https://avatars.githubusercontent.com/u/57376114?s=200&v=4
 updated: '2026-07-18'
-repo_stars: 29318
-repo_stars_recent: 125
-repo_updated: "2026-12-09"
+repo_stars: 29325
+repo_stars_recent: 112
+repo_updated: "2026-12-10"
 repo_created: "2025-05-21"
-repo_release: "v0.105.0"
-repo_release_date: "2026-12-03"
+repo_release: "v1.0.0"
+repo_release_date: "2026-12-10"
 ---

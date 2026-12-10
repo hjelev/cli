@@ -47,9 +47,9 @@ tags:
 media: https://cli.masoko.net/uploads/ffsend/media.svg
 logo: https://avatars.githubusercontent.com/u/856222?v=4
 updated: '2026-12-08'
-repo_stars: 7431
-repo_stars_recent: 0
-repo_updated: "2026-12-09"
+repo_stars: 7433
+repo_stars_recent: 1
+repo_updated: "2026-12-10"
 repo_created: "2018-03-05"
 repo_release: "v0.2.77"
 repo_release_date: "2025-02-04"
