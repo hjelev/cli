@@ -55,4 +55,9 @@ media: >-
 logo: >-
   https://raw.githubusercontent.com/Maxteabag/sqlit/main/assets/favorites/logo_sqlit.png
 updated: '2026-12-10'
+repo_stars: 5027
+repo_updated: "2026-11-27"
+repo_created: "2025-12-13"
+repo_release: "v1.7.0"
+repo_release_date: "2026-11-27"
 ---

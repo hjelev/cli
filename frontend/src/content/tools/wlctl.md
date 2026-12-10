@@ -37,7 +37,7 @@ logo: https://cli.masoko.net/uploads/wlctl/logo.svg
 updated: '2026-07-18'
 repo_stars: 201
 repo_stars_recent: 7
-repo_updated: "2026-12-09"
+repo_updated: "2026-12-10"
 repo_created: "2025-12-25"
 repo_release: "v0.1.10"
 repo_release_date: "2026-08-20"

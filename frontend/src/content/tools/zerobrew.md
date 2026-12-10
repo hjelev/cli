@@ -32,8 +32,8 @@ media: >-
   https://raw.githubusercontent.com/zerobrewhq/zerobrew/main/assets/zb-demo-0.4.0.gif
 logo: https://avatars.githubusercontent.com/u/336332407?s=200&v=4
 updated: '2026-10-30'
-repo_stars: 8287
-repo_stars_recent: 15
+repo_stars: 8288
+repo_stars_recent: 16
 repo_updated: "2026-12-03"
 repo_created: "2026-01-19"
 repo_release: "v0.4.2"

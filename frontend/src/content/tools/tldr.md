@@ -54,8 +54,8 @@ tags:
 media: https://tldr.sh/assets/img/screenshot.png
 logo: https://cli.masoko.net/uploads/tldr/logo.png
 updated: '2026-07-21'
-repo_stars: 64398
-repo_stars_recent: 82
+repo_stars: 64399
+repo_stars_recent: 83
 repo_updated: "2026-12-10"
 repo_created: "2013-12-08"
 repo_release: "v2.3"

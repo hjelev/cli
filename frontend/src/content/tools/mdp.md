@@ -38,4 +38,9 @@ tags:
 media: https://cli.masoko.net/uploads/mdp/media.gif
 logo: https://avatars.githubusercontent.com/u/2237222?v=4
 updated: '2026-12-10'
+repo_stars: 5284
+repo_updated: "2026-09-09"
+repo_created: "2014-09-14"
+repo_release: "1.0.19"
+repo_release_date: "2026-09-06"
 ---

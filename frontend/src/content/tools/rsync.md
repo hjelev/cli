@@ -55,5 +55,10 @@ tags:
   - incremental-transfer
 logo: https://cli.masoko.net/uploads/rsync/logo.png
 updated: '2026-12-10'
+repo_stars: 5414
+repo_updated: "2026-12-06"
+repo_created: "2020-05-25"
+repo_release: "v3.5.2"
+repo_release_date: "2026-11-03"
 comments: []
 ---

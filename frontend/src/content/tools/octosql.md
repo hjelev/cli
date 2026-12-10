@@ -54,4 +54,9 @@ media: >-
   https://raw.githubusercontent.com/cube2222/octosql/main/images/octosql-demo.gif
 logo: https://raw.githubusercontent.com/cube2222/octosql/main/images/logo.png
 updated: '2026-12-10'
+repo_stars: 5277
+repo_updated: "2024-05-26"
+repo_created: "2019-03-03"
+repo_release: "v0.13.0"
+repo_release_date: "2024-05-11"
 ---
