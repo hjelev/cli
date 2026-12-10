@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-389-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-390-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**389 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**390 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (41) · [Shell & Terminal](#shell--terminal) (28) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (11) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (27) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (21) · [Databases & SQL](#databases--sql) (9) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (9)
+[File Management](#file-management) (41) · [Shell & Terminal](#shell--terminal) (28) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (11) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (28) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (21) · [Databases & SQL](#databases--sql) (9) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (9)
 
 ### File Management
 
@@ -203,6 +203,7 @@
 |------|-------------|----------|---------|-------|
 | [asciinema](https://asciinema.org) | Terminal session recorder, streamer and player 📹 | Rust | 18k (+36) | [Repo](https://github.com/asciinema/asciinema), [Website](https://asciinema.org) |
 | [ast-grep](https://ast-grep.github.io/) | ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust | Rust | 17.1k (+389) | [Repo](https://github.com/ast-grep/ast-grep), [Website](https://ast-grep.github.io/) |
+| [binsider](https://binsider.dev/) | Analyze ELF binaries like a boss 😼🕵️‍♂️ | Rust | – | [Repo](https://github.com/orhun/binsider), [Website](https://binsider.dev/) |
 | [blink](https://github.com/jart/blink) | tiniest x86-64-linux emulator | C | 7.6k (+8) | [Repo](https://github.com/jart/blink) |
 | [cloc](https://github.com/AlDanial/cloc) | cloc counts blank lines, comment lines, and physical lines of source code in many programming… | Perl | 23.7k (+25) | [Repo](https://github.com/AlDanial/cloc) |
 | [ComChan](https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki) | A Blazingly Fast Minimal Serial Monitor with serial plottter TUI and more | Rust | 180 (+1) | [Repo](https://github.com/Vaishnav-Sabari-Girish/ComChan), [Website](https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki) |
