@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-395-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-396-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**395 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**396 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (11) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (28) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (8) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (21) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (11)
+[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (11) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (28) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (9) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (21) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (11)
 
 ### File Management
 
@@ -412,6 +412,7 @@
 | [hashcat](https://hashcat.net/hashcat/) | World's fastest and most advanced password recovery utility | C | 27.5k (+77) | [Repo](https://github.com/hashcat/hashcat), [Website](https://hashcat.net/hashcat/) |
 | [mitmproxy](https://mitmproxy.org) | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. | Python | 47.4k (+225) | [Repo](https://github.com/mitmproxy/mitmproxy), [Website](https://mitmproxy.org) |
 | [radare2](https://www.radare.org) | UNIX-like reverse engineering framework and command-line toolset | C | 25.6k (+101) | [Repo](https://github.com/radareorg/radare2), [Website](https://www.radare.org) |
+| [rizin](https://rizin.re) | UNIX-like reverse engineering framework and command-line toolset. | C | – | [Repo](https://github.com/rizinorg/rizin), [Website](https://rizin.re) |
 | [sherlock](https://sherlockproject.xyz) | Hunt down social media accounts by username across social networks | Python | 122k (+4.4k) | [Repo](https://github.com/sherlock-project/sherlock), [Website](https://sherlockproject.xyz) |
 
 ### DevOps & Cloud
