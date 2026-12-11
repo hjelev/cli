@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-398-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-399-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**398 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**399 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (11) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (29) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (13) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (9) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (21) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (12)
+[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (11) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (29) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (14) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (19) · [Video & Images](#video--images) (8) · [Security](#security) (9) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (21) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (12)
 
 ### File Management
 
@@ -327,6 +327,7 @@
 |------|-------------|----------|---------|-------|
 | [aerc](https://aerc-mail.org/) | aerc is an email client for your terminal. | Go | 313 (+1) | [Repo](https://github.com/rjarry/aerc), [Website](https://aerc-mail.org/) |
 | [cliflux](https://github.com/spencerwi/cliflux) | A terminal client for Miniflux RSS reader | Rust | 43 | [Repo](https://github.com/spencerwi/cliflux) |
+| [devzat](https://github.com/quackduck/devzat) | The devs are over here at devzat, chat over SSH! | Go | – | [Repo](https://github.com/quackduck/devzat) |
 | [himalaya](https://pimalaya.org) | CLI to manage emails | Rust | 7.8k (+118) | [Repo](https://github.com/pimalaya/himalaya), [Website](https://pimalaya.org) |
 | [iamb](https://iamb.chat) | A Matrix client for Vim addicts | Rust | 1.3k (+3) | [Repo](https://github.com/ulyssa/iamb), [Website](https://iamb.chat) |
 | [matcha](https://matcha.email) | A beautiful and functional email client for your terminal, built with Go and the charming Bubble… | Go | 1.3k (+22) | [Repo](https://github.com/floatpane/matcha), [Website](https://matcha.email) |
