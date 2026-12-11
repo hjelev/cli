@@ -51,9 +51,9 @@ tags:
 media: https://github.com/jj-vcs/jj/raw/main/demos/git_compat.png
 logo: https://github.com/jj-vcs/jj/raw/main/docs/images/jj-logo.svg
 updated: '2026-08-21'
-repo_stars: 32851
-repo_stars_recent: 206
-repo_updated: "2026-12-10"
+repo_stars: 32864
+repo_stars_recent: 208
+repo_updated: "2026-12-11"
 repo_created: "2020-12-18"
 repo_release: "v0.48.0"
 repo_release_date: "2026-12-03"

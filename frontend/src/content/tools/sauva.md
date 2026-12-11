@@ -39,7 +39,7 @@ logo: https://avatars.githubusercontent.com/u/31386431?v=4
 updated: '2026-10-20'
 repo_stars: 112
 repo_stars_recent: 0
-repo_updated: "2026-12-10"
+repo_updated: "2026-12-11"
 repo_created: "2026-09-17"
 repo_release: "v0.8.0"
 repo_release_date: "2026-12-08"

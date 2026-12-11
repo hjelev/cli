@@ -53,7 +53,7 @@ tags:
 media: https://www.visidata.org/videos/freq-move-row.mp4
 logo: https://cli.masoko.net/uploads/visidata/logo.png
 updated: '2026-07-15'
-repo_stars: 9527
+repo_stars: 9529
 repo_stars_recent: 43
 repo_updated: "2026-12-03"
 repo_created: "2016-10-27"

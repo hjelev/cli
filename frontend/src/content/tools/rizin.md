@@ -62,4 +62,9 @@ tags:
 media: https://rizin.re/images/rizin-demo.gif
 logo: https://raw.githubusercontent.com/rizinorg/rizin/dev/doc/img/rizin.svg
 updated: '2026-12-11'
+repo_stars: 4298
+repo_updated: "2026-12-11"
+repo_created: "2020-09-30"
+repo_release: "v0.9.1"
+repo_release_date: "2026-06-29"
 ---

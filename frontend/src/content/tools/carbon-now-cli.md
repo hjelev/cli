@@ -39,7 +39,7 @@ tags:
 media: https://raw.githubusercontent.com/mixn/carbon-now-cli/master/static/demo.gif
 logo: https://cli.masoko.net/uploads/carbon-now-cli/logo.png
 updated: '2026-12-08'
-repo_stars: 6037
+repo_stars: 6036
 repo_stars_recent: 0
 repo_updated: "2025-11-14"
 repo_created: "2018-07-02"

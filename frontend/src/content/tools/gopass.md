@@ -46,9 +46,9 @@ tags:
 media: https://github.com/gopasspw/gopass/raw/master/docs/showcase.png
 logo: https://github.com/gopasspw/gopass/raw/master/docs/logo.png
 updated: '2026-10-20'
-repo_stars: 7367
-repo_stars_recent: 33
-repo_updated: "2026-12-10"
+repo_stars: 7371
+repo_stars_recent: 36
+repo_updated: "2026-12-11"
 repo_created: "2017-02-02"
 repo_release: "v1.17.8"
 repo_release_date: "2026-12-10"

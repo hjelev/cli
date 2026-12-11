@@ -56,9 +56,9 @@ media: >-
   https://raw.githubusercontent.com/orhun/gpg-tui/master/demo/gpg-tui-showcase.gif
 logo: https://cli.masoko.net/uploads/gpg-tui/logo.png
 updated: '2026-07-13'
-repo_stars: 1783
-repo_stars_recent: 4
-repo_updated: "2026-12-05"
+repo_stars: 1784
+repo_stars_recent: 5
+repo_updated: "2026-12-11"
 repo_created: "2020-12-26"
 repo_release: "v0.11.2"
 repo_release_date: "2026-04-23"

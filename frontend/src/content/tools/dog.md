@@ -49,7 +49,7 @@ tags:
 media: https://github.com/ogham/dog/raw/master/dog-screenshot.png
 logo: https://avatars.githubusercontent.com/u/503760?v=4
 updated: '2026-12-08'
-repo_stars: 6697
+repo_stars: 6696
 repo_stars_recent: 0
 repo_updated: "2024-05-29"
 repo_created: "2020-04-25"

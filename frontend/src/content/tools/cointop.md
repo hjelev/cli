@@ -66,4 +66,9 @@ tags:
 media: https://cli.masoko.net/uploads/cointop/media.png
 logo: https://cli.masoko.net/uploads/cointop/logo.png
 updated: '2026-12-11'
+repo_stars: 4383
+repo_updated: "2024-04-07"
+repo_created: "2018-03-29"
+repo_release: "v1.6.10"
+repo_release_date: "2021-11-07"
 ---

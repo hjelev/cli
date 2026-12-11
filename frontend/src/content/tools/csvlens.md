@@ -36,9 +36,9 @@ tags:
 media: https://github.com/YS-L/csvlens/raw/main/.github/demo.gif
 logo: https://avatars.githubusercontent.com/u/2175543?v=4
 updated: '2026-07-18'
-repo_stars: 4057
-repo_stars_recent: 5
-repo_updated: "2026-12-10"
+repo_stars: 4059
+repo_stars_recent: 7
+repo_updated: "2026-12-11"
 repo_created: "2021-08-14"
 repo_release: "v0.15.1"
 repo_release_date: "2026-01-08"

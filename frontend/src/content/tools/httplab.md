@@ -49,4 +49,9 @@ media: https://raw.githubusercontent.com/qustavo/httplab/master/images/screencas
 logo: >-
   https://raw.githubusercontent.com/qustavo/httplab/master/images/httplab_logo.png
 updated: '2026-12-11'
+repo_stars: 4142
+repo_updated: "2024-02-05"
+repo_created: "2017-02-08"
+repo_release: "v0.4.0"
+repo_release_date: "2017-10-31"
 ---

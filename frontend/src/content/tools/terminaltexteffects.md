@@ -45,4 +45,9 @@ media: >-
   https://chrisbuilds.github.io/terminaltexteffects/img/effects_demos/beams_demo.webp
 logo: https://cli.masoko.net/uploads/terminaltexteffects/logo.png
 updated: '2026-12-11'
+repo_stars: 4336
+repo_updated: "2026-12-11"
+repo_created: "2023-07-24"
+repo_release: "release-0.15.0"
+repo_release_date: "2026-05-10"
 ---

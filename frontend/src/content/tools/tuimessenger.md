@@ -53,7 +53,7 @@ logo: https://github.com/whyyor/tuimessenger/raw/main/assets/icon.svg
 updated: '2026-12-03'
 repo_stars: 238
 repo_stars_recent: 79
-repo_updated: "2026-12-10"
+repo_updated: "2026-12-11"
 repo_created: "2026-11-07"
 repo_release: "v0.1.8"
 repo_release_date: "2026-12-03"
