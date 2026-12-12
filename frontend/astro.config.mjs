@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import fs from 'node:fs';
 import sitemap from '@astrojs/sitemap';
 import { getThinListingPaths } from './scripts/lib/thin-listings.ts';
 import { getSitemapLastmods } from './scripts/lib/sitemap-lastmod.ts';
@@ -16,6 +17,20 @@ const lastmods = getSitemapLastmods();
 /** @param {string} pathname */
 const isFormPage = (pathname) =>
 	pathname.startsWith('/auth/') || pathname === '/submit/' || pathname.endsWith('/edit/');
+
+// Any other page that ended up noindex (e.g. tag pages below
+// MIN_INDEXABLE_TAG_LISTINGS): the sitemap runs after the HTML is written, so
+// read the page's robots meta instead of repeating each page's rule here.
+const OUT_DIR = new URL('./dist/', import.meta.url);
+/** @param {string} pathname */
+const isNoindexPage = (pathname) => {
+	try {
+		const html = fs.readFileSync(new URL(`.${pathname}index.html`, OUT_DIR), 'utf8');
+		return /<meta name="robots" content="noindex/.test(html);
+	} catch {
+		return false;
+	}
+};
 
 // https://astro.build/config
 export default defineConfig({
@@ -48,7 +63,11 @@ export default defineConfig({
 		sitemap({
 			filter: (page) => {
 				const { pathname } = new URL(page);
-				return !isFormPage(pathname) && !thinPaths.some((thinPath) => pathname.startsWith(thinPath));
+				return (
+					!isFormPage(pathname) &&
+					!thinPaths.some((thinPath) => pathname.startsWith(thinPath)) &&
+					!isNoindexPage(pathname)
+				);
 			},
 			serialize: (item) => {
 				const lastmod = lastmods.get(new URL(item.url).pathname);

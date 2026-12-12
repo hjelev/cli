@@ -731,7 +731,7 @@ span.tool-logo {
 	gap: 0.25rem 0.6rem;
 }
 
-.tool-card h2 {
+.tool-card :is(h2, h3) {
 	font-size: 1.125rem;
 	font-weight: 700;
 	letter-spacing: -0.015em;
@@ -1876,4 +1876,79 @@ dd {
 	.logo-wall a {
 		transition: none;
 	}
+}
+
+/* One-line lead under a section heading (e.g. a tool page's alternatives). */
+.section-intro {
+	max-width: 70ch;
+	margin: 0 0 1rem;
+	color: var(--fg-dim);
+	text-wrap: pretty;
+}
+
+/* Side-by-side table on alternatives and collection pages. */
+.compare-scroll {
+	max-width: 100%;
+	overflow-x: auto;
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+}
+
+.compare-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.925rem;
+}
+
+.compare-table :where(th, td) {
+	padding: 0.55rem 0.8rem;
+	text-align: left;
+	vertical-align: top;
+	border-bottom: 1px solid var(--border);
+}
+
+.compare-table tbody tr:last-child :where(th, td) {
+	border-bottom: 0;
+}
+
+.compare-table thead th {
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	color: var(--fg-dim);
+	white-space: nowrap;
+	background: var(--panel-hi);
+}
+
+.compare-table tbody th {
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.compare-table td:nth-child(2) {
+	min-width: 18rem;
+	color: var(--fg-dim);
+}
+
+.compare-table .num {
+	text-align: right;
+	white-space: nowrap;
+}
+
+.compare-table code {
+	white-space: nowrap;
+}
+
+/* Hand-written "In short" summary above a tool's README-derived description. */
+.tool-blurb {
+	max-width: 70ch;
+	margin: 0 0 1.25rem;
+	padding: 0.85rem 1.1rem;
+	font-size: 1.02rem;
+	line-height: 1.6;
+	background: var(--panel-hi);
+	border-left: 3px solid var(--accent-green);
+	border-radius: 0 var(--radius) var(--radius) 0;
+	text-wrap: pretty;
 }

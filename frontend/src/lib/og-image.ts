@@ -76,6 +76,8 @@ export interface OgCard {
 	tags: string[];
 	path: string;
 	meta: string;
+	// Shown verbatim in place of the #tags line (hub cards list tool names).
+	list?: string;
 }
 
 // Rendering is ~140ms per card and there's one per tool, so finished PNGs are
@@ -119,9 +121,11 @@ export async function renderOgImage(card: OgCard): Promise<Buffer> {
 
 // The embedded font only covers Latin; drop emoji so they don't render as tofu.
 async function renderCard(card: OgCard): Promise<Buffer> {
-	const title = truncate(stripEmoji(card.title), 40);
-	const titleSize = title.length > 26 ? 64 : title.length > 14 ? 84 : 104;
-	const tags = card.tags.slice(0, 5).map((tag) => `#${tag.toLowerCase().replace(/\s+/g, '-')}`).join(' ');
+	// Tool names fit in 40 chars; hub titles ("Disk usage analyzers: modern
+	// alternatives to du and df") get a smaller size and two lines.
+	const title = truncate(stripEmoji(card.title), 64);
+	const titleSize = title.length > 40 ? 52 : title.length > 26 ? 64 : title.length > 14 ? 84 : 104;
+	const tags = card.list ?? card.tags.slice(0, 5).map((tag) => `#${tag.toLowerCase().replace(/\s+/g, '-')}`).join(' ');
 
 	const tree = h(
 		'div',

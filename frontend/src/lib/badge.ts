@@ -17,12 +17,16 @@ const HEIGHT = 20;
 const escapeXml = (s: string) =>
 	s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+const labelText = LABEL.length * CHAR_WIDTH;
+const messageText = MESSAGE.length * CHAR_WIDTH;
+const labelWidth = Math.round(labelText + PAD_X * 2);
+const messageWidth = Math.round(messageText + PAD_X * 2);
+// Same for every tool (the text is fixed), so pages can reserve the space.
+export const BADGE_WIDTH = labelWidth + messageWidth;
+export const BADGE_HEIGHT = HEIGHT;
+
 export function renderBadge(toolName: string): string {
-	const labelText = LABEL.length * CHAR_WIDTH;
-	const messageText = MESSAGE.length * CHAR_WIDTH;
-	const labelWidth = Math.round(labelText + PAD_X * 2);
-	const messageWidth = Math.round(messageText + PAD_X * 2);
-	const width = labelWidth + messageWidth;
+	const width = BADGE_WIDTH;
 	const title = escapeXml(`${toolName} is listed on The Terminal Index`);
 	const text = (x: number, len: number, s: string) =>
 		`<text x="${x}" y="14" textLength="${len.toFixed(1)}" lengthAdjust="spacingAndGlyphs">${escapeXml(s)}</text>`;

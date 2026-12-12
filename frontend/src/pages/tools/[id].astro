@@ -7,7 +7,8 @@ import { getRelatedTools } from '../../lib/tools';
 import { getReservedSlugs, filterDisplayTags, getIndexableTagSlugs } from '../../lib/tag-filter';
 import { formatAge } from '../../lib/repo-age';
 import { softwareLd, toolDescription, toolTitle } from '../../lib/seo';
-import { badgeSnippets, VERIFIED_TITLE } from '../../lib/badge';
+import { TOOL_SEO } from '../../lib/seo-overrides';
+import { BADGE_HEIGHT, BADGE_WIDTH, badgeSnippets, VERIFIED_TITLE } from '../../lib/badge';
 import { RECENT_STARS_TITLE, formatRecentStars } from '../../lib/trending';
 import { guidesForTool } from '../../lib/guides';
 import { stripLeadingEmoji } from '../../lib/text';
@@ -56,6 +57,8 @@ const starHistoryChart = (theme?: 'dark') =>
 	`https://api.star-history.com/svg?repos=${githubRepo}&type=Date${theme ? `&theme=${theme}` : ''}`;
 
 const seeAlso = guidesForTool(tool.id);
+// Hand-written summary for high-traffic tools (see lib/seo-overrides.ts).
+const blurb = TOOL_SEO[tool.id]?.blurb;
 
 const badge = badgeSnippets(Astro.site!, tool.id, data.name);
 
@@ -177,11 +180,12 @@ const youTubeId = data.media ? getYouTubeId(data.media) : undefined;
 						/>
 					: getMediaKind(data.media) === 'video'
 						? <video class="media" src={data.media} autoplay loop muted playsinline controls />
-						: <img class="media" src={data.media} alt={`${data.name} demo`} />
+						: <img class="media" src={data.media} alt={`${data.name} demo`} decoding="async" fetchpriority="high" />
 			)}
 
 			<section class="man-section">
 				<h2>About</h2>
+				{blurb && <p class="tool-blurb">{blurb}</p>}
 				<div class="description" set:html={descriptionHtml} />
 				<div class="content">
 					<Content />
@@ -197,7 +201,10 @@ const youTubeId = data.media ? getYouTubeId(data.media) : undefined;
 							<img
 								src={starHistoryChart()}
 								alt={`Star history chart for ${githubRepo}`}
+								width="800"
+								height="533"
 								loading="lazy"
+								decoding="async"
 								onerror="this.closest('section').hidden = true"
 							/>
 						</picture>
@@ -300,7 +307,7 @@ const youTubeId = data.media ? getYouTubeId(data.media) : undefined;
 					? <p><span class="badge-verified">✓ Verified.</span> {data.name}'s README links back to this listing, so it's ranked first in the directory.</p>
 					: <p>Maintain {data.name}? Add this badge to your README: listings that link back are marked verified and ranked first in the directory. It's checked once a day.</p>}
 				<p class="badge-preview">
-					<a href={`/tools/${tool.id}/`}><img src={`/badge/${tool.id}.svg`} alt={`${data.name} on The Terminal Index`} height="20" /></a>
+					<a href={`/tools/${tool.id}/`}><img src={`/badge/${tool.id}.svg`} alt={`${data.name} on The Terminal Index`} width={BADGE_WIDTH} height={BADGE_HEIGHT} loading="lazy" /></a>
 				</p>
 				{!data.repo_badge && (
 					<details class="badge-code">
@@ -363,8 +370,11 @@ const youTubeId = data.media ? getYouTubeId(data.media) : undefined;
 
 	{relatedTools.length > 0 && (
 		<section class="man-section">
-			<h2>Related tools</h2>
-			<ul id="tool-grid">{relatedTools.map((t) => <ToolCard tool={t} reservedSlugs={reservedSlugs} />)}</ul>
+			<h2>Alternatives to {data.name}</h2>
+			<p class="section-intro">
+				Similar tools to {data.name}: other {data.category.toLowerCase()} tools and projects that share its tags, closest match first.
+			</p>
+			<ul id="tool-grid">{relatedTools.map((t) => <ToolCard tool={t} reservedSlugs={reservedSlugs} headingLevel="h3" />)}</ul>
 		</section>
 	)}
 </BaseLayout>

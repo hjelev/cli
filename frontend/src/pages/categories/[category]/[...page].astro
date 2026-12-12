@@ -11,7 +11,7 @@ import CategoryNav from '../../../components/CategoryNav.astro';
 import ToolCard from '../../../components/ToolCard.astro';
 import Pagination from '../../../components/Pagination.astro';
 import TileIcon from '../../../components/TileIcon.astro';
-import { itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
+import { hubOgImage, itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
 
 export const getStaticPaths = (async ({ paginate }) => {
 	const tools = await getCollection('tools');
@@ -42,6 +42,7 @@ const metaDescription = pagedDescription(
 	title={pageTitle(`${category} CLI Tools`, page.currentPage)}
 	description={metaDescription}
 	jsonLd={[itemListLd(page.data, page.start)]}
+	ogImage={hubOgImage('categories', slugify(category))}
 	editHref={`/categories/${slugify(category)}/edit/`}
 	noindex={page.total < MIN_INDEXABLE_LISTINGS}
 	breadcrumb={[{ label: 'Categories', href: '/categories/' }, { label: category }]}

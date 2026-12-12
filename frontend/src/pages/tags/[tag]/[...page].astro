@@ -3,7 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection } from 'astro:content';
 import { sortForListing } from '../../../lib/tools';
 import { getReservedSlugs, groupTagsBySlug } from '../../../lib/tag-filter';
-import { PAGE_SIZE, MIN_INDEXABLE_LISTINGS } from '../../../lib/config';
+import { PAGE_SIZE, MIN_INDEXABLE_LISTINGS, MIN_INDEXABLE_TAG_LISTINGS } from '../../../lib/config';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ToolCard from '../../../components/ToolCard.astro';
 import Pagination from '../../../components/Pagination.astro';
@@ -14,7 +14,8 @@ export const getStaticPaths = (async ({ paginate }) => {
 	const reservedSlugs = getReservedSlugs(tools);
 	// One page (set) per tag slug, listing every tool whose tags map to it.
 	// Tags below MIN_INDEXABLE_LISTINGS get no page at all (see
-	// getIndexableTagSlugs), so every generated tag page is indexable.
+	// getIndexableTagSlugs); those below MIN_INDEXABLE_TAG_LISTINGS get a page
+	// for visitors but are noindex (see config.ts).
 	return [...groupTagsBySlug(tools, reservedSlugs).entries()]
 		.filter(([, group]) => group.toolIds.size >= MIN_INDEXABLE_LISTINGS)
 		.flatMap(([slug, group]) =>
@@ -35,11 +36,12 @@ const { page, tag, reservedSlugs } = Astro.props;
 <BaseLayout
 	title={pageTitle(`#${tag} CLI Tools`, page.currentPage)}
 	description={pagedDescription(
-		`${page.total} command-line tool${page.total === 1 ? '' : 's'} tagged ${tag}: ${sampleNames(page.data)}.`,
+		`${page.total} open-source CLI and TUI tools tagged ${tag}, including ${sampleNames(page.data)}. Compare stars, languages and install commands.`,
 		page.currentPage,
 		page.lastPage,
 	)}
 	jsonLd={[itemListLd(page.data, page.start)]}
+	noindex={page.total < MIN_INDEXABLE_TAG_LISTINGS}
 	breadcrumb={[{ label: 'Tags', href: '/tags/' }, { label: tag }]}
 >
 	<header class="page-head">
