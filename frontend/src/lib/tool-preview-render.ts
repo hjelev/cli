@@ -1,4 +1,4 @@
-import { marked } from 'marked';
+import { renderMarkdown } from './markdown';
 import { getAsciinemaId, getMediaKind, getYouTubeEmbedUrl, getYouTubeId } from './media';
 import { slugify } from './slug';
 import type { UploadableField } from './upload';
@@ -121,7 +121,7 @@ function buildDescription(candidate: PreviewCandidate): HTMLElement {
 	section.append(el('h2', { text: 'Description' }));
 	const description = str(candidate.description);
 	if (description) {
-		section.append(el('div', { className: 'description', html: marked.parse(description, { async: false }) }));
+		section.append(el('div', { className: 'description', html: renderMarkdown(description) }));
 	} else {
 		const div = el('div', { className: 'description' });
 		div.append(placeholder('No description yet.'));

@@ -80,21 +80,25 @@ export const commentSchema = z.object({
 	date: z.string(),
 });
 
+// Listing URLs end up as href/src attributes, so only allow web URLs:
+// z.url() alone also accepts javascript: and data:.
+const webUrl = z.url({ protocol: /^https?$/ });
+
 export const toolSchema = z.object({
 	name: z.string(),
 	category: z.enum(CATEGORIES),
 	short_description: z.string(),
 	description: z.string(),
-	repository_url: z.url(),
-	website: z.url().optional(),
+	repository_url: webUrl,
+	website: webUrl.optional(),
 	author: z.string(),
 	license: z.string(),
 	language: z.string(),
 	installation: z.array(installMethodSchema).min(1),
 	platforms: z.array(z.string()),
 	tags: z.array(z.string()),
-	media: z.url().optional(),
-	logo: z.url().optional(),
+	media: webUrl.optional(),
+	logo: webUrl.optional(),
 	// ISO YYYY-MM-DD date the tool's content was last changed. Stamped on
 	// submission; preserved (never bumped) by the comments Worker path.
 	updated: z.string().optional(),

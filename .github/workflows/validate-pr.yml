@@ -5,6 +5,7 @@ on:
     paths:
       - 'frontend/src/content/tools/**/*.md'
       - 'frontend/src/content/categories/**/*.md'
+      - 'frontend/public/uploads/**'
 
 jobs:
   validate:

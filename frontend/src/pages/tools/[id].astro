@@ -1,6 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
-import { marked } from 'marked';
+import { renderMarkdown } from '../../lib/markdown';
 import { getAsciinemaId, getMediaKind, getYouTubeEmbedUrl, getYouTubeId } from '../../lib/media';
 import { slugify } from '../../lib/slug';
 import { getRelatedTools } from '../../lib/tools';
@@ -30,7 +30,7 @@ const { tool, relatedTools, reservedSlugs, indexableTagSlugs } = Astro.props;
 const { data } = tool;
 const { Content } = await render(tool);
 
-const descriptionHtml = marked.parse(data.description, { async: false });
+const descriptionHtml = renderMarkdown(data.description);
 
 const comments = [...(data.comments ?? [])].sort((a, b) => b.date.localeCompare(a.date));
 const fmtDate = (iso: string) => (iso ? iso.slice(0, 10) : '');

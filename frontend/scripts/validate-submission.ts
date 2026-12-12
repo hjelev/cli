@@ -3,6 +3,7 @@ import path from 'node:path';
 import { parseCategoryFile, parseToolFile } from './lib/load-tool.ts';
 import { SITE_ORIGIN, TARGET_OWNER } from '../src/lib/config.ts';
 import { checkRepoStars } from '../src/lib/repo-stars.ts';
+import { findSvgProblems } from './lib/svg-safety.ts';
 
 const repoRoot = path.resolve(import.meta.dirname, '..');
 // `git diff --name-only` prints paths relative to the git top-level, even when
@@ -25,8 +26,36 @@ const changedFiles = diffOutput
 	.map((line) => line.trim())
 	.filter(Boolean);
 
+let hasErrors = false;
+
+// SVG uploads are checked on their own, since a PR can add one without
+// touching a listing.
+const changedSvgs = execFileSync(
+	'git',
+	['diff', '--name-only', '--diff-filter=d', baseSha, headSha, '--', 'public/uploads/**/*.svg'],
+	{ cwd: repoRoot, encoding: 'utf8' },
+)
+	.split('\n')
+	.map((line) => line.trim())
+	.filter(Boolean);
+
+for (const svgPath of changedSvgs) {
+	const svg = execFileSync('git', ['show', `${headSha}:${svgPath}`], { cwd: gitRoot, encoding: 'utf8' });
+	const problems = findSvgProblems(svg);
+	if (problems.length > 0) {
+		hasErrors = true;
+		console.error(`❌ ${svgPath}: SVG contains active content (${problems.join(', ')}). Remove it or upload a PNG instead.`);
+	} else {
+		console.log(`✅ ${svgPath}: SVG is static`);
+	}
+}
+
 if (changedFiles.length === 0) {
-	console.log('No tool or category submission files changed — nothing to validate.');
+	if (hasErrors) {
+		console.error('\nValidation failed.');
+		process.exit(1);
+	}
+	console.log('No tool or category submission files changed — nothing else to validate.');
 	process.exit(0);
 }
 
@@ -74,7 +103,6 @@ function existsAt(sha: string, relativePath: string): boolean {
 	}
 }
 
-let hasErrors = false;
 
 for (const relativePath of changedFiles) {
 	const fullPath = path.resolve(gitRoot, relativePath);
