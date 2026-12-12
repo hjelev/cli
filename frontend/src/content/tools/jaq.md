@@ -51,4 +51,9 @@ tags:
 media: https://cli.masoko.net/uploads/jaq/media.jpg
 logo: https://avatars.githubusercontent.com/u/864342?v=4
 updated: '2026-12-12'
+repo_stars: 3872
+repo_updated: "2026-12-10"
+repo_created: "2020-12-05"
+repo_release: "v3.2.0"
+repo_release_date: "2026-11-19"
 ---
