@@ -108,6 +108,7 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 				<option value="stars">Most stars</option>
 				<option value="trending">Trending (2 weeks)</option>
 				<option value="verified">Verified only</option>
+				<option value="commented">With comments</option>
 			</select>
 		</div>
 	</section>
@@ -144,6 +145,8 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 			recent: number | null;
 			created: string | null;
 			verified: boolean;
+			comments: number;
+			commented: string | null;
 			search: string;
 		}
 
@@ -237,6 +240,7 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 			meta.className = 'tool-meta';
 			meta.append(span('', tool.language), span('', tool.category));
 			if (tool.created) meta.append(span('', formatAge(tool.created), `Created ${tool.created.slice(0, 10)}`));
+			if (tool.comments > 0) meta.append(span('comment-count', `${tool.comments} comment${tool.comments === 1 ? '' : 's'}`));
 
 			const tags = document.createElement('ul');
 			tags.className = 'tags';
@@ -331,6 +335,7 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 			const sortByStars = sortFilter.value === 'stars';
 			const sortByTrending = sortFilter.value === 'trending';
 			const verifiedOnly = sortFilter.value === 'verified';
+			const commentedOnly = sortFilter.value === 'commented';
 			const filtering = query !== '' || category !== '' || language !== '' || sortFilter.value !== '';
 
 			syncUrl();
@@ -370,7 +375,8 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 				const matchesQuery = !query || tool.search.includes(query);
 				const matchesLanguage = !language || tool.language === language;
 				const matchesVerified = !verifiedOnly || tool.verified;
-				return matchesQuery && matchesLanguage && matchesVerified;
+				const matchesCommented = !commentedOnly || tool.comments > 0;
+				return matchesQuery && matchesLanguage && matchesVerified && matchesCommented;
 			});
 			updateCategoryCounts(candidates);
 			const matches = candidates.filter((tool) => !category || tool.category === category);
@@ -378,6 +384,8 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 			// (trending ties fall back to total stars).
 			// With a query, rank by relevance first; the stable sort keeps the chosen order within a tier.
 			if (sortByStars) matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
+			// Most recently discussed first.
+			if (commentedOnly) matches.sort((a, b) => (b.commented ?? '').localeCompare(a.commented ?? ''));
 			if (sortByTrending) matches.sort((a, b) => (b.recent ?? -1) - (a.recent ?? -1) || (b.stars ?? -1) - (a.stars ?? -1));
 			if (query) matches.sort((a, b) => relevance(b, query) - relevance(a, query));
 
