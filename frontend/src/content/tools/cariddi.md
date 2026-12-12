@@ -62,4 +62,9 @@ tags:
 media: https://raw.githubusercontent.com/edoardottt/images/main/cariddi/cariddi.gif
 logo: https://cli.masoko.net/uploads/cariddi/logo.png
 updated: '2026-12-12'
+repo_stars: 3983
+repo_updated: "2026-12-03"
+repo_created: "2021-04-27"
+repo_release: "v1.4.6"
+repo_release_date: "2026-03-29"
 ---
