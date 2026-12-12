@@ -383,7 +383,7 @@
 | [ncspot](https://github.com/hrkfdn/ncspot) | Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes. | Rust | 6.8k (+3) | [Repo](https://github.com/hrkfdn/ncspot) |
 | [NoctaVox](https://github.com/Jaxx497/NoctaVox) | Local TUI Music Player | Rust | 388 (+3) | [Repo](https://github.com/Jaxx497/NoctaVox) |
 | [rmpc](https://rmpc.mierak.dev) | A modern, configurable, terminal based MPD Client with album art support via various terminal image… | Rust | 3.6k (+38) | [Repo](https://github.com/mierak/rmpc), [Website](https://rmpc.mierak.dev) |
-| [smolify](https://github.com/lunguini/smolify) | A small, fast Spotify client for the terminal, desktop and web. | Go | – | [Repo](https://github.com/lunguini/smolify) |
+| [smolify](https://github.com/lunguini/smolify) | A small, fast Spotify client for the terminal, desktop and web. | Go | 20 | [Repo](https://github.com/lunguini/smolify) |
 | [spotatui](https://spotatui.com) | A fast, standalone terminal music player in Rust: native Spotify streaming plus local, Subsonic,… | Rust | 1.9k (+58) | [Repo](https://github.com/LargeModGames/spotatui), [Website](https://spotatui.com) |
 | [spotify-player](https://github.com/aome510/spotify-player) | A Spotify player in the terminal with full feature parity | Rust | 7.4k (+22) | [Repo](https://github.com/aome510/spotify-player) |
 | [spotify-tui](https://github.com/Rigellute/spotify-tui) | Spotify for the terminal written in Rust 🚀 | Rust | 19.5k (+16) | [Repo](https://github.com/Rigellute/spotify-tui) |
