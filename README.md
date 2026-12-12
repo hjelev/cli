@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-410-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-411-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**410 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**411 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (30) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (29) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (14) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (13)
+[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (30) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (29) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (14) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (14)
 
 ### File Management
 
@@ -557,6 +557,7 @@
 | [Mole](https://mole.fit) | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI,… | Shell | 78k (+1.5k) | [Repo](https://github.com/tw93/mole), [Website](https://mole.fit) |
 | [pastel](https://github.com/sharkdp/pastel) | A command-line tool to generate, analyze, convert and manipulate colors | Rust | 6.7k (+4) | [Repo](https://github.com/sharkdp/pastel) |
 | [sauva](https://lusingander.github.io/sauva/) | Terminal Unicode Explorer 🪄 | Rust | 112 | [Repo](https://github.com/lusingander/sauva), [Website](https://lusingander.github.io/sauva/) |
+| [Surge](https://surgedm.github.io) | Blazing fast TUI download manager built in Go for power users | Go | 3.7k | [Repo](https://github.com/SurgeDM/Surge), [Website](https://surgedm.github.io) |
 | [terminaltexteffects](https://chrisbuilds.github.io/terminaltexteffects/) | TerminalTextEffects (TTE) is a terminal visual effects engine, application, and Python library. | Python | 4.3k | [Repo](https://github.com/ChrisBuilds/terminaltexteffects), [Website](https://chrisbuilds.github.io/terminaltexteffects/) |
 | [ticker](https://github.com/achannarasappa/ticker) | Track stocks, crypto, and derivatives prices and positions in real time from your terminal | Go | 6.3k (+4) | [Repo](https://github.com/achannarasappa/ticker) |
 | [topgrade](https://github.com/topgrade-rs/topgrade) | Upgrade all the things | Rust | 4.9k (+6) | [Repo](https://github.com/topgrade-rs/topgrade) |
