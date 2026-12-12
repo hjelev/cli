@@ -50,4 +50,9 @@ tags:
 media: https://cli.masoko.net/uploads/tproxy/media.png
 logo: https://go-zero.dev/_astro/logo.D3t9r_YR_uToCh.webp
 updated: '2026-12-12'
+repo_stars: 3712
+repo_updated: "2026-11-27"
+repo_created: "2022-06-14"
+repo_release: "v0.9.2"
+repo_release_date: "2025-12-25"
 ---
