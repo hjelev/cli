@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-403-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-404-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**403 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**404 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (11) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (29) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (14) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (22) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (13)
+[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (10) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (21) · [Development Tools](#development-tools) (29) · [HTTP & API Clients](#http--api-clients) (9) · [Git](#git) (24) · [Networking](#networking) (28) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (14) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (22) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (13)
 
 ### File Management
 
@@ -169,6 +169,7 @@
 | [hledger](https://hledger.org) | Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces. | Haskell | 4.9k | [Repo](https://github.com/hledgerorg/hledger), [Website](https://hledger.org) |
 | [jira-cli](https://github.com/ankitpokhrel/jira-cli) | 🔥 Feature-rich interactive Jira command line. | Go | 6.1k (+3) | [Repo](https://github.com/ankitpokhrel/jira-cli) |
 | [mdp](https://github.com/visit1985/mdp) | A command-line based markdown presentation tool. | C | 5.3k (+1) | [Repo](https://github.com/visit1985/mdp) |
+| [newsboat](https://newsboat.org/) | An RSS/Atom feed reader for text terminals | C++ | 4k | [Repo](https://github.com/newsboat/newsboat), [Website](https://newsboat.org/) |
 | [tuxedo](https://github.com/webstonehq/tuxedo) | A fast, keyboard-driven terminal UI for todo.txt. | Rust | 1.9k (+10) | [Repo](https://github.com/webstonehq/tuxedo) |
 | [wtf](http://wtfutil.com) | The personal information dashboard for your terminal | Go | 17.2k (+3) | [Repo](https://github.com/wtfutil/wtf), [Website](http://wtfutil.com) |
 | [zeit](https://zeit.observer) | Zeit, erfassen. A command line tool for tracking time. | Go | 593 | [Repo](https://github.com/mrusme/zeit), [Website](https://zeit.observer) |
