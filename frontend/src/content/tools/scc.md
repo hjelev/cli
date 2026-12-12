@@ -58,7 +58,7 @@ tags:
 media: https://cli.masoko.net/uploads/scc/media.png
 logo: https://raw.githubusercontent.com/boyter/scc/master/scc.jpg
 updated: '2026-11-15'
-repo_stars: 8943
+repo_stars: 8944
 repo_stars_recent: 40
 repo_updated: "2026-12-11"
 repo_created: "2018-03-01"

@@ -38,7 +38,7 @@ tags:
 media: https://github.com/gitui-org/gitui/raw/master/demo.gif
 logo: https://cli.masoko.net/uploads/gitui/logo.png
 updated: '2026-07-13'
-repo_stars: 22713
+repo_stars: 22714
 repo_stars_recent: 18
 repo_updated: "2026-10-06"
 repo_created: "2020-03-16"

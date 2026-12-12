@@ -60,8 +60,8 @@ tags:
 logo: https://ollama.com/public/ollama-nav.png
 updated: '2026-11-15'
 repo_stars: 189965
-repo_stars_recent: 1669
-repo_updated: "2026-12-11"
+repo_stars_recent: 1597
+repo_updated: "2026-12-12"
 repo_created: "2023-06-26"
 repo_release: "v0.40.22"
 repo_release_date: "2026-12-05"

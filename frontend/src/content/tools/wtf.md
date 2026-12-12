@@ -45,7 +45,7 @@ media: https://raw.githubusercontent.com/wtfutil/wtf/trunk/images/screenshot.jpg
 logo: https://github.com/wtfutil/wtf/raw/trunk/images/logo_transparent.png?raw=true
 updated: '2026-11-07'
 repo_stars: 17161
-repo_stars_recent: 4
+repo_stars_recent: 3
 repo_updated: "2026-12-03"
 repo_created: "2018-03-29"
 repo_release: "v0.51.1"

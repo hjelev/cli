@@ -50,6 +50,7 @@ logo: >-
   https://raw.githubusercontent.com/qustavo/httplab/master/images/httplab_logo.png
 updated: '2026-12-11'
 repo_stars: 4142
+repo_stars_recent: 0
 repo_updated: "2024-02-05"
 repo_created: "2017-02-08"
 repo_release: "v0.4.0"

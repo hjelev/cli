@@ -40,7 +40,7 @@ tags:
 media: https://cli.masoko.net/uploads/posting/media.png
 logo: https://avatars.githubusercontent.com/u/5740731?v=4
 updated: '2026-07-11'
-repo_stars: 12681
+repo_stars: 12682
 repo_stars_recent: 19
 repo_updated: "2026-12-10"
 repo_created: "2024-05-26"

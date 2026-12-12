@@ -56,7 +56,7 @@ media: https://raw.githubusercontent.com/koalaman/shellcheck/master/doc/terminal
 logo: https://cli.masoko.net/uploads/shellcheck/logo.png
 updated: '2026-11-15'
 repo_stars: 40455
-repo_stars_recent: 63
+repo_stars_recent: 57
 repo_updated: "2026-12-09"
 repo_created: "2012-11-17"
 repo_release: "v0.12.0"
