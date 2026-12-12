@@ -6,7 +6,10 @@ Fetches each listing's repo stats (stars, last-push date, creation date, latest 
 
 ```bash
 GITHUB_TOKEN=... npx tsx scripts/sync-github-stats.ts
+GITHUB_TOKEN=... npx tsx scripts/sync-github-stats.ts --new-only   # only listings with no repo_stars yet
 ```
+
+`.github/workflows/update-readme.yml` also runs it with `--new-only` on every push to `master` that touches a listing, so newly merged submissions get their stats (and a redeploy) right away instead of waiting for the nightly run. `repo_stars_recent` is left to the nightly run.
 
 ## sync-github-tags.ts
 
@@ -25,7 +28,7 @@ After running, review the diff in `src/content/tools/` and commit if it looks ri
 
 ## generate-readme.ts
 
-Regenerates the tool table between the `<!-- TOOLS:START -->`/`<!-- TOOLS:END -->` markers in the repo root `README.md`, and syncs the tools-count badge. Runs via `.github/workflows/update-readme.yml` on every push to `master` that touches `src/content/tools/**`.
+Regenerates the tool table between the `<!-- TOOLS:START -->`/`<!-- TOOLS:END -->` markers in the repo root `README.md`, and syncs the tools-count badge. Runs via `.github/workflows/update-readme.yml` (after the `--new-only` stats sync) on every push to `master` that touches `src/content/tools/**`.
 
 ## validate-submission.ts
 

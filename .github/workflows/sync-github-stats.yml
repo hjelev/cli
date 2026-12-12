@@ -9,6 +9,11 @@ permissions:
   contents: write
   actions: write
 
+# Shared with update-readme.yml: both commit to master, so serialize them.
+concurrency:
+  group: content-bot-commits
+  cancel-in-progress: false
+
 jobs:
   sync-github-stats:
     runs-on: ubuntu-latest
