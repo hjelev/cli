@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-418-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-419-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**418 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**419 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (15) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (14)
+[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (15) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (17) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (14)
 
 ### File Management
 
@@ -450,6 +450,7 @@
 | [process-compose](https://f1bonacc1.github.io/process-compose/) | Process Compose is a simple and flexible scheduler and orchestrator to manage non-containerized… | Go | 3k (+27) | [Repo](https://github.com/F1bonacc1/process-compose), [Website](https://f1bonacc1.github.io/process-compose/) |
 | [sidekick](https://www.sidekickdeploy.com) | Bare metal to production ready in mins; your own fly server on your VPS. | Go | 7.6k | [Repo](https://github.com/mightymoud/sidekick), [Website](https://www.sidekickdeploy.com) |
 | [sofka](https://sofka.rs) | A reimagining of k9s with one generic object pipeline instead of a renderer per resource kind | Rust | 2k (+54) | [Repo](https://github.com/nklmilojevic/sofka/), [Website](https://sofka.rs) |
+| [wrkflw](https://github.com/bahdotsh/wrkflw) | Validate and Run GitHub Actions locally. | Rust | 3.4k | [Repo](https://github.com/bahdotsh/wrkflw), [Website](https://github.com/bahdotsh/wrkflw) |
 | [zizmor](http://docs.zizmor.sh/) | Static analysis for GitHub Actions (and more) | Rust | 7.3k (+110) | [Repo](https://github.com/zizmorcore/zizmor), [Website](http://docs.zizmor.sh/) |
 
 ### Data Processing
