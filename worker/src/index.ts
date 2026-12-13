@@ -8,6 +8,8 @@ export interface Env {
 	// on the target repo. Used only server-side to commit user feedback.
 	GITHUB_BOT_TOKEN: string;
 	AI: Ai;
+	// Burst limit for /feedback, keyed by GitHub login (see wrangler.toml).
+	FEEDBACK_LIMITER: RateLimit;
 }
 
 const ALLOWED_ORIGINS = new Set(['https://cli.masoko.net', 'http://localhost:4321']);
@@ -19,6 +21,14 @@ const REPO_BRANCH = 'master';
 const TOOLS_DIR = 'frontend/src/content/tools';
 // Mirrors the textarea maxlength in frontend/src/pages/tools/[id].astro.
 const MAX_COMMENT_LENGTH = 2000;
+
+// Every comment is a commit to master that triggers bot workflows and a
+// deploy, so cap them over a longer window too. Counted from the bot's own
+// recent commits, so no extra storage is needed. The global cap must stay
+// under the 100 commits one API page returns.
+const FEEDBACK_WINDOW_MS = 60 * 60 * 1000;
+const MAX_COMMENTS_PER_USER = 5;
+const MAX_COMMENTS_TOTAL = 30;
 
 function corsHeaders(origin: string | null): HeadersInit {
 	const allowOrigin = origin && ALLOWED_ORIGINS.has(origin) ? origin : '';
@@ -162,6 +172,21 @@ async function handleFeedback(request: Request, env: Env, origin: string | null)
 		return json({ error: 'invalid_credentials' }, 401, origin);
 	}
 
+	const { success } = await env.FEEDBACK_LIMITER.limit({ key: user.login.toLowerCase() });
+	if (!success) {
+		return json({ error: 'rate_limited' }, 429, origin);
+	}
+
+	let recent: { total: number; byUser: number };
+	try {
+		recent = await countRecentComments(env.GITHUB_BOT_TOKEN, user.login);
+	} catch {
+		return json({ error: 'commit_failed' }, 502, origin);
+	}
+	if (recent.byUser >= MAX_COMMENTS_PER_USER || recent.total >= MAX_COMMENTS_TOTAL) {
+		return json({ error: 'rate_limited' }, 429, origin);
+	}
+
 	const date = new Date().toISOString();
 
 	try {
@@ -286,6 +311,29 @@ async function commitFeedback(
 
 function buildCommitMessage(login: string): string {
 	return `Add comment from @${login}`;
+}
+
+// Matches buildCommitMessage; the login is the first line's last word.
+const COMMENT_COMMIT_RE = /^Add comment from @(\S+)$/;
+
+// Counts comment commits on master within FEEDBACK_WINDOW_MS, overall and for
+// one login.
+async function countRecentComments(botToken: string, login: string): Promise<{ total: number; byUser: number }> {
+	const since = new Date(Date.now() - FEEDBACK_WINDOW_MS).toISOString();
+	const params = new URLSearchParams({ sha: REPO_BRANCH, path: TOOLS_DIR, since, per_page: '100' });
+	const res = await ghApi(botToken, `/repos/${REPO_OWNER}/${REPO_NAME}/commits?${params}`);
+	if (!res.ok) throw new Error(`commit list failed: ${res.status}`);
+
+	const commits = (await res.json()) as Array<{ commit: { message: string } }>;
+	let total = 0;
+	let byUser = 0;
+	for (const { commit } of commits) {
+		const match = commit.message.split('\n', 1)[0].match(COMMENT_COMMIT_RE);
+		if (!match) continue;
+		total++;
+		if (match[1].toLowerCase() === login.toLowerCase()) byUser++;
+	}
+	return { total, byUser };
 }
 
 async function getFile(botToken: string, path: string): Promise<{ text: string; sha: string } | null> {

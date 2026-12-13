@@ -25,6 +25,9 @@ export async function submitFeedback(token: string, input: FeedbackInput): Promi
 	});
 	const data = (await res.json().catch(() => ({}))) as Partial<FeedbackResult> & { error?: string };
 	if (!res.ok || !data.ok) {
+		if (data.error === 'rate_limited') {
+			throw new Error("You're posting comments too quickly. Please try again later.");
+		}
 		throw new Error(data.error ?? 'Could not save your feedback. Please try again.');
 	}
 	return data as FeedbackResult;

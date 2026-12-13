@@ -20,3 +20,11 @@ GITHUB_CLIENT_ID = "Ov23liltbUqUJHmV7NIN"
 # secret — provision via `wrangler secret put GITHUB_BOT_TOKEN` (prod) or
 # worker/.dev.vars (local dev). A fine-grained PAT scoped to hjelev/cli with
 # Contents: read/write is sufficient.
+
+# Burst limit for /feedback: at most 2 comments per minute per GitHub login.
+# The hourly caps live in src/index.ts. namespace_id is any number unique
+# within the account.
+[[ratelimits]]
+name = "FEEDBACK_LIMITER"
+namespace_id = "1001"
+simple = { limit = 2, period = 60 }
