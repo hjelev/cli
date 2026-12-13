@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-415-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-416-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**415 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**416 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (30) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (14) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (14)
+[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (30) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (15) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (14)
 
 ### File Management
 
@@ -349,6 +349,7 @@
 | [tidemail](https://github.com/allisonhere/tidemail) | TUI Key first email client | Go | 298 (+127) | [Repo](https://github.com/allisonhere/tidemail) |
 | [tmail](https://crates.io/crates/tmail) | A terminal email client with a spatial workspace for conversations. | Rust | 76 (+2) | [Repo](https://github.com/tuna4ll/tmail), [Website](https://crates.io/crates/tmail) |
 | [tuimessenger](https://github.com/whyyor/tuimessenger) | WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges, | Go | 238 (+79) | [Repo](https://github.com/whyyor/tuimessenger) |
+| [weechat](https://weechat.org) | The extensible chat client. | C | 3.4k | [Repo](https://github.com/weechat/weechat), [Website](https://weechat.org) |
 
 ### Text Editors
 
