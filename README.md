@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-416-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-417-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**416 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**417 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (30) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (15) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (14)
+[File Management](#file-management) (42) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (15) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (16) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (10) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (16) · [AI](#ai) (17) · [Utilities & Other](#utilities--other) (14)
 
 ### File Management
 
@@ -299,6 +299,7 @@
 | [impala](https://github.com/pythops/impala) | 🛜 TUI for managing wifi on Linux | Rust | 2.9k (+7) | [Repo](https://github.com/pythops/impala) |
 | [kyanos](https://kyanos.io) | Kyanos is a networking analysis tool using eBPF. It can visualize the time packets spend in the… | C | 5.1k (+2) | [Repo](https://github.com/hengyoush/kyanos), [Website](https://kyanos.io) |
 | [lsoff](https://github.com/yutat23/lsoff) | CLI / TUI that lists listening TCP/UDP ports | Go | 286 (+4) | [Repo](https://github.com/yutat23/lsoff) |
+| [mtr](http://www.bitwizard.nl/mtr/) | Official repository for mtr, a network diagnostic tool | C | 3.4k | [Repo](https://github.com/traviscross/mtr), [Website](http://www.bitwizard.nl/mtr/) |
 | [nethogs](https://github.com/raboof/nethogs) | NetHogs is a lightweight Linux console utility that monitors network bandwidth usage grouped by… | C++ | 3.7k (+9) | [Repo](https://github.com/raboof/nethogs) |
 | [netop](https://crates.io/crates/netop) | Network Top -- Help you monitor network traffic with bpf | Rust | 269 (+1) | [Repo](https://github.com/ZingerLittleBee/netop), [Website](https://crates.io/crates/netop) |
 | [netwatch](https://www.netwatchlabs.com/labs/netwatch) | Real-time network diagnostics in your terminal. One command, zero config, instant visibility. | Rust | 4.5k (+650) | [Repo](https://github.com/matthart1983/netwatch), [Website](https://www.netwatchlabs.com/labs/netwatch) |

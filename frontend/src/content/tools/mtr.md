@@ -45,4 +45,9 @@ tags:
 media: https://cli.masoko.net/uploads/mtr/media.png
 logo: https://cli.masoko.net/uploads/mtr/logo.png
 updated: '2026-12-13'
+repo_stars: 3407
+repo_updated: "2026-12-08"
+repo_created: "2013-02-02"
+repo_release: "v0.96"
+repo_release_date: "2025-07-06"
 ---
