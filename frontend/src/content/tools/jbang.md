@@ -32,7 +32,7 @@ logo: >-
   https://raw.githubusercontent.com/jbangdev/jbang/refs/heads/main/images/jbang_icon.png
 updated: '2026-07-19'
 repo_stars: 1890
-repo_stars_recent: 1
+repo_stars_recent: 2
 repo_updated: "2026-12-12"
 repo_created: "2019-12-24"
 repo_release: "v0.145.0"

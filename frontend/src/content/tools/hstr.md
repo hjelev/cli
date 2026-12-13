@@ -56,8 +56,8 @@ tags:
 media: https://raw.githubusercontent.com/dvorka/hstr/master/doc/hstr-v2.gif
 logo: https://projects.mindforger.com/hstr-icon.svg
 updated: '2026-12-11'
-repo_stars: 4473
-repo_stars_recent: 1
+repo_stars: 4474
+repo_stars_recent: 2
 repo_updated: "2026-11-26"
 repo_created: "2013-12-02"
 repo_release: "v3.3"

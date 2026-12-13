@@ -53,7 +53,8 @@ tags:
 media: https://surgedm.github.io/assets/dashboard.png
 logo: https://surgedm.github.io/assets/logo_nobg.png
 updated: '2026-12-12'
-repo_stars: 3665
+repo_stars: 3667
+repo_stars_recent: 2
 repo_updated: "2026-12-12"
 repo_created: "2025-10-29"
 repo_release: "v0.13.1"

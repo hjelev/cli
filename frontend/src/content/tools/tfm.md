@@ -36,9 +36,9 @@ tags:
 media: https://github.com/clarkarch/tfm-tui/raw/main/screenshot.png
 logo: https://github.com/clarkarch/tfm-tui/raw/main/assets/icons/tfm.svg
 updated: '2026-10-16'
-repo_stars: 374
+repo_stars: 375
 repo_stars_recent: 5
-repo_updated: "2026-12-11"
+repo_updated: "2026-12-13"
 repo_created: "2026-08-25"
 repo_release: "v1.2.0"
 repo_release_date: "2026-10-28"

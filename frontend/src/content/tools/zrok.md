@@ -44,8 +44,8 @@ media: >-
   https://raw.githubusercontent.com/openziti/zrok/main/website/docs/images/zrok_share_public.png
 logo: https://netfoundry.io/docs/img/zrok-1.0.0-rocket-purple.svg
 updated: '2026-12-10'
-repo_stars: 4853
-repo_stars_recent: 1
+repo_stars: 4854
+repo_stars_recent: 2
 repo_updated: "2026-12-11"
 repo_created: "2022-07-18"
 repo_release: "v2.0.12"

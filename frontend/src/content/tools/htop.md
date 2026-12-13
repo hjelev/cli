@@ -54,7 +54,7 @@ media: >-
 logo: >-
   https://raw.githubusercontent.com/htop-dev/htop-dev.github.io/refs/heads/main/images/htop-small.png
 updated: '2026-07-08'
-repo_stars: 8511
+repo_stars: 8512
 repo_stars_recent: 27
 repo_updated: "2026-12-09"
 repo_created: "2020-08-17"

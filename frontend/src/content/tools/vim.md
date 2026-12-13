@@ -43,7 +43,7 @@ logo: >-
   https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Vimlogo.svg/960px-Vimlogo.svg.png
 updated: '2026-08-10'
 repo_stars: 41366
-repo_stars_recent: 57
+repo_stars_recent: 48
 repo_updated: "2026-12-12"
 repo_created: "2015-08-18"
 repo_release: "v9.2.1514"
