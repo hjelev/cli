@@ -49,4 +49,9 @@ media: >-
   https://raw.githubusercontent.com/xxxserxxx/gotop/master/assets/screenshots/demo.gif
 logo: https://cli.masoko.net/uploads/gotop/logo.png
 updated: '2026-12-14'
+repo_stars: 3102
+repo_updated: "2026-05-07"
+repo_created: "2020-02-12"
+repo_release: "v4.2.0"
+repo_release_date: "2022-09-29"
 ---
