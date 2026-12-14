@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-425-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-426-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**425 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**426 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (43) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (15) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (11) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (15)
+[File Management](#file-management) (43) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (15) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (10) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (15)
 
 ### File Management
 
@@ -488,6 +488,7 @@
 
 | Name | Description | Language | ⭐ Stars | Links |
 |------|-------------|----------|---------|-------|
+| [dblab](https://dblab.app) | The database client every command line junkie deserves. | Go | 3.3k | [Repo](https://github.com/danvergara/dblab), [Website](https://dblab.app) |
 | [gobang](https://github.com/TaKO8Ki/gobang) | A cross-platform TUI database management tool written in Rust | Rust | 3.3k | [Repo](https://github.com/TaKO8Ki/gobang) |
 | [goose](http://pressly.github.io/goose/) | A database migration tool. Supports SQL migrations and Go functions. | Go | 11.9k (+137) | [Repo](https://github.com/pressly/goose), [Website](http://pressly.github.io/goose/) |
 | [harlequin](https://harlequin.sh) | The SQL IDE for Your Terminal. | Python | 6.6k (+22) | [Repo](https://github.com/tconbeer/harlequin), [Website](https://harlequin.sh) |
