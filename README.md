@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-430-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-431-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**430 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**431 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (44) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (16) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (16)
+[File Management](#file-management) (45) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (16) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (16)
 
 ### File Management
 
@@ -46,6 +46,7 @@
 | [borg-commander](https://0xcd21h.github.io/borg-commander/) | A two-panel file manager with your shell built in. It also shows your containers, processes, ports… | Rust | 25 (+2) | [Repo](https://github.com/0xcd21h/borg-commander), [Website](https://0xcd21h.github.io/borg-commander/) |
 | [broot](https://dystroy.org/broot/) | A new way to see and navigate directory trees | Rust | 13.3k (+110) | [Repo](https://github.com/Canop/broot), [Website](https://dystroy.org/broot/) |
 | [croc](https://getcroc.com) | Easily and securely send things from one computer to another 🐊 📦 | Go | 41.2k (+79) | [Repo](https://github.com/schollz/croc), [Website](https://getcroc.com) |
+| [diskonaut](https://github.com/imsnif/diskonaut) | Terminal disk space navigator 🔭 | Rust | 3.2k | [Repo](https://github.com/imsnif/diskonaut) |
 | [dua-cli](https://lib.rs/crates/dua-cli) | View disk space usage and delete unwanted data, fast. | Rust | 6.7k (+20) | [Repo](https://github.com/Byron/dua-cli), [Website](https://lib.rs/crates/dua-cli) |
 | [duf](https://github.com/muesli/duf) | Disk Usage/Free Utility - a better 'df' alternative | Go | 15.4k (+10) | [Repo](https://github.com/muesli/duf) |
 | [dust](https://github.com/bootandy/dust) | A more intuitive version of du in rust | Rust | 12.9k (+119) | [Repo](https://github.com/bootandy/dust) |
