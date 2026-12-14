@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-431-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-432-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**431 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**432 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (45) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (16) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (16)
+[File Management](#file-management) (45) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (16) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (16)
 
 ### File Management
 
@@ -101,6 +101,7 @@
 | [fzf](https://junegunn.github.io/fzf) | 🌸 A command-line fuzzy finder | Go | 85k (+324) | [Repo](https://github.com/junegunn/fzf), [Website](https://junegunn.github.io/fzf) |
 | [ghostty-config](https://github.com/Vitruves/ghostty-config) | TUI for Ghostty terminal customization | Go | 219 (+5) | [Repo](https://github.com/Vitruves/ghostty-config) |
 | [gum](https://github.com/charmbracelet/gum) | A tool for glamorous shell scripts 🎀 | Go | 24.9k (+151) | [Repo](https://github.com/charmbracelet/gum) |
+| [hishtory](https://hishtory.dev) | Your shell history: synced, queryable, and in context | Go | 3.1k | [Repo](https://github.com/ddworken/hishtory), [Website](https://hishtory.dev) |
 | [hoard](https://hyde46.github.io/hoard/) | cli command organizer written in rust | Rust | 659 | [Repo](https://github.com/Hyde46/hoard), [Website](https://hyde46.github.io/hoard/) |
 | [hstr](https://projects.mindforger.com/) | Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command… | C | 4.5k (+2) | [Repo](https://github.com/dvorka/hstr), [Website](https://projects.mindforger.com/) |
 | [inshellisense](https://github.com/microsoft/inshellisense) | IDE style command line auto complete | TypeScript | 10.8k (+29) | [Repo](https://github.com/microsoft/inshellisense) |

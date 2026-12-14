@@ -42,4 +42,9 @@ media: >-
   https://raw.githubusercontent.com/ddworken/hishtory/master/backend/web/landing/www/img/demo.gif
 logo: https://avatars.githubusercontent.com/u/5304541?v=4
 updated: '2026-12-14'
+repo_stars: 3140
+repo_updated: "2026-03-18"
+repo_created: "2022-01-11"
+repo_release: "v0.335"
+repo_release_date: "2025-02-07"
 ---
