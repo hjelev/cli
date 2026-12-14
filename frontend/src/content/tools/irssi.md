@@ -45,4 +45,9 @@ tags:
 media: https://cli.masoko.net/uploads/irssi/media.png
 logo: https://irssi.org/_static/logo_dark.png
 updated: '2026-12-14'
+repo_stars: 3179
+repo_updated: "2026-11-06"
+repo_created: "2014-05-30"
+repo_release: "1.4.5"
+repo_release_date: "2023-10-03"
 ---
