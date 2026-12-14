@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-428-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-429-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**428 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**429 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (43) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (15) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (16)
+[File Management](#file-management) (44) · [Shell & Terminal](#shell--terminal) (29) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (18) · [Productivity](#productivity) (12) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (15) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (18) · [Data Processing](#data-processing) (23) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (16)
 
 ### File Management
 
@@ -79,6 +79,7 @@
 | [rsync](https://rsync.samba.org) | An open source utility that provides fast incremental file transfer. It also has useful features… | C | 5.4k (+6) | [Repo](https://github.com/RsyncProject/rsync), [Website](https://rsync.samba.org) |
 | [sb](https://sb.masoko.net) | A terminal-based file manager built for speed and efficiency. | Rust | 4 | [Repo](https://github.com/hjelev/sb), [Website](https://sb.masoko.net) |
 | [superfile](https://superfile.dev) | Pretty fancy and modern terminal file manager | Go | 24.2k (+99) | [Repo](https://github.com/yorukot/superfile), [Website](https://superfile.dev) |
+| [termscp](https://termscp.rs) | 🖥 A feature rich terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB/WebDAV | Rust | 3.2k | [Repo](https://github.com/veeso/termscp), [Website](https://termscp.rs) |
 | [tfm](https://clarkarch.github.io/tfm-tui/) | 🖱️ Modern mouse-first terminal file manager | TypeScript | 375 (+5) | [Repo](https://github.com/clarkarch/tfm-tui), [Website](https://clarkarch.github.io/tfm-tui/) |
 | [vifm](https://vifm.info) | Vifm is a file manager with curses interface, which provides Vim-like environment for managing… | C | 3.3k (+13) | [Repo](https://github.com/vifm/vifm), [Website](https://vifm.info) |
 | [walk](https://github.com/antonmedv/walk) | Walk — a terminal navigator; a cd and ls replacement. | Go | 3.7k (+5) | [Repo](https://github.com/antonmedv/walk) |
