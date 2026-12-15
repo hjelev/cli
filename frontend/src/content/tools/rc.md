@@ -33,7 +33,8 @@ tags:
 media: https://raw.githubusercontent.com/hbbio/rc/main/assets/rc.png
 logo: https://avatars.githubusercontent.com/u/808274?v=4
 updated: '2026-12-14'
-repo_stars: 31
+repo_stars: 34
+repo_stars_recent: 3
 repo_updated: "2026-12-14"
 repo_created: "2026-02-24"
 repo_release: "v0.4.0"

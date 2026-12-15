@@ -38,9 +38,9 @@ tags:
   - nerd-fonts
 logo: https://github.com/TabbyML/pochi/raw/main/packages/vscode/assets/icons/logo128.png?raw=true
 media: https://raw.githubusercontent.com/lsd-rs/lsd/assets/screen_lsd.png
-repo_stars: 16457
-repo_stars_recent: 109
-repo_updated: "2026-08-17"
+repo_stars: 16395
+repo_stars_recent: 27
+repo_updated: "2026-12-15"
 repo_created: "2018-11-24"
 repo_release: "v1.2.0"
 repo_release_date: "2025-10-12"

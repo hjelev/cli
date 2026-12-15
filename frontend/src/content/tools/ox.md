@@ -45,10 +45,10 @@ tags:
 media: https://github.com/curlpipe/ox/raw/master/assets/showcase.gif?raw=true
 logo: https://github.com/curlpipe/ox/raw/master/assets/logo.png
 updated: '2026-08-10'
-repo_stars: 3759
+repo_stars: 3760
 repo_stars_recent: 4
-repo_updated: "2026-12-11"
+repo_updated: "2026-12-15"
 repo_created: "2020-07-29"
-repo_release: "0.7.7"
-repo_release_date: "2025-03-13"
+repo_release: "0.8.0"
+repo_release_date: "2026-12-14"
 ---

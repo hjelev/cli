@@ -25,8 +25,8 @@ tags:
 media: https://www.netwatchlabs.com/netwatch-tui-demo.gif
 logo: https://cli.masoko.net/uploads/netwatch/logo.png
 updated: '2026-07-20'
-repo_stars: 4546
-repo_stars_recent: 662
+repo_stars: 4594
+repo_stars_recent: 688
 repo_updated: "2026-12-12"
 repo_created: "2026-02-14"
 repo_release: "v1.0.2"

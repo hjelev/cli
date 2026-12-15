@@ -53,10 +53,10 @@ tags:
 media: https://github.com/jdx/mise/raw/main/docs/tapes/demo.gif
 logo: https://github.com/jdx/mise/raw/main/docs/public/logo-dark.svg
 updated: '2026-07-19'
-repo_stars: 37018
-repo_stars_recent: 402
-repo_updated: "2026-12-13"
+repo_stars: 37083
+repo_stars_recent: 374
+repo_updated: "2026-12-15"
 repo_created: "2023-01-09"
-repo_release: "v2026.12.7"
-repo_release_date: "2026-12-12"
+repo_release: "v2026.12.9"
+repo_release_date: "2026-12-15"
 ---

@@ -51,9 +51,9 @@ tags:
 media: https://raw.githubusercontent.com/ClementTsang/bottom/main/demos/demo.gif
 logo: https://avatars.githubusercontent.com/u/34804052?v=4
 updated: '2026-11-07'
-repo_stars: 14475
-repo_stars_recent: 130
-repo_updated: "2026-12-12"
+repo_stars: 14409
+repo_stars_recent: 23
+repo_updated: "2026-12-14"
 repo_created: "2019-08-28"
 repo_release: "0.15.0"
 repo_release_date: "2026-11-01"

@@ -51,9 +51,9 @@ tags:
   - windows
 logo: https://www.chezmoi.io/logo.svg
 updated: '2026-07-21'
-repo_stars: 22554
-repo_stars_recent: 161
-repo_updated: "2026-12-13"
+repo_stars: 22582
+repo_stars_recent: 156
+repo_updated: "2026-12-15"
 repo_created: "2018-11-12"
 repo_release: "v2.75.0"
 repo_release_date: "2026-12-09"

@@ -41,7 +41,7 @@ media: https://cli.masoko.net/uploads/fnt/media.png
 logo: https://avatars.githubusercontent.com/u/21078693?v=4
 updated: '2026-09-05'
 repo_stars: 668
-repo_stars_recent: 11
+repo_stars_recent: 10
 repo_updated: "2026-12-12"
 repo_created: "2021-02-03"
 repo_release: "1.9.2"

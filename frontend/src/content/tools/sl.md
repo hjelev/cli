@@ -46,8 +46,8 @@ tags:
 media: https://raw.githubusercontent.com/mtoyoda/sl/master/demo.gif
 logo: https://avatars.githubusercontent.com/u/4341179?v=4
 updated: '2026-12-13'
-repo_stars: 3370
-repo_stars_recent: 0
+repo_stars: 3373
+repo_stars_recent: 3
 repo_updated: "2024-06-11"
 repo_created: "2013-05-04"
 repo_release: "5.02"

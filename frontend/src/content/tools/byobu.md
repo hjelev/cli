@@ -32,9 +32,9 @@ media: https://cli.masoko.net/uploads/byobu/media.png
 logo: https://byobu.org/byobu.svg
 updated: '2026-07-18'
 repo_stars: 1760
-repo_stars_recent: 4
-repo_updated: "2026-12-12"
+repo_stars_recent: 3
+repo_updated: "2026-12-14"
 repo_created: "2013-01-15"
-repo_release: "7.24"
-repo_release_date: "2026-11-18"
+repo_release: "7.25"
+repo_release_date: "2026-12-14"
 ---

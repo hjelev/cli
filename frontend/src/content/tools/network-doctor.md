@@ -45,9 +45,9 @@ media: https://networkdoctor.dev/assets/hero.mp4
 logo: >-
   https://github.com/heymaikol/network-doctor/raw/main/site/assets/network-doctor-logo-128.png
 updated: '2026-12-01'
-repo_stars: 455
-repo_stars_recent: 7
-repo_updated: "2026-12-13"
+repo_stars: 460
+repo_stars_recent: 12
+repo_updated: "2026-12-15"
 repo_created: "2026-06-28"
 repo_release: "v2.5.1"
 repo_release_date: "2026-12-12"

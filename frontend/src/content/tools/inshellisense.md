@@ -39,10 +39,10 @@ tags:
 media: https://github.com/microsoft/inshellisense/raw/main/docs/demo.gif
 logo: https://avatars.githubusercontent.com/u/6154722?s=200&v=4
 updated: '2026-07-09'
-repo_stars: 10821
-repo_stars_recent: 29
-repo_updated: "2026-12-12"
+repo_stars: 10820
+repo_stars_recent: 25
+repo_updated: "2026-12-15"
 repo_created: "2023-10-08"
-repo_release: "0.1.1"
-repo_release_date: "2026-12-05"
+repo_release: "0.1.2"
+repo_release_date: "2026-12-15"
 ---

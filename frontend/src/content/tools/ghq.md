@@ -46,8 +46,8 @@ tags:
 media: https://cli.masoko.net/uploads/ghq/media.png
 logo: https://avatars.githubusercontent.com/u/59959981?s=200&v=4
 updated: '2026-12-12'
-repo_stars: 3850
-repo_stars_recent: 2
+repo_stars: 3856
+repo_stars_recent: 8
 repo_updated: "2026-11-23"
 repo_created: "2013-02-05"
 repo_release: "v1.12.0"

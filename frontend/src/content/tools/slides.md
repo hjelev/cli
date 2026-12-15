@@ -37,8 +37,8 @@ media: https://github.com/maaslalani/slides/raw/main/assets/slides-1.gif?raw=tru
 logo: https://avatars.githubusercontent.com/u/42545625?v=4
 updated: '2026-07-12'
 repo_stars: 11729
-repo_stars_recent: 14
-repo_updated: "2026-12-10"
+repo_stars_recent: 13
+repo_updated: "2026-12-15"
 repo_created: "2021-05-05"
 repo_release: "v0.9.0"
 repo_release_date: "2022-09-13"

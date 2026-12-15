@@ -21,9 +21,9 @@ platforms: [Linux, macOS]
 tags: [tui, history, ai-agent-monitoring, shell-history, shell, rust, zsh, fish, bash]
 logo: "https://avatars.githubusercontent.com/u/122059230?s=48&v=4"
 media: "https://raw.githubusercontent.com/atuinsh/atuin/main/demo.gif"
-repo_stars: 33015
-repo_stars_recent: 315
-repo_updated: "2026-12-12"
+repo_stars: 32970
+repo_stars_recent: 190
+repo_updated: "2026-12-15"
 repo_created: "2020-10-04"
 repo_release: "v18.28.0"
 repo_release_date: "2026-12-12"

@@ -62,7 +62,8 @@ tags:
 media: https://cli.masoko.net/uploads/tcpdump/media.png
 logo: https://www.tcpdump.org/images/T-32x32.png
 updated: '2026-12-14'
-repo_stars: 3282
+repo_stars: 3283
+repo_stars_recent: 1
 repo_updated: "2026-12-12"
 repo_created: "2013-04-14"
 repo_release: "tcpdump-4.99.7"

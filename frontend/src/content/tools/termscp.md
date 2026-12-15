@@ -70,6 +70,7 @@ media: >-
 logo: https://raw.githubusercontent.com/veeso/termscp/main/assets/images/termscp.svg
 updated: '2026-12-14'
 repo_stars: 3190
+repo_stars_recent: 0
 repo_updated: "2026-11-28"
 repo_created: "2020-11-07"
 repo_release: "v1.2.3"

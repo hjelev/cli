@@ -49,10 +49,10 @@ tags:
 media: https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif
 logo: https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/icon.svg
 updated: '2026-11-18'
-repo_stars: 40085
-repo_stars_recent: 601
-repo_updated: "2026-12-13"
+repo_stars: 41137
+repo_stars_recent: 1610
+repo_updated: "2026-12-15"
 repo_created: "2026-02-15"
-repo_release: "v1.1.24"
-repo_release_date: "2026-12-13"
+repo_release: "v1.1.26"
+repo_release_date: "2026-12-14"
 ---

@@ -40,8 +40,8 @@ tags:
 media: https://aerc-mail.org/aerc-intro.webm
 logo: https://cli.masoko.net/uploads/aerc/logo.svg
 updated: '2026-10-24'
-repo_stars: 313
-repo_stars_recent: 1
+repo_stars: 314
+repo_stars_recent: 2
 repo_updated: "2026-12-06"
 repo_created: "2021-11-14"
 repo_release: "0.20.1"

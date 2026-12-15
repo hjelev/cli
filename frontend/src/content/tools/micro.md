@@ -49,9 +49,9 @@ tags:
 media: https://github.com/micro-editor/micro/raw/master/assets/micro-solarized.png
 logo: https://micro-editor.github.io/micro_files/micro-logo-mark.svg
 updated: '2026-07-04'
-repo_stars: 30182
-repo_stars_recent: 170
-repo_updated: "2026-12-13"
+repo_stars: 30120
+repo_stars_recent: 76
+repo_updated: "2026-12-15"
 repo_created: "2016-03-11"
 repo_release: "v2.0.15"
 repo_release_date: "2025-12-31"
