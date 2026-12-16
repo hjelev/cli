@@ -47,4 +47,9 @@ tags:
 media: https://www.linuxlinks.com/wp-content/uploads/2024/12/fclones-commands.png
 logo: https://avatars.githubusercontent.com/u/1352795?v=4
 updated: '2026-12-16'
+repo_stars: 3043
+repo_updated: "2025-03-03"
+repo_created: "2020-06-06"
+repo_release: "v0.35.0"
+repo_release_date: "2025-03-03"
 ---
