@@ -52,8 +52,8 @@ tags:
 media: https://github.com/domcyrus/rustnet/raw/main/assets/rustnet.gif
 logo: https://cli.masoko.net/uploads/rustnet/logo.svg
 updated: '2026-12-08'
-repo_stars: 5744
-repo_stars_recent: 466
+repo_stars: 5754
+repo_stars_recent: 476
 repo_updated: "2026-12-13"
 repo_created: "2025-04-27"
 repo_release: "v1.8.0"

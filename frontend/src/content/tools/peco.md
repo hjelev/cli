@@ -47,8 +47,8 @@ tags:
 media: https://cli.masoko.net/uploads/peco/media.gif
 logo: https://avatars.githubusercontent.com/u/7938261?s=200&v=4
 updated: '2026-12-01'
-repo_stars: 7917
-repo_stars_recent: 4
+repo_stars: 7918
+repo_stars_recent: 5
 repo_updated: "2026-12-12"
 repo_created: "2014-06-06"
 repo_release: "v0.6.0"

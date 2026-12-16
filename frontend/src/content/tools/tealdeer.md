@@ -32,8 +32,8 @@ media: >-
   https://raw.githubusercontent.com/tealdeer-rs/tealdeer/main/docs/src/screenshot-default.png
 logo: https://raw.githubusercontent.com/tealdeer-rs/tealdeer/main/docs/src/deer.png
 updated: '2026-12-08'
-repo_stars: 6731
-repo_stars_recent: 14
+repo_stars: 6732
+repo_stars_recent: 15
 repo_updated: "2026-12-05"
 repo_created: "2015-12-29"
 repo_release: "v1.9.1"

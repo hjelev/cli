@@ -57,7 +57,7 @@ logo: https://neomutt.org/images/mutt-48x48.png
 updated: '2026-10-24'
 repo_stars: 3880
 repo_stars_recent: 11
-repo_updated: "2026-12-15"
+repo_updated: "2026-12-16"
 repo_created: "2015-12-21"
 repo_release: "20260616"
 repo_release_date: "2026-06-16"

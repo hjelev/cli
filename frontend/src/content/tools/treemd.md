@@ -37,8 +37,8 @@ tags:
 media: https://github.com/Epistates/treemd/raw/main/assets/screenshot.png
 logo: https://avatars.githubusercontent.com/u/225645584?s=200&v=4
 updated: '2026-11-02'
-repo_stars: 753
-repo_stars_recent: 14
+repo_stars: 755
+repo_stars_recent: 16
 repo_updated: "2026-12-13"
 repo_created: "2025-11-08"
 repo_release: "v0.13.0"

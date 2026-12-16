@@ -44,8 +44,8 @@ media: https://cli.masoko.net/uploads/jless/media.gif
 logo: >-
   https://raw.githubusercontent.com/PaulJuliusMartinez/jless/master/logo/mascot.svg
 updated: '2026-11-01'
-repo_stars: 5536
-repo_stars_recent: 5
+repo_stars: 5537
+repo_stars_recent: 6
 repo_updated: "2026-12-14"
 repo_created: "2021-04-24"
 repo_release: "v0.9.0"
