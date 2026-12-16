@@ -50,4 +50,9 @@ media: >-
   https://raw.githubusercontent.com/bvaisvil/zenith/master/assets/zenith_screenshot.png
 logo: https://avatars.githubusercontent.com/u/3818351?v=4
 updated: '2026-12-16'
+repo_stars: 3082
+repo_updated: "2026-10-01"
+repo_created: "2019-09-16"
+repo_release: "0.15.1"
+repo_release_date: "2026-09-02"
 ---
