@@ -39,7 +39,7 @@ logo: >-
 updated: '2026-11-02'
 repo_stars: 1425
 repo_stars_recent: 14
-repo_updated: "2026-12-16"
+repo_updated: "2026-12-17"
 repo_created: "2023-09-19"
 repo_release: "basalt/v0.14.0"
 repo_release_date: "2026-11-24"

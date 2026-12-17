@@ -50,9 +50,9 @@ tags:
 media: https://asciinema.org/a/600691
 logo: https://hurl.dev/assets/img/logo-dark.svg
 updated: '2026-10-29'
-repo_stars: 19454
-repo_stars_recent: 43
-repo_updated: "2026-12-16"
+repo_stars: 19455
+repo_stars_recent: 30
+repo_updated: "2026-12-17"
 repo_created: "2020-08-25"
 repo_release: "8.1.0"
 repo_release_date: "2026-10-28"

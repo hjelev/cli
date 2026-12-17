@@ -58,8 +58,8 @@ media: >-
 logo: >-
   https://raw.githubusercontent.com/danvergara/dblab/main/assets/gopher-dblab.png
 updated: '2026-12-14'
-repo_stars: 3259
-repo_stars_recent: 0
+repo_stars: 3260
+repo_stars_recent: 1
 repo_updated: "2026-12-11"
 repo_created: "2021-03-30"
 repo_release: "v0.55.3"

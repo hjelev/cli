@@ -44,7 +44,7 @@ media: https://raw.githubusercontent.com/phiresky/ripgrep-all/master/doc/rga-fzf
 logo: https://avatars.githubusercontent.com/u/2303841?v=4
 updated: '2026-11-28'
 repo_stars: 9967
-repo_stars_recent: 7
+repo_stars_recent: 6
 repo_updated: "2026-09-17"
 repo_created: "2019-06-04"
 repo_release: "v0.10.10"

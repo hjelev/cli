@@ -34,7 +34,7 @@ logo: "https://avatars.githubusercontent.com/u/275331632?v=4"
 media: "https://elio-fm.github.io/videos/previews.webm"
 repo_stars: 937
 repo_stars_recent: 8
-repo_updated: "2026-12-14"
+repo_updated: "2026-12-16"
 repo_created: "2026-03-09"
 repo_release: "v1.16.0"
 repo_release_date: "2026-12-12"

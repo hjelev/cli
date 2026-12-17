@@ -33,7 +33,7 @@ logo: https://byobu.org/byobu.svg
 updated: '2026-07-18'
 repo_stars: 1762
 repo_stars_recent: 5
-repo_updated: "2026-12-14"
+repo_updated: "2026-12-16"
 repo_created: "2013-01-15"
 repo_release: "7.25"
 repo_release_date: "2026-12-14"

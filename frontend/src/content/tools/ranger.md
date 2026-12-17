@@ -41,7 +41,7 @@ tags:
 media: https://ranger.fm/screenshots/screenshot0.png
 logo: https://ranger.fm/ranger_logo.png
 updated: '2026-07-13'
-repo_stars: 17479
+repo_stars: 17480
 repo_stars_recent: 10
 repo_updated: "2026-11-26"
 repo_created: "2009-06-04"

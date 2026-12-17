@@ -36,7 +36,7 @@ media: https://www.gnu.org/software/emacs/images/teaser.png
 logo: https://cli.masoko.net/uploads/emacs/logo.png
 updated: '2026-08-10'
 repo_stars: 5271
-repo_stars_recent: 8
+repo_stars_recent: 6
 repo_updated: "2026-12-16"
 repo_created: "2014-08-07"
 repo_release: "emacs-31.2-rc1"

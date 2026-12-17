@@ -42,10 +42,10 @@ media: >-
   https://raw.githubusercontent.com/Kohei-Wada/ttymap/refs/heads/main/assets/ttymap-zoom-wiki.png
 logo: https://avatars.githubusercontent.com/u/64008205?v=4
 updated: '2026-12-12'
-repo_stars: 151
-repo_stars_recent: 15
-repo_updated: "2026-12-16"
+repo_stars: 153
+repo_stars_recent: 17
+repo_updated: "2026-12-17"
 repo_created: "2026-04-14"
-repo_release: "v0.10.0"
-repo_release_date: "2026-12-16"
+repo_release: "v0.11.1"
+repo_release_date: "2026-12-17"
 ---

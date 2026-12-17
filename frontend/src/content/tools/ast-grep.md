@@ -65,9 +65,9 @@ tags:
 media: https://cli.masoko.net/uploads/ast-grep/media.png
 logo: https://ast-grep.github.io/logo.svg
 updated: '2026-11-15'
-repo_stars: 17106
-repo_stars_recent: 302
-repo_updated: "2026-12-14"
+repo_stars: 17118
+repo_stars_recent: 285
+repo_updated: "2026-12-17"
 repo_created: "2022-07-01"
 repo_release: "0.51.4"
 repo_release_date: "2026-12-12"

@@ -46,9 +46,9 @@ tags:
 media: https://mqlang.org/demo.gif
 logo: https://mqlang.org/assets/logo.svg
 updated: '2026-12-05'
-repo_stars: 1098
-repo_stars_recent: 5
-repo_updated: "2026-12-16"
+repo_stars: 1099
+repo_stars_recent: 6
+repo_updated: "2026-12-17"
 repo_created: "2025-02-24"
 repo_release: "v0.11.1"
 repo_release_date: "2026-12-05"
