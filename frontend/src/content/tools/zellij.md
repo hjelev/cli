@@ -33,9 +33,9 @@ tags:
 media: https://raw.githubusercontent.com/zellij-org/zellij/main/assets/demo.gif
 logo: https://raw.githubusercontent.com/zellij-org/zellij/main/assets/logo.png
 updated: '2026-07-10'
-repo_stars: 36656
-repo_stars_recent: 209
-repo_updated: "2026-12-17"
+repo_stars: 36687
+repo_stars_recent: 215
+repo_updated: "2026-12-18"
 repo_created: "2020-09-01"
 repo_release: "v0.46.1"
 repo_release_date: "2026-11-24"

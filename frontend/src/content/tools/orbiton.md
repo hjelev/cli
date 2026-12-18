@@ -47,8 +47,8 @@ media: https://github.com/xyproto/orbiton/raw/main/rec/gif/debug_c.gif
 logo: https://github.com/xyproto/orbiton/raw/main/img/icon_128x128.png
 updated: '2026-07-12'
 repo_stars: 736
-repo_stars_recent: 6
-repo_updated: "2026-12-15"
+repo_stars_recent: 3
+repo_updated: "2026-12-18"
 repo_created: "2019-09-30"
 repo_release: "v2.75.1"
 repo_release_date: "2026-12-09"

@@ -45,10 +45,10 @@ tags:
 media: https://cli.masoko.net/uploads/mtr/media.png
 logo: https://cli.masoko.net/uploads/mtr/logo.png
 updated: '2026-12-13'
-repo_stars: 3408
-repo_stars_recent: 1
-repo_updated: "2026-12-14"
+repo_stars: 3409
+repo_stars_recent: 2
+repo_updated: "2026-12-17"
 repo_created: "2013-02-02"
-repo_release: "v0.96"
-repo_release_date: "2025-07-06"
+repo_release: "v0.97"
+repo_release_date: "2026-12-17"
 ---

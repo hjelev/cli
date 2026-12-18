@@ -32,8 +32,8 @@ logo: >-
   https://raw.githubusercontent.com/jbangdev/jbang/refs/heads/main/images/jbang_icon.png
 updated: '2026-07-19'
 repo_stars: 1889
-repo_stars_recent: 1
-repo_updated: "2026-12-17"
+repo_stars_recent: 0
+repo_updated: "2026-12-18"
 repo_created: "2019-12-24"
 repo_release: "v0.145.0"
 repo_release_date: "2026-12-07"

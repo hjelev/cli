@@ -44,8 +44,8 @@ tags:
 media: https://github.com/fedexist/grafatui/raw/main/.github/assets/demo.gif
 logo: https://cli.masoko.net/uploads/grafatui/logo.svg
 updated: '2026-12-16'
-repo_stars: 79
-repo_stars_recent: 4
+repo_stars: 83
+repo_stars_recent: 8
 repo_updated: "2026-12-16"
 repo_created: "2025-11-22"
 repo_release: "v0.1.20"

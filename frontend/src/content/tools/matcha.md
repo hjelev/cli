@@ -57,7 +57,7 @@ media: >-
 logo: https://matcha.email/assets/logo-transparent.png
 updated: '2026-10-20'
 repo_stars: 1272
-repo_stars_recent: 27
+repo_stars_recent: 25
 repo_updated: "2026-12-16"
 repo_created: "2025-07-28"
 repo_release: "v1.8.1"

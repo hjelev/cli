@@ -51,7 +51,7 @@ media: https://raw.githubusercontent.com/dbcli/mycli/main/doc/screenshots/main.g
 logo: https://avatars.githubusercontent.com/u/11810727?s=200&v=4
 updated: '2026-11-25'
 repo_stars: 12014
-repo_stars_recent: 7
+repo_stars_recent: 6
 repo_updated: "2026-12-15"
 repo_created: "2015-04-05"
 repo_release: "v2.33.2"
