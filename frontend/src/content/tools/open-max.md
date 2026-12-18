@@ -1,10 +1,11 @@
 ---
 name: Open Max
 category: AI
-short_description: A minimal, high-performance Rust agent harness.
+short_description: A Rust terminal coding agent that can write its own tools.
 description: >-
-  A minimal, high-performance Rust agent harness that runs in your terminal and
-  can write a tool and call it on its very next step.
+  A Rust terminal coding agent that can write tools and skills as files and
+  call them on later steps. Works with OpenAI-compatible, Anthropic, and local
+  models.
 repository_url: https://github.com/Max17190/open-max
 website: https://useopenmax.dev/
 author: Max17190
