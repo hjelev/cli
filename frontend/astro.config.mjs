@@ -16,7 +16,10 @@ const lastmods = getSitemapLastmods();
 // submit form and every edit form (/tools/x/edit/, /categories/x/edit/, …).
 /** @param {string} pathname */
 const isFormPage = (pathname) =>
-	pathname.startsWith('/auth/') || pathname === '/submit/' || pathname.endsWith('/edit/');
+	pathname.startsWith('/auth/') ||
+	pathname === '/submit/' ||
+	// /<section>/<slug>/edit/ only: /tools/edit/ is the listing for the `edit` tool.
+	/^\/[^/]+\/[^/]+\/edit\/$/.test(pathname);
 
 // Any other page that ended up noindex (e.g. tag pages below
 // MIN_INDEXABLE_TAG_LISTINGS): the sitemap runs after the HTML is written, so
