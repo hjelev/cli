@@ -65,13 +65,14 @@ tags:
   - xontrib
   - z
   - zsh
-media: https://github.com/ajeetdsouza/zoxide/raw/main/contrib/tutorial.webp
+media: https://raw.githubusercontent.com/ajeetdsouza/zoxide/main/contrib/tutorial.gif
 logo: https://avatars.githubusercontent.com/u/1777663?v=4
-updated: '2026-07-19'
+updated: '2026-12-19'
+comments: []
 repo_stars: 41118
 repo_stars_recent: 124
-repo_updated: "2026-12-03"
-repo_created: "2020-03-05"
-repo_release: "v0.11.0"
-repo_release_date: "2026-12-03"
+repo_updated: '2026-12-03'
+repo_created: '2020-03-05'
+repo_release: v0.11.0
+repo_release_date: '2026-12-03'
 ---
