@@ -38,14 +38,14 @@ tags:
   - rataui
   - rust
   - tui
-media: >-
-  https://raw.githubusercontent.com/Kohei-Wada/ttymap/refs/heads/main/assets/ttymap-zoom-wiki.png
+media: https://kohei-wada.github.io/ttymap/img/film-2d.mp4
 logo: https://avatars.githubusercontent.com/u/64008205?v=4
-updated: '2026-12-12'
+updated: '2026-12-19'
+comments: []
 repo_stars: 156
 repo_stars_recent: 20
-repo_updated: "2026-12-19"
-repo_created: "2026-04-14"
-repo_release: "v0.12.0"
-repo_release_date: "2026-12-17"
+repo_updated: '2026-12-19'
+repo_created: '2026-04-14'
+repo_release: v0.12.0
+repo_release_date: '2026-12-17'
 ---
