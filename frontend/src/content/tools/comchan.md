@@ -32,6 +32,8 @@ installation:
       brew tap Vaishnav-Sabari-Girish/taps
       https://codeberg.org/Vaishnav-Sabari-Girish/homebrew-taps &&  brew install
       Vaishnav-Sabari-Girish/taps/comchan
+  - method: dnf
+    command: sudo dnf copr enable vaishnavs/ComChan && sudo dnf install comchan
 platforms:
   - Linux
   - macOS
@@ -51,7 +53,7 @@ tags:
   - tui
 media: https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki/videos/normal.gif
 logo: https://cli.masoko.net/uploads/comchan/logo.png
-updated: '2026-07-21'
+updated: '2026-12-13'
 repo_stars: 181
 repo_stars_recent: 1
 repo_updated: "2026-12-19"
