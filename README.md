@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-443-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-444-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**443 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**444 tools** across **23 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (46) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (21) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (25) · [Networking](#networking) (33) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (16) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (24) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (17)
+[File Management](#file-management) (46) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (21) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (22) · [Development Tools](#development-tools) (31) · [HTTP & API Clients](#http--api-clients) (11) · [Git](#git) (26) · [Networking](#networking) (33) · [SSH & Remote Access](#ssh--remote-access) (7) · [Email, Chat & Feeds](#email-chat--feeds) (16) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (8) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (24) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (17) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (17)
 
 ### File Management
 
@@ -291,6 +291,7 @@
 | [lazygit](https://lazygit.dev/) | simple terminal UI for git commands | Go | 84.5k (+239) | [Repo](https://github.com/jesseduffield/lazygit), [Website](https://lazygit.dev/) |
 | [levi](https://github.com/rsdlt/levi) | The fastest blade for your git history. Fuzzy search for you, plain text for your agents. | Rust | 10 (+1) | [Repo](https://github.com/rsdlt/levi) |
 | [onefetch](https://onefetch.dev) | Command-line Git information tool | Rust | 12.1k (+16) | [Repo](https://github.com/o2sh/onefetch), [Website](https://onefetch.dev) |
+| [prettygit](https://jonathanobino.xyz/prettygit/) | Lightweight, read-only Git TUI with interactive commit history, status and syntax-highlighted diffs. | C | 4 (+4) | [Repo](https://github.com/jonathanobino/prettygit), [Website](https://jonathanobino.xyz/prettygit/) |
 | [serie](https://lusingander.github.io/serie/) | A rich git commit graph in your terminal, like magic 📚 | Rust | 2.2k (+20) | [Repo](https://github.com/lusingander/serie), [Website](https://lusingander.github.io/serie/) |
 | [tig](https://jonas.github.io/tig/) | Text-mode interface for git | C | 13.4k (+4) | [Repo](https://github.com/jonas/tig), [Website](https://jonas.github.io/tig/) |
 
