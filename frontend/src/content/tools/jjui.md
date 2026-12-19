@@ -44,9 +44,9 @@ tags:
 media: https://idursun.github.io/jjui/gifs/jjui_details_split.gif
 logo: https://avatars.githubusercontent.com/u/103216?v=4
 updated: '2026-08-21'
-repo_stars: 2260
-repo_stars_recent: 8
-repo_updated: "2026-12-08"
+repo_stars: 2263
+repo_stars_recent: 13
+repo_updated: "2026-12-17"
 repo_created: "2024-09-08"
 repo_release: "v0.10.14"
 repo_release_date: "2026-11-26"

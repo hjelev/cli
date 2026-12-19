@@ -34,11 +34,11 @@ tags:
 media: https://cli.masoko.net/uploads/vhs/media.gif
 logo: https://cli.masoko.net/uploads/vhs/logo.png
 updated: '2026-07-15'
-repo_stars: 21645
-repo_stars_recent: 209
-repo_updated: "2026-12-08"
+repo_stars: 21635
+repo_stars_recent: 113
+repo_updated: "2026-12-16"
 repo_created: "2022-07-19"
-repo_release: "v2.0.0"
-repo_release_date: "2026-12-04"
+repo_release: "v2.0.1"
+repo_release_date: "2026-12-16"
 comments: []
 ---

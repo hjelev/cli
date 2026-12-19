@@ -53,13 +53,13 @@ tags:
   - sendmail
   - smtp
   - terminal
-media: https://github.com/pimalaya/himalaya/raw/master/screenshot.jpeg
 logo: https://github.com/pimalaya/himalaya/raw/master/logo.svg
-updated: '2026-10-21'
-repo_stars: 7838
-repo_stars_recent: 103
-repo_updated: "2026-12-07"
-repo_created: "2020-12-23"
-repo_release: "v3.0.0"
-repo_release_date: "2026-11-26"
+updated: '2026-12-19'
+comments: []
+repo_stars: 7886
+repo_stars_recent: 113
+repo_updated: '2026-12-17'
+repo_created: '2020-12-23'
+repo_release: v3.0.0
+repo_release_date: '2026-11-26'
 ---

@@ -38,8 +38,8 @@ tags:
 media: https://raw.githubusercontent.com/Adembc/lazyssh/main/docs/list%20server.png
 logo: https://raw.githubusercontent.com/Adembc/lazyssh/main/docs/logo.png
 updated: '2026-10-25'
-repo_stars: 4038
-repo_stars_recent: 10
+repo_stars: 4045
+repo_stars_recent: 16
 repo_updated: "2025-10-09"
 repo_created: "2025-08-13"
 repo_release: "v0.3.0"

@@ -50,10 +50,10 @@ tags:
 media: https://github.com/LargeModGames/spotatui/raw/main/.github/demo.gif
 logo: https://avatars.githubusercontent.com/u/84450916?v=4
 updated: '2026-07-09'
-repo_stars: 1919
-repo_stars_recent: 48
-repo_updated: "2026-12-11"
+repo_stars: 1930
+repo_stars_recent: 22
+repo_updated: "2026-12-18"
 repo_created: "2025-11-10"
-repo_release: "v0.49.0"
-repo_release_date: "2026-11-25"
+repo_release: "v0.50.0"
+repo_release_date: "2026-12-13"
 ---

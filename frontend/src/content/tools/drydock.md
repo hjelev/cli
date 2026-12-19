@@ -41,10 +41,10 @@ tags:
 media: https://raw.githubusercontent.com/yetidevworks/drydock/main/screenshot.png
 logo: https://avatars.githubusercontent.com/u/220336074?v=4
 updated: '2026-08-21'
-repo_stars: 373
-repo_stars_recent: 1
-repo_updated: "2026-11-25"
+repo_stars: 376
+repo_stars_recent: 6
+repo_updated: "2026-12-17"
 repo_created: "2026-07-30"
-repo_release: "v1.4.2"
-repo_release_date: "2026-11-22"
+repo_release: "v1.4.3"
+repo_release_date: "2026-12-17"
 ---

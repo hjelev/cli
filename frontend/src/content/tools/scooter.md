@@ -43,9 +43,9 @@ tags:
 media: https://github.com/thomasschafer/scooter/raw/main/media/preview.gif
 logo: https://avatars.githubusercontent.com/u/54135831?v=4
 updated: '2026-07-20'
-repo_stars: 1309
-repo_stars_recent: 3
-repo_updated: "2026-12-12"
+repo_stars: 1313
+repo_stars_recent: 7
+repo_updated: "2026-12-18"
 repo_created: "2024-07-22"
 repo_release: "v0.10.0"
 repo_release_date: "2026-10-11"

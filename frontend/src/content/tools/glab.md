@@ -45,10 +45,10 @@ media: >-
 logo: >-
   https://gitlab.com/uploads/-/system/project/avatar/34675721/cli-logo.png?width=48
 updated: '2026-07-21'
-repo_stars: 1169
-repo_stars_recent: 25
-repo_updated: "2026-12-12"
+repo_stars: 1179
+repo_stars_recent: 28
+repo_updated: "2026-12-19"
 repo_created: "2022-03-21"
-repo_release: "v1.138.0"
-repo_release_date: "2026-12-09"
+repo_release: "v1.140.0"
+repo_release_date: "2026-12-15"
 ---

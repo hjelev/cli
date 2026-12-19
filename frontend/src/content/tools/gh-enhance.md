@@ -32,7 +32,7 @@ tags:
 media: https://github.com/dlvhdr/gh-enhance/raw/main/tapes/demo.gif
 logo: https://avatars.githubusercontent.com/u/6196971?v=4
 updated: '2026-07-18'
-repo_stars: 259
+repo_stars: 260
 repo_stars_recent: 4
 repo_updated: "2026-11-20"
 repo_created: "2025-10-02"

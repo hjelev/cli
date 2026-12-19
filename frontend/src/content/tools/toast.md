@@ -29,10 +29,10 @@ tags:
 media: https://raw.githubusercontent.com/paradise-runner/toast/main/toast-demo.gif
 logo: https://raw.githubusercontent.com/paradise-runner/toast/main/toast-logo.png
 updated: '2026-09-05'
-repo_stars: 295
+repo_stars: 297
 repo_stars_recent: 2
-repo_updated: "2026-11-24"
+repo_updated: "2026-12-15"
 repo_created: "2026-03-23"
-repo_release: "v0.15.2"
-repo_release_date: "2026-11-24"
+repo_release: "v0.16.0"
+repo_release_date: "2026-12-14"
 ---
