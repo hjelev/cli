@@ -33,13 +33,14 @@ tags:
   - rust
   - text-editor
   - tui
-media: https://raw.githubusercontent.com/sminez/ad/develop/screenshot.png
+media: https://raw.githubusercontent.com/sminez/ad/main/screenshot.png
 logo: https://avatars.githubusercontent.com/u/8116092?v=4
-updated: '2026-08-10'
+updated: '2026-12-19'
+comments: []
 repo_stars: 762
 repo_stars_recent: 4
-repo_updated: "2026-11-18"
-repo_created: "2023-09-27"
-repo_release: "0.4.0"
-repo_release_date: "2025-12-15"
+repo_updated: '2026-11-18'
+repo_created: '2023-09-27'
+repo_release: 0.4.0
+repo_release_date: '2025-12-15'
 ---
