@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-444-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-445-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**444 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**445 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (40) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (21) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (17) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (19) · [Data Processing](#data-processing) (24) · [Databases & SQL](#databases--sql) (12) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
+[File Management](#file-management) (40) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (21) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (17) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (19) · [Data Processing](#data-processing) (24) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
 
 ### File Management
 
@@ -524,6 +524,7 @@
 | [rainfrog](https://crates.io/crates/rainfrog) | 🐸 a database tool for the terminal | Rust | 5.4k (+7) | [Repo](https://github.com/achristmascarl/rainfrog), [Website](https://crates.io/crates/rainfrog) |
 | [sqlit](https://github.com/Maxteabag/sqlit) | A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL,… | Python | 5k (+12) | [Repo](https://github.com/Maxteabag/sqlit) |
 | [sqlmux](https://github.com/kackerx/sqlmux) | A tmux-style terminal database client with Vim keybindings for PostgreSQL, MySQL, SqlServer, Redis,… | Go | 353 (+16) | [Repo](https://github.com/kackerx/sqlmux) |
+| [squix](https://squix.eduardofuncao.com/) | A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made… | Go | 290 | [Repo](https://github.com/eduardofuncao/squix), [Website](https://squix.eduardofuncao.com/) |
 | [textql](https://github.com/dinedal/textql) | Execute SQL against structured text like CSV or TSV | Go | 9.1k | [Repo](https://github.com/dinedal/textql) |
 
 ### Logs
