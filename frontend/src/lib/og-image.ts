@@ -84,6 +84,24 @@ export interface OgCard {
 	image?: string;
 }
 
+// Monospace characters that fit on the statusline beside the NORMAL block:
+// (1100px inner width − 127px block − 96px padding) / 13.2px per char at 22px.
+const STATUS_CHARS = 66;
+
+// Shortens "~/cli.masoko.net/system-monitoring/btop" to fit `max` chars by
+// eliding the middle segments ("~/cli.masoko.net/…/btop"), so the page's own
+// name at the end stays visible; plain truncation only as a last resort.
+function fitPath(text: string, max: number): string {
+	if (text.length <= max) return text;
+	const parts = text.split('/');
+	while (parts.length > 2) {
+		parts.splice(parts.length - 2, 1);
+		const elided = [...parts.slice(0, -1), '…', parts[parts.length - 1]].join('/');
+		if (elided.length <= max) return elided;
+	}
+	return truncate(text, Math.max(12, max));
+}
+
 const LOGO_BOX = 200;
 // Rendered at 2× so the logo stays sharp after resvg rasterizes the card.
 const LOGO_PX = LOGO_BOX * 2;
@@ -249,8 +267,8 @@ async function renderCard(card: OgCard, toolLogoImage?: LoadedLogo): Promise<Buf
 				'div',
 				{ display: 'flex', flexShrink: 0, alignItems: 'center', height: 48, borderTop: `2px solid ${C.border}`, fontSize: 22 },
 				h('div', { display: 'flex', alignItems: 'center', height: '100%', padding: '0 24px', background: C.amber, color: C.ink, fontWeight: 700 }, 'NORMAL'),
-				h('div', { display: 'flex', flex: 1, padding: '0 24px', color: C.green }, truncate(card.path, 50)),
-				h('div', { display: 'flex', padding: '0 24px', color: C.fgDim }, card.meta),
+				h('div', { display: 'flex', flex: 1, minWidth: 0, padding: '0 24px', color: C.green, whiteSpace: 'nowrap', overflow: 'hidden' }, fitPath(card.path, STATUS_CHARS - card.meta.length)),
+				h('div', { display: 'flex', flexShrink: 0, padding: '0 24px', color: C.fgDim, whiteSpace: 'nowrap' }, card.meta),
 			),
 		),
 	);
