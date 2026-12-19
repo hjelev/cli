@@ -1,6 +1,6 @@
 ---
 name: ticker
-category: Utilities & Other
+category: Productivity
 short_description: >-
   Track stocks, crypto, and derivatives prices and positions in real time from
   your terminal

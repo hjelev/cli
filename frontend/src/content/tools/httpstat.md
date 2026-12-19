@@ -1,6 +1,6 @@
 ---
 name: httpstat
-category: Networking
+category: HTTP & API Clients
 short_description: curl statistics made simple
 description: >-
   Dependency-free single-file Python 3 wrapper around curl that visualizes HTTP

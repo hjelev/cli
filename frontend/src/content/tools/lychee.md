@@ -1,6 +1,6 @@
 ---
 name: lychee
-category: Utilities & Other
+category: Development Tools
 short_description: >-
   ⚡ Fast, async, stream-based link checker written in Rust. Finds broken URLs
   and mail addresses inside Markdown, HTML, reStructuredText ...

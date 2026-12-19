@@ -341,6 +341,40 @@ export const COLLECTION_ICONS: Record<string, string> = {
 		<rect x="24" y="24" width="16" height="16" rx="2" fill="var(--bg-deep)" fill-opacity="0.35" />
 		<path d="M24 16V8M32 16V8M40 16V8M24 56v-8M32 56v-8M40 56v-8M16 24H8M16 32H8M16 40H8M56 24h-8M56 32h-8M56 40h-8" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
 		<circle cx="22" cy="22" r="2" fill="#fff" />`,
+	// request and response arrows with a lightning bolt for load
+	'http-debugging-load-testing': `
+		<rect x="6" y="10" width="40" height="34" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<path d="M12 21h24M30 16l6 5-6 5" fill="none" stroke="${BLUE}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+		<path d="M40 33H16M22 28l-6 5 6 5" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+		<path d="M48 26l-11 18h9l-3 14 13-20h-9l4-12z" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2.5" stroke-linejoin="round" />`,
+	// a magnifier over a grid of hex bytes
+	'reverse-engineering': `
+		<rect x="6" y="8" width="40" height="40" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<rect x="12" y="15" width="8" height="4" rx="1.5" fill="var(--fg-dim)" />
+		<rect x="23" y="15" width="8" height="4" rx="1.5" fill="var(--fg-dim)" />
+		<rect x="34" y="15" width="6" height="4" rx="1.5" fill="var(--fg-dim)" />
+		<rect x="12" y="24" width="8" height="4" rx="1.5" fill="var(--fg-dim)" />
+		<rect x="23" y="24" width="8" height="4" rx="1.5" fill="${RUST}" />
+		<rect x="12" y="33" width="8" height="4" rx="1.5" fill="var(--fg-dim)" />
+		<line x1="46" y1="46" x2="57" y2="57" stroke="${PURPLE}" stroke-width="7" stroke-linecap="round" />
+		<circle cx="38" cy="38" r="12" fill="var(--bg-deep)" fill-opacity="0.6" stroke="${PURPLE}" stroke-width="5" />
+		<rect x="33" y="36" width="10" height="4" rx="1.5" fill="${RUST}" />`,
+	// a rising price chart with a coin
+	'money-markets': `
+		<rect x="6" y="8" width="44" height="40" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
+		<path d="M12 40l9-10 7 6 9-13 8 5" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+		<path d="M45 22v-7h-7" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+		<circle cx="46" cy="46" r="12" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2.5" />
+		<circle cx="46" cy="46" r="8" fill="none" stroke="#b9831f" stroke-width="2" />
+		<path d="M46 39.5v13M49.5 42.5c-1-1.6-7-1.8-7 .8s7 1.6 7 4.2-6 2.6-7 .8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />`,
+	// a package box with a download badge
+	'install-update-software': `
+		<path d="M8 24l20-10 20 10v22L28 56 8 46z" fill="#b9831f" />
+		<path d="M8 24l20 10 20-10" fill="none" stroke="var(--bg-deep)" stroke-width="2.5" stroke-linejoin="round" />
+		<path d="M28 34v22L8 46V24z" fill="${AMBER}" />
+		<path d="M18 19l20 10" stroke="var(--bg-deep)" stroke-width="2.5" stroke-opacity="0.5" />
+		<circle cx="47" cy="17" r="11" fill="${GREEN}" stroke="var(--bg-deep)" stroke-width="2.5" />
+		<path d="M47 11v11M42.5 17.5L47 22l4.5-4.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />`,
 	// a laptop with a sparkle
 	'macos-tools': `
 		<rect x="12" y="14" width="40" height="27" rx="3" fill="var(--panel)" stroke="var(--border)" stroke-width="2.5" />
@@ -358,6 +392,11 @@ export const CATEGORY_ICONS: Record<string, string> = {
 		<rect x="16" y="17" width="32" height="22" rx="2" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
 		<rect x="20" y="22" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
 		<path d="M8 29a3 3 0 0 1 3-3h42a3 3 0 0 1 3 3l-2 18a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z" fill="${AMBER}" />`,
+	// a cloud with upload and download arrows
+	'backup-sync-transfer': `
+		<path d="M18 44a10 10 0 0 1-1-19.9A14 14 0 0 1 44 20a11 11 0 0 1 3 24z" fill="${BLUE}" />
+		<path d="M25 49V33M19.5 38.5L25 33l5.5 5.5" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+		<path d="M39 31v16M33.5 41.5L39 47l5.5-5.5" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />`,
 	// split terminal panes, tmux style
 	'shell-terminal': `
 		<rect x="8" y="10" width="48" height="44" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />

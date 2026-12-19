@@ -1,6 +1,6 @@
 ---
 name: mdp
-category: Productivity
+category: Notes & Documents
 short_description: A command-line based markdown presentation tool.
 description: >-
   Terminal Markdown slides: Renders Markdown files as interactive slide

@@ -1,6 +1,6 @@
 ---
 name: zrok
-category: Networking
+category: SSH & Remote Access
 short_description: Secure internet sharing made simple.
 description: >-
   zrok is a command-line utility that creates secure, zero-trust tunnels for web

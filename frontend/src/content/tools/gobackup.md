@@ -1,6 +1,6 @@
 ---
 name: gobackup
-category: DevOps & Cloud
+category: Backup, Sync & Transfer
 short_description: 🗄 CLI tool for backup your databases, files to cloud storages in schedully.
 description: >-
   gobackup is a CLI backup utility that works with databases, files, and various

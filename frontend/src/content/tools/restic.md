@@ -1,6 +1,6 @@
 ---
 name: restic
-category: File Management
+category: Backup, Sync & Transfer
 short_description: Fast, secure, efficient backup program
 description: >-
   Secure backup program: Fast, efficient, and cryptographically secure backup

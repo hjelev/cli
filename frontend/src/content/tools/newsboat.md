@@ -1,6 +1,6 @@
 ---
 name: newsboat
-category: Productivity
+category: Email, Chat & Feeds
 short_description: An RSS/Atom feed reader for text terminals
 description: >-
   Newsboat is a terminal-based RSS/Atom feed reader that aggregates blog and

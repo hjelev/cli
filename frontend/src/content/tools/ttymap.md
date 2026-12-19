@@ -1,6 +1,6 @@
 ---
 name: ttymap
-category: Utilities & Other
+category: Fun & Eye Candy
 short_description: Mapscii-inspired Terminal-native scriptable globe
 description: >-
   ttymap is a terminal-native globe that renders OpenStreetMap vector tiles as

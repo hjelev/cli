@@ -1,6 +1,6 @@
 ---
 name: mcat
-category: Video & Images
+category: Notes & Documents
 short_description: Terminal image, video, PDF, and Markdown viewer
 description: >-
   mcat is a terminal-based markdown viewer and utility written in Rust designed

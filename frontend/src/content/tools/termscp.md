@@ -1,6 +1,6 @@
 ---
 name: termscp
-category: File Management
+category: Backup, Sync & Transfer
 short_description: >-
   🖥  A feature rich terminal UI file transfer and explorer with support for
   SCP/SFTP/FTP/S3/SMB/WebDAV

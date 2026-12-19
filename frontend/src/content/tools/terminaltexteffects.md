@@ -1,6 +1,6 @@
 ---
 name: terminaltexteffects
-category: Utilities & Other
+category: Fun & Eye Candy
 short_description: >-
   TerminalTextEffects (TTE) is a terminal visual effects engine, application,
   and Python library.

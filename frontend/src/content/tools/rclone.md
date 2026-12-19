@@ -1,6 +1,6 @@
 ---
 name: rclone
-category: File Management
+category: Backup, Sync & Transfer
 short_description: >-
   "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One
   Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azur

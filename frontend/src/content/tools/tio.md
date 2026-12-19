@@ -1,6 +1,6 @@
 ---
 name: tio
-category: Utilities & Other
+category: Development Tools
 short_description: A serial device I/O tool
 description: >-
   tio is a command-line utility for connecting to serial TTY devices, offering

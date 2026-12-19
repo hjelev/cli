@@ -1,6 +1,6 @@
 ---
 name: ffsend
-category: File Management
+category: Backup, Sync & Transfer
 short_description: >-
   📬 Easily and securely share files from the command line. A fully featured
   Firefox Send client.

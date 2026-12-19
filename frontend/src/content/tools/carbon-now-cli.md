@@ -1,6 +1,6 @@
 ---
 name: carbon-now-cli
-category: Video & Images
+category: Development Tools
 short_description: 🎨 Beautiful images of your code — from right inside your terminal.
 description: >-
   TypeScript/JavaScript CLI tool that generates styled code images via Carbon

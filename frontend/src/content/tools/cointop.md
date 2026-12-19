@@ -1,6 +1,6 @@
 ---
 name: cointop
-category: Utilities & Other
+category: Productivity
 short_description: >-
   A fast and lightweight interactive terminal based UI application for tracking
   cryptocurrencies 🚀

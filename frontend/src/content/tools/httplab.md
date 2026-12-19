@@ -1,6 +1,6 @@
 ---
 name: httplab
-category: Development Tools
+category: HTTP & API Clients
 short_description: The interactive web server
 description: >-
   HTTPLab is an interactive HTTP server written in Go that captures incoming
