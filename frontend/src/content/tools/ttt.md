@@ -1,11 +1,10 @@
 ---
-updated: '2026-07-02'
 name: ttt
 category: Text Editors
 short_description: >-
   A terminal text editor IDE. A real alternative to VS Code, Zed, and Sublime
   that runs in your terminal. Single binary, zero config.
-description: |
+description: |-
   The IDE that lives in your terminal. Not a simplified terminal editor — a real
   alternative to VS Code, Zed, and Sublime that happens to run in your terminal.
   Single Go binary, zero config.
@@ -48,11 +47,13 @@ tags:
   - diff
   - text
 media: https://github.com/eugenioenko/ttt/raw/main/docs-web/public/demo/demo.gif
-logo: https://tttedit.dev/_astro/logo.9JdCUVB0.svg
+logo: https://cli.masoko.net/uploads/ttt/logo.svg
+updated: '2026-12-19'
+comments: []
 repo_stars: 1392
 repo_stars_recent: 168
-repo_updated: "2026-12-18"
-repo_created: "2026-01-16"
-repo_release: "v2.0.0"
-repo_release_date: "2026-12-10"
+repo_updated: '2026-12-18'
+repo_created: '2026-01-16'
+repo_release: v2.0.0
+repo_release_date: '2026-12-10'
 ---
