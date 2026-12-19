@@ -24,6 +24,7 @@ export const GET: APIRoute<{ tool: CollectionEntry<'tools'> }> = async ({ props 
 		tags: data.tags,
 		path: `~/cli.masoko.net/${slugify(data.category)}/${tool.id}`,
 		meta: `${stars}${data.language}`,
+		image: data.logo,
 	});
 	return new Response(new Uint8Array(png), { headers: { 'Content-Type': 'image/png' } });
 };

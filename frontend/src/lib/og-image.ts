@@ -4,6 +4,8 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
+import sharp from 'sharp';
+import { SITE_ORIGIN } from './config';
 import { truncate } from './seo';
 import { stripEmoji } from './text';
 
@@ -78,6 +80,82 @@ export interface OgCard {
 	meta: string;
 	// Shown verbatim in place of the #tags line (hub cards list tool names).
 	list?: string;
+	// The tool's logo URL; shown in place of the site logo when it loads.
+	image?: string;
+}
+
+const LOGO_BOX = 200;
+// Rendered at 2× so the logo stays sharp after resvg rasterizes the card.
+const LOGO_PX = LOGO_BOX * 2;
+
+interface LoadedLogo {
+	dataUri: string;
+	// Light tile behind logos whose visible pixels are mostly dark, which would
+	// vanish on the dark card; null when the logo is opaque and needs no tile.
+	tile: string | null;
+}
+
+// Reads a logo from public/ (our own uploads) or the network, keeping the
+// fetched bytes in .og-cache so a card-design change doesn't refetch them all.
+async function readLogoBytes(url: string): Promise<Buffer> {
+	const local = url.startsWith(`${SITE_ORIGIN}/`) ? url.slice(SITE_ORIGIN.length) : url.startsWith('/') ? url : null;
+	if (local) return fs.readFileSync(path.resolve('public', `.${decodeURIComponent(local.split(/[?#]/)[0])}`));
+
+	const file = path.join(CACHE_DIR, `logo-${createHash('sha256').update(url).digest('hex')}.png`);
+	try {
+		const cached = fs.readFileSync(file);
+		const now = new Date();
+		fs.utimesSync(file, now, now);
+		return cached;
+	} catch {
+		// cache miss
+	}
+	const response = await fetch(url, { signal: AbortSignal.timeout(15_000), redirect: 'follow' });
+	if (!response.ok) throw new Error(`HTTP ${response.status}`);
+	const bytes = Buffer.from(await response.arrayBuffer());
+	try {
+		fs.mkdirSync(CACHE_DIR, { recursive: true });
+		fs.writeFileSync(file, bytes);
+	} catch {
+		// cache is best-effort
+	}
+	return bytes;
+}
+
+async function loadLogo(url: string): Promise<LoadedLogo> {
+	const bytes = await readLogoBytes(url);
+	// Normalize every format (SVG, WebP, GIF, JPEG…) to a square, padded PNG
+	// that satori can embed; non-square logos are letterboxed, not cropped.
+	const png = await sharp(bytes, { density: 300, animated: false })
+		.resize(LOGO_PX, LOGO_PX, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
+		.png()
+		.toBuffer();
+
+	// Alpha-weighted brightness of the visible pixels, from a small thumbnail.
+	const { data } = await sharp(png).resize(32, 32).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+	let weight = 0;
+	let light = 0;
+	let transparent = 0;
+	for (let i = 0; i < data.length; i += 4) {
+		const alpha = data[i + 3] / 255;
+		if (alpha < 0.5) transparent++;
+		weight += alpha;
+		light += alpha * (0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2]);
+	}
+	const brightness = weight > 0 ? light / weight : 0;
+	const hasTransparency = transparent > data.length / 4 / 20;
+	const tile = !hasTransparency ? null : brightness < 90 ? C.fg : C.panel;
+	return { dataUri: `data:image/png;base64,${png.toString('base64')}`, tile };
+}
+
+function toolLogo({ dataUri, tile }: LoadedLogo): Node {
+	const img = { type: 'img', props: { src: dataUri, width: tile ? 168 : LOGO_BOX, height: tile ? 168 : LOGO_BOX, style: { borderRadius: tile ? 0 : 24 } } } as Node;
+	if (!tile) return img;
+	return h(
+		'div',
+		{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: LOGO_BOX + 16, height: LOGO_BOX + 16, background: tile, border: `2px solid ${C.border}`, borderRadius: 28 },
+		img,
+	);
 }
 
 // Rendering is ~140ms per card and there's one per tool, so finished PNGs are
@@ -109,7 +187,20 @@ export async function renderOgImage(card: OgCard): Promise<Buffer> {
 	} catch {
 		// cache miss
 	}
-	const png = await renderCard(card);
+	let logo: LoadedLogo | undefined;
+	let logoFailed = false;
+	if (card.image) {
+		try {
+			logo = await loadLogo(card.image);
+		} catch (error) {
+			logoFailed = true;
+			console.warn(`[og] logo for "${card.title}" not used (${card.image}): ${(error as Error).message}`);
+		}
+	}
+	const png = await renderCard(card, logo);
+	// Don't cache a card whose logo failed to load (often a transient network
+	// error), so the next build tries again.
+	if (logoFailed) return png;
 	try {
 		fs.mkdirSync(CACHE_DIR, { recursive: true });
 		fs.writeFileSync(file, png);
@@ -120,7 +211,7 @@ export async function renderOgImage(card: OgCard): Promise<Buffer> {
 }
 
 // The embedded font only covers Latin; drop emoji so they don't render as tofu.
-async function renderCard(card: OgCard): Promise<Buffer> {
+async function renderCard(card: OgCard, toolLogoImage?: LoadedLogo): Promise<Buffer> {
 	// Tool names fit in 40 chars; hub titles ("Disk usage analyzers: modern
 	// alternatives to du and df") get a smaller size and two lines.
 	const title = truncate(stripEmoji(card.title), 64);
@@ -151,7 +242,7 @@ async function renderCard(card: OgCard): Promise<Buffer> {
 					h('div', { marginTop: 24, fontSize: 30, color: C.fgDim, lineHeight: 1.35 }, truncate(stripEmoji(card.subtitle), 110)),
 					tags && h('div', { marginTop: 24, fontSize: 28, color: C.green }, truncate(tags, 44)),
 				),
-				h('div', { display: 'flex', flexShrink: 0 }, logo(200)),
+				h('div', { display: 'flex', flexShrink: 0 }, toolLogoImage ? toolLogo(toolLogoImage) : logo(LOGO_BOX)),
 			),
 			// statusline
 			h(

@@ -9,7 +9,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import CategoryNav from '../components/CategoryNav.astro';
 import ToolCard from '../components/ToolCard.astro';
 import Pagination from '../components/Pagination.astro';
-import { SITE_NAME, itemListLd, pagedDescription, websiteLd } from '../lib/seo';
+import { SITE_NAME, itemListLd, pagedDescription, websiteLd, organizationLd } from '../lib/seo';
 
 export const getStaticPaths = (async ({ paginate }) => {
 	const tools = await getSortedTools();
@@ -50,7 +50,7 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 <BaseLayout
 	title={title}
 	description={pagedDescription(siteDescription, page.currentPage, page.lastPage)}
-	jsonLd={[...(page.currentPage === 1 ? [websiteLd(siteDescription)] : []), itemListLd(page.data, page.start)]}
+	jsonLd={[...(page.currentPage === 1 ? [websiteLd(siteDescription), organizationLd()] : []), itemListLd(page.data, page.start)]}
 >
 	<section class="hero" slot="hero">
 		<div class="hero-inner">
