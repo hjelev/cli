@@ -47,14 +47,14 @@ tags:
   - linux-app
   - terminal-app
   - terminal-based
-media: https://superfile.dev/_astro/demo.CvzVaHej_28nrJ.webp
+media: https://raw.githubusercontent.com/yorukot/superfile/main/asset/readme/demo.gif
 logo: https://superfile.dev/logo.svg
-updated: '2026-10-30'
+updated: '2026-12-19'
+comments: []
 repo_stars: 24263
 repo_stars_recent: 102
-repo_updated: "2026-12-07"
-repo_created: "2024-03-19"
-repo_release: "v1.6.1"
-repo_release_date: "2026-11-20"
-comments: []
+repo_updated: '2026-12-07'
+repo_created: '2024-03-19'
+repo_release: v1.6.1
+repo_release_date: '2026-11-20'
 ---
