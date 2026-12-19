@@ -38,7 +38,7 @@ logo: https://cli.masoko.net/uploads/ditto/logo.png
 updated: '2026-07-18'
 repo_stars: 130
 repo_stars_recent: 0
-repo_updated: "2026-12-17"
+repo_updated: "2026-12-19"
 repo_created: "2026-06-11"
 repo_release: "v1.3.3"
 repo_release_date: "2026-08-02"

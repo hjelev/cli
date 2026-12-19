@@ -46,7 +46,7 @@ logo: https://cli.masoko.net/uploads/dz6/logo.png
 updated: '2026-07-15'
 repo_stars: 222
 repo_stars_recent: 0
-repo_updated: "2026-11-14"
+repo_updated: "2026-12-19"
 repo_created: "2025-11-15"
 repo_release: "v0.8.0"
 repo_release_date: "2026-10-08"

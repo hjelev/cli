@@ -44,8 +44,8 @@ github_stars: 9934
 github_updated: "2024-04-30"
 github_created: "2019-04-20"
 github_release: "v2.4.0"
-repo_stars: 10085
-repo_stars_recent: 6
+repo_stars: 10090
+repo_stars_recent: 11
 repo_updated: "2024-04-30"
 repo_created: "2019-04-20"
 repo_release: "v2.4.0"

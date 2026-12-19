@@ -42,9 +42,9 @@ tags:
 media: https://raw.githubusercontent.com/walles/moor/master/screenshot.png
 logo: https://avatars.githubusercontent.com/u/158201?v=4
 updated: '2026-11-05'
-repo_stars: 1196
-repo_stars_recent: 5
-repo_updated: "2026-12-17"
+repo_stars: 1198
+repo_stars_recent: 7
+repo_updated: "2026-12-18"
 repo_created: "2013-10-30"
 repo_release: "v2.19.10"
 repo_release_date: "2026-12-17"

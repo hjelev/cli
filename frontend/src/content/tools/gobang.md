@@ -44,7 +44,7 @@ tags:
 media: https://raw.githubusercontent.com/TaKO8Ki/gobang/main/resources/gobang.gif
 logo: https://cli.masoko.net/uploads/gobang/logo.png
 updated: '2026-12-13'
-repo_stars: 3327
+repo_stars: 3326
 repo_stars_recent: 0
 repo_updated: "2023-11-10"
 repo_created: "2021-06-12"

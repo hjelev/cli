@@ -45,8 +45,8 @@ tags:
 media: https://raw.githubusercontent.com/wfxr/i/master/forgit-glo.png
 logo: https://fav.farm/%F0%9F%92%A4
 updated: '2026-12-10'
-repo_stars: 5101
-repo_stars_recent: 1
+repo_stars: 5102
+repo_stars_recent: 2
 repo_updated: "2026-12-02"
 repo_created: "2017-11-15"
 repo_release: "26.11.0"

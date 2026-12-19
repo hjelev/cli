@@ -56,8 +56,8 @@ tags:
 media: https://raw.githubusercontent.com/nakabonne/ali/master/images/demo.gif
 logo: https://avatars.githubusercontent.com/u/19730728?v=4
 updated: '2026-12-12'
-repo_stars: 3939
-repo_stars_recent: 2
+repo_stars: 3938
+repo_stars_recent: 1
 repo_updated: "2026-01-19"
 repo_created: "2020-09-12"
 repo_release: "v0.8.0"

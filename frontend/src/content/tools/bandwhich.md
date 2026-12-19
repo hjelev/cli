@@ -44,7 +44,7 @@ tags:
 media: https://raw.githubusercontent.com/imsnif/bandwhich/main/res/demo.gif
 logo: https://avatars.githubusercontent.com/u/795598?v=4
 updated: '2026-11-07'
-repo_stars: 12180
+repo_stars: 12178
 repo_stars_recent: 0
 repo_updated: "2026-08-01"
 repo_created: "2019-09-06"

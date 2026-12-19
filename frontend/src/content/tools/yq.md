@@ -64,7 +64,7 @@ logo: https://avatars.githubusercontent.com/u/862013?v=4
 updated: '2026-12-16'
 repo_stars: 3009
 repo_stars_recent: 0
-repo_updated: "2026-10-11"
+repo_updated: "2026-12-19"
 repo_created: "2017-01-13"
 repo_release: "v4.4.5"
 repo_release_date: "2026-10-11"

@@ -57,8 +57,8 @@ tags:
 media: https://termide.github.io/assets/screenshots/agent.gif
 logo: https://termide.github.io/assets/logo.svg
 updated: '2026-11-25'
-repo_stars: 200
-repo_stars_recent: 7
+repo_stars: 201
+repo_stars_recent: 8
 repo_updated: "2026-12-18"
 repo_created: "2025-11-20"
 repo_release: "0.52.2"

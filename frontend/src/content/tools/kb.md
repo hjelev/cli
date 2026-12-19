@@ -50,7 +50,7 @@ tags:
 media: https://raw.githubusercontent.com/gnebbia/kb/main/img/kb_general_demo.gif
 logo: https://raw.githubusercontent.com/gnebbia/kb/main/img/kb_logo.png
 updated: '2026-12-13'
-repo_stars: 3434
+repo_stars: 3433
 repo_stars_recent: 0
 repo_updated: "2025-06-21"
 repo_created: "2020-09-12"

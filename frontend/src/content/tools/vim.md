@@ -42,10 +42,10 @@ media: https://vim.begin-site.org/screenshots/images/romainl-macvim1.png
 logo: >-
   https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Vimlogo.svg/960px-Vimlogo.svg.png
 updated: '2026-08-10'
-repo_stars: 41426
-repo_stars_recent: 24
-repo_updated: "2026-12-17"
+repo_stars: 41447
+repo_stars_recent: 45
+repo_updated: "2026-12-19"
 repo_created: "2015-08-18"
-repo_release: "v9.2.1541"
-repo_release_date: "2026-12-17"
+repo_release: "v9.2.1547"
+repo_release_date: "2026-12-18"
 ---
