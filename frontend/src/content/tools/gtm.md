@@ -35,7 +35,7 @@ logo: https://cli.masoko.net/uploads/gtm/logo.png
 updated: '2026-10-22'
 repo_stars: 54
 repo_stars_recent: 0
-repo_updated: "2026-12-17"
+repo_updated: "2026-12-20"
 repo_created: "2026-06-30"
 repo_release: "v0.2.99"
 repo_release_date: "2026-11-27"

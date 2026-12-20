@@ -64,8 +64,8 @@ media: https://cli.masoko.net/uploads/jc/media.png
 logo: https://avatars.githubusercontent.com/u/24423665?v=4
 updated: '2026-11-28'
 repo_stars: 8724
-repo_stars_recent: 13
-repo_updated: "2026-12-16"
+repo_stars_recent: 14
+repo_updated: "2026-12-19"
 repo_created: "2019-10-15"
 repo_release: "v1.26.3"
 repo_release_date: "2026-11-29"

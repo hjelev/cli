@@ -45,7 +45,7 @@ media: https://raw.githubusercontent.com/raboof/nethogs/main/doc/screenshot.png
 logo: https://avatars.githubusercontent.com/u/131856?v=4
 updated: '2026-11-07'
 repo_stars: 3729
-repo_stars_recent: 10
+repo_stars_recent: 8
 repo_updated: "2026-12-18"
 repo_created: "2013-10-27"
 repo_release: "v0.9.0"

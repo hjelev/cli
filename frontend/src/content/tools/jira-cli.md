@@ -54,7 +54,7 @@ logo: https://fav.farm/%F0%9F%94%A5
 updated: '2026-12-08'
 repo_stars: 6119
 repo_stars_recent: 15
-repo_updated: "2026-12-18"
+repo_updated: "2026-12-19"
 repo_created: "2020-11-22"
 repo_release: "v1.7.0"
 repo_release_date: "2025-08-31"

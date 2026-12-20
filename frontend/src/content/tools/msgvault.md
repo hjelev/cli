@@ -40,9 +40,9 @@ media: https://www.msgvault.io/docs/assets/generated/tui-senders.svg
 logo: >-
   https://raw.githubusercontent.com/kenn-io/msgvault/main/.github/assets/msgvault-mark.svg
 updated: '2026-11-01'
-repo_stars: 2253
-repo_stars_recent: 28
-repo_updated: "2026-12-19"
+repo_stars: 2255
+repo_stars_recent: 26
+repo_updated: "2026-12-20"
 repo_created: "2026-01-28"
 repo_release: "v0.28.0"
 repo_release_date: "2026-12-16"

@@ -29,7 +29,7 @@ tags:
 media: https://raw.githubusercontent.com/vostride/agent-qa/main/docs/assets/readme/cli-light.png
 logo: https://vostride.com/icon.png
 updated: '2026-11-01'
-repo_stars: 842
+repo_stars: 843
 repo_stars_recent: 9
 repo_updated: "2026-12-16"
 repo_created: "2026-05-07"

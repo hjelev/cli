@@ -62,8 +62,8 @@ tags:
 media: https://raw.githubusercontent.com/achannarasappa/ticker/master/docs/ticker.gif
 logo: https://avatars.githubusercontent.com/u/1489983?v=4
 updated: '2026-12-08'
-repo_stars: 6286
-repo_stars_recent: 5
+repo_stars: 6288
+repo_stars_recent: 7
 repo_updated: "2026-06-28"
 repo_created: "2021-01-24"
 repo_release: "v5.3.0"

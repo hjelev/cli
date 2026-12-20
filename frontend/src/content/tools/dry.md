@@ -40,8 +40,8 @@ tags:
 media: https://moncho.github.io/dry/dry-mon.gif
 logo: https://avatars.githubusercontent.com/u/50428?v=4
 updated: '2026-12-13'
-repo_stars: 3283
-repo_stars_recent: 3
+repo_stars: 3284
+repo_stars_recent: 4
 repo_updated: "2026-09-04"
 repo_created: "2015-11-10"
 repo_release: "v0.13.0"

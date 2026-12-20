@@ -42,8 +42,8 @@ logo: https://cli.masoko.net/uploads/devzat/logo.png
 updated: '2026-12-11'
 repo_stars: 4078
 repo_stars_recent: 1
-repo_updated: "2026-12-17"
+repo_updated: "2026-12-19"
 repo_created: "2021-04-04"
-repo_release: "release-f5c7f80"
-repo_release_date: "2026-12-17"
+repo_release: "release-612e38f"
+repo_release_date: "2026-12-19"
 ---

@@ -54,9 +54,9 @@ media: >-
 logo: >-
   https://raw.githubusercontent.com/sherlock-project/sherlock/master/docs/images/sherlock-logo.png
 updated: '2026-10-20'
-repo_stars: 123419
-repo_stars_recent: 2586
-repo_updated: "2026-12-19"
+repo_stars: 123581
+repo_stars_recent: 2378
+repo_updated: "2026-12-20"
 repo_created: "2018-12-24"
 repo_release: "v0.16.2"
 repo_release_date: "2026-09-08"

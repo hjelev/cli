@@ -50,9 +50,9 @@ tags:
 media: https://raw.githubusercontent.com/picogeeks/blip/main/assets/demo-tui.gif
 logo: https://picogeeks.com/favicon.svg
 updated: '2026-12-16'
-repo_stars: 234
-repo_stars_recent: 222
-repo_updated: "2026-12-19"
+repo_stars: 295
+repo_stars_recent: 283
+repo_updated: "2026-12-20"
 repo_created: "2026-12-02"
 repo_release: "v0.7.5"
 repo_release_date: "2026-12-19"

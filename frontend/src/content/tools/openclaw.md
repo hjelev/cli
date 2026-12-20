@@ -38,9 +38,9 @@ tags:
 media: https://cli.masoko.net/uploads/openclaw/media.jpg
 logo: https://openclaw.ai/brand/openclaw-mascot.svg
 updated: '2026-11-02'
-repo_stars: 396429
-repo_stars_recent: 794
-repo_updated: "2026-12-19"
+repo_stars: 396489
+repo_stars_recent: 825
+repo_updated: "2026-12-20"
 repo_created: "2025-11-24"
 repo_release: "v2026.12.16"
 repo_release_date: "2026-12-19"
