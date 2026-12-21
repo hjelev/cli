@@ -46,8 +46,8 @@ logo: >-
   https://github.com/heymaikol/network-doctor/raw/main/site/assets/network-doctor-logo-128.png
 updated: '2026-12-01'
 repo_stars: 462
-repo_stars_recent: 13
-repo_updated: "2026-12-20"
+repo_stars_recent: 12
+repo_updated: "2026-12-21"
 repo_created: "2026-06-28"
 repo_release: "v2.6.0"
 repo_release_date: "2026-12-20"

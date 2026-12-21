@@ -36,10 +36,10 @@ logo: https://sb.masoko.net/images/favicon.png
 updated: '2026-12-08'
 repo_stars: 4
 repo_stars_recent: 0
-repo_updated: "2026-12-16"
+repo_updated: "2026-12-20"
 repo_created: "2026-04-15"
-repo_release: "v0.13.0"
-repo_release_date: "2026-12-16"
+repo_release: "v0.14.0"
+repo_release_date: "2026-12-20"
 repo_badge: true
 comments: []
 ---

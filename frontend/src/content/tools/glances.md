@@ -59,9 +59,9 @@ media: >-
   https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/glances-summary.png
 logo: https://avatars.githubusercontent.com/u/776747?v=4
 updated: '2026-11-07'
-repo_stars: 34122
-repo_stars_recent: 71
-repo_updated: "2026-12-17"
+repo_stars: 34125
+repo_stars_recent: 67
+repo_updated: "2026-12-21"
 repo_created: "2011-12-04"
 repo_release: "v5.0.0"
 repo_release_date: "2026-12-05"

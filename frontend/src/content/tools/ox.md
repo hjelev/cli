@@ -46,7 +46,7 @@ media: https://github.com/curlpipe/ox/raw/master/assets/showcase.gif?raw=true
 logo: https://github.com/curlpipe/ox/raw/master/assets/logo.png
 updated: '2026-08-10'
 repo_stars: 3763
-repo_stars_recent: 6
+repo_stars_recent: 7
 repo_updated: "2026-12-20"
 repo_created: "2020-07-29"
 repo_release: "0.8.0"

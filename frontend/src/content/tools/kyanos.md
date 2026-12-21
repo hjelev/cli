@@ -41,7 +41,7 @@ media: >-
   https://github.com/hengyoush/kyanos/blob/main/docs/public/kyanos-demo.gif?raw=true
 logo: https://kyanos.io/kyanos.png
 updated: '2026-10-25'
-repo_stars: 5087
+repo_stars: 5088
 repo_stars_recent: 0
 repo_updated: "2026-12-18"
 repo_created: "2024-04-30"

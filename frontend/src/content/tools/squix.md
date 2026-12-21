@@ -45,8 +45,8 @@ tags:
 media: https://cli.masoko.net/uploads/squix/media.png
 logo: https://squix.eduardofuncao.com/logo-diamond.png
 updated: '2026-12-19'
-repo_stars: 290
-repo_stars_recent: 0
+repo_stars: 292
+repo_stars_recent: 2
 repo_updated: "2026-12-18"
 repo_created: "2025-10-07"
 repo_release: "v0.6.0-beta"

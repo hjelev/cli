@@ -42,8 +42,8 @@ logo: https://cli.masoko.net/uploads/nothing-less/logo.png
 updated: '2026-07-12'
 repo_stars: 289
 repo_stars_recent: 2
-repo_updated: "2026-12-19"
+repo_updated: "2026-12-20"
 repo_created: "2025-09-17"
-repo_release: "1.18.0"
-repo_release_date: "2026-12-17"
+repo_release: "2.0.1"
+repo_release_date: "2026-12-20"
 ---

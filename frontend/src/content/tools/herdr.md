@@ -47,7 +47,7 @@ tags:
 media: https://cli.masoko.net/uploads/herdr/media.mp4
 logo: https://herdr.dev/assets/logo.svg
 updated: '2026-07-12'
-repo_stars: 55974
+repo_stars: 56076
 repo_stars_recent: 1682
 repo_updated: "2026-12-05"
 repo_created: "2026-03-27"

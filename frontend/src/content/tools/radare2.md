@@ -59,9 +59,9 @@ tags:
 media: https://raw.githubusercontent.com/radareorg/radare2/master/doc/images/shot.png
 logo: https://www.radare.org/n/r2logo.png
 updated: '2026-11-18'
-repo_stars: 25689
-repo_stars_recent: 122
-repo_updated: "2026-12-20"
+repo_stars: 25693
+repo_stars_recent: 111
+repo_updated: "2026-12-21"
 repo_created: "2012-07-03"
 repo_release: "6.2.6"
 repo_release_date: "2026-11-05"

@@ -31,8 +31,8 @@ logo: https://raw.githubusercontent.com/paradise-runner/toast/main/toast-logo.pn
 updated: '2026-09-05'
 repo_stars: 297
 repo_stars_recent: 2
-repo_updated: "2026-12-15"
+repo_updated: "2026-12-21"
 repo_created: "2026-03-23"
-repo_release: "v0.16.0"
-repo_release_date: "2026-12-14"
+repo_release: "v0.17.0"
+repo_release_date: "2026-12-21"
 ---

@@ -40,10 +40,10 @@ tags:
 media: https://cli.masoko.net/uploads/textql/media.gif
 logo: https://avatars.githubusercontent.com/u/606028?v=4
 updated: '2026-11-28'
-repo_stars: 9088
-repo_stars_recent: 0
-repo_updated: "2026-12-19"
+repo_stars: 9098
+repo_stars_recent: 5
+repo_updated: "2026-12-21"
 repo_created: "2014-02-03"
-repo_release: "v2.1.0"
-repo_release_date: "2026-12-19"
+repo_release: "v2.2.0"
+repo_release_date: "2026-12-21"
 ---

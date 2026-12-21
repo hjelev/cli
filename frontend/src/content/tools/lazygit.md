@@ -33,9 +33,9 @@ media: >-
   https://raw.githubusercontent.com/jesseduffield/lazygit/assets/demo/commit_and_push-compressed.gif
 logo: https://www.myqnap.org/wp-content/uploads/lazygit-logo-100x100.png
 updated: '2026-07-04'
-repo_stars: 84545
-repo_stars_recent: 212
-repo_updated: "2026-12-19"
+repo_stars: 84586
+repo_stars_recent: 229
+repo_updated: "2026-12-20"
 repo_created: "2018-05-19"
 repo_release: "v0.68.0"
 repo_release_date: "2026-12-12"
