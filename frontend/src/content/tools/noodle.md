@@ -31,9 +31,9 @@ media: >-
   https://raw.githubusercontent.com/wilfredinni/noodle/main/assets/noodle-catppuccin.png
 logo: https://raw.githubusercontent.com/wilfredinni/noodle/main/assets/logo.png
 updated: '2026-07-09'
-repo_stars: 443
-repo_stars_recent: 5
-repo_updated: "2026-12-15"
+repo_stars: 444
+repo_stars_recent: 6
+repo_updated: "2026-12-22"
 repo_created: "2026-06-24"
 repo_release: "v1.1.1"
 repo_release_date: "2026-12-15"

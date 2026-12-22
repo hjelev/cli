@@ -54,7 +54,7 @@ tags:
 media: https://raw.githubusercontent.com/orf/gping/main/images/readme-example.gif
 logo: https://avatars.githubusercontent.com/u/1027207?v=4
 updated: '2026-11-25'
-repo_stars: 12785
+repo_stars: 12786
 repo_stars_recent: 20
 repo_updated: "2026-12-03"
 repo_created: "2015-10-17"

@@ -45,9 +45,9 @@ media: >-
   https://raw.githubusercontent.com/modem-dev/hunk/refs/heads/main/website/public/docs/images/agent-comments.webp
 logo: https://www.hunk.dev/favicon.svg
 updated: '2026-11-28'
-repo_stars: 10068
-repo_stars_recent: 108
-repo_updated: "2026-12-19"
+repo_stars: 10069
+repo_stars_recent: 105
+repo_updated: "2026-12-22"
 repo_created: "2026-03-17"
 repo_release: "v0.26.0"
 repo_release_date: "2026-12-14"

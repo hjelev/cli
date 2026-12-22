@@ -68,8 +68,8 @@ tags:
 media: https://raw.githubusercontent.com/ajeetdsouza/zoxide/main/contrib/tutorial.gif
 logo: https://avatars.githubusercontent.com/u/1777663?v=4
 updated: '2026-12-19'
-repo_stars: 41169
-repo_stars_recent: 115
+repo_stars: 41198
+repo_stars_recent: 121
 repo_updated: "2026-12-03"
 repo_created: "2020-03-05"
 repo_release: "v0.11.0"

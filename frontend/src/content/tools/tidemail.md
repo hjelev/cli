@@ -39,9 +39,9 @@ tags:
 media: https://github.com/allisonhere/tidemail/raw/main/images/tidemail.png
 logo: https://github.com/allisonhere/tidemail/raw/main/images/tidemail-icon.png
 updated: '2026-10-21'
-repo_stars: 323
-repo_stars_recent: 94
-repo_updated: "2026-12-20"
+repo_stars: 325
+repo_stars_recent: 69
+repo_updated: "2026-12-22"
 repo_created: "2026-05-20"
 repo_release: "v1.13.0"
 repo_release_date: "2026-12-19"

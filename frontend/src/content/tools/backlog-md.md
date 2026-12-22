@@ -46,10 +46,10 @@ media: >-
   https://raw.githubusercontent.com/MrLesk/Backlog.md/main/.github/backlog-v1.40.gif
 logo: https://github.com/MrLesk/Backlog.md/raw/main/.github/backlog-logo.png
 updated: '2026-07-18'
-repo_stars: 7801
-repo_stars_recent: 186
+repo_stars: 7831
+repo_stars_recent: 202
 repo_updated: "2026-12-21"
 repo_created: "2025-06-04"
-repo_release: "v2.0.4"
+repo_release: "v2.0.5"
 repo_release_date: "2026-12-21"
 ---

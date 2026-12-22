@@ -49,7 +49,7 @@ logo: https://avatars.githubusercontent.com/u/7938261?s=200&v=4
 updated: '2026-12-01'
 repo_stars: 7918
 repo_stars_recent: 5
-repo_updated: "2026-12-19"
+repo_updated: "2026-12-22"
 repo_created: "2014-06-06"
 repo_release: "v0.6.0"
 repo_release_date: "2026-02-24"

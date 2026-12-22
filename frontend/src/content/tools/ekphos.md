@@ -37,7 +37,7 @@ media: >-
 logo: https://avatars.githubusercontent.com/u/308344009?s=200&v=4
 updated: '2026-09-26'
 repo_stars: 1081
-repo_stars_recent: 5
+repo_stars_recent: 4
 repo_updated: "2026-12-12"
 repo_created: "2025-12-15"
 repo_release: "v0.70.20"

@@ -68,10 +68,10 @@ tags:
 media: https://miller.readthedocs.io/en/6.23.0/coverart/cover-combined.png
 logo: https://miller.readthedocs.io/en/6.23.0/images/favicon.png
 updated: '2026-11-28'
-repo_stars: 10075
-repo_stars_recent: 2
-repo_updated: "2026-12-20"
+repo_stars: 10076
+repo_stars_recent: 3
+repo_updated: "2026-12-21"
 repo_created: "2015-05-03"
-repo_release: "v6.24.0"
-repo_release_date: "2026-12-06"
+repo_release: "v6.25.0"
+repo_release_date: "2026-12-21"
 ---

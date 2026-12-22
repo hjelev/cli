@@ -39,9 +39,9 @@ media: >-
   https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/public/v1/docs/assets/lander/screenshot.png
 logo: https://cli.masoko.net/uploads/opencode/logo.png
 updated: '2026-11-25'
-repo_stars: 234925
-repo_stars_recent: 3599
-repo_updated: "2026-12-21"
+repo_stars: 235218
+repo_stars_recent: 3671
+repo_updated: "2026-12-22"
 repo_created: "2025-04-30"
 repo_release: "v2.6.6"
 repo_release_date: "2026-12-20"

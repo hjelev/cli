@@ -81,9 +81,9 @@ logo: https://github.com/Butterski/rayomd/raw/master/docs/assets/branding/rayomd
 updated: '2026-10-20'
 repo_stars: 25
 repo_stars_recent: 0
-repo_updated: "2026-12-18"
+repo_updated: "2026-12-21"
 repo_created: "2026-06-05"
-repo_release: "v5.3.0"
-repo_release_date: "2026-11-04"
+repo_release: "v6.0.0"
+repo_release_date: "2026-12-21"
 repo_badge: true
 ---

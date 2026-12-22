@@ -48,8 +48,8 @@ logo: https://mqlang.org/assets/logo.svg
 updated: '2026-12-05'
 repo_stars: 1102
 repo_stars_recent: 9
-repo_updated: "2026-12-20"
+repo_updated: "2026-12-21"
 repo_created: "2025-02-24"
-repo_release: "v0.11.1"
-repo_release_date: "2026-12-05"
+repo_release: "v0.12.0"
+repo_release_date: "2026-12-21"
 ---
