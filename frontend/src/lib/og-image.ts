@@ -115,7 +115,7 @@ interface LoadedLogo {
 
 // Reads a logo from public/ (our own uploads) or the network, keeping the
 // fetched bytes in .og-cache so a card-design change doesn't refetch them all.
-async function readLogoBytes(url: string): Promise<Buffer> {
+export async function readLogoBytes(url: string): Promise<Buffer> {
 	const local = url.startsWith(`${SITE_ORIGIN}/`) ? url.slice(SITE_ORIGIN.length) : url.startsWith('/') ? url : null;
 	if (local) return fs.readFileSync(path.resolve('public', `.${decodeURIComponent(local.split(/[?#]/)[0])}`));
 

@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import { CATEGORIES } from '../lib/schema';
 import { getSortedTools, sortByUpdated } from '../lib/tools';
 import { getReservedSlugs } from '../lib/tag-filter';
+import { getWallThumb, getWallTools } from '../lib/logo-wall';
 import { PAGE_SIZE, MAX_CARD_TAGS } from '../lib/config';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CategoryNav from '../components/CategoryNav.astro';
@@ -30,18 +31,12 @@ const reservedSlugs = getReservedSlugs(allTools);
 const countLabel =
 	page.lastPage > 1 ? `${page.total} tools, page ${page.currentPage} of ${page.lastPage}` : `${page.total} tools`;
 
-// The hero's logo wall: the trending tools (most stars gained in the last 14
-// days, repo_stars_recent) that have a logo. Ties, and hosts that can't report
-// recent stars, fall back to total stars — same order as the "Trending" sort.
-const WALL_SIZE = 25;
-const wall = allTools
-	.filter((tool) => tool.data.logo)
-	.sort(
-		(a, b) =>
-			(b.data.repo_stars_recent ?? -1) - (a.data.repo_stars_recent ?? -1) ||
-			(b.data.repo_stars ?? 0) - (a.data.repo_stars ?? 0),
-	)
-	.slice(0, WALL_SIZE);
+const wall = await Promise.all(
+	getWallTools(allTools).map(async (tool) => ({
+		tool,
+		src: (await getWallThumb(tool)) ? `/logos/${tool.id}.webp` : tool.data.logo,
+	})),
+);
 
 const siteDescription = `Discover ${page.total} terminal tools, curated by the developers who rely on them. Browse open-source CLI and TUI apps by category, language and tag.`;
 const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}` : `${SITE_NAME} — Curated CLI & TUI Tools`;
@@ -70,10 +65,14 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 			</div>
 			<!-- A pointer shortcut into popular tools; the same pages are all reachable from the list below. -->
 			<ul class="logo-wall" aria-hidden="true">
-				{wall.map((tool) => (
+				{wall.map(({ tool, src }) => (
 					<li>
 						<a href={`/tools/${tool.id}/`} title={tool.data.name} tabindex="-1">
-							<img src={tool.data.logo} alt="" width="56" height="56" loading="lazy" decoding="async" />
+							<picture>
+								{/* the wall is hidden on phones; an empty image saves them the downloads */}
+								<source media="(max-width: 720px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw=" />
+								<img src={src} alt="" width="56" height="56" decoding="async" />
+							</picture>
 						</a>
 					</li>
 				))}
