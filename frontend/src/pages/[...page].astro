@@ -2,10 +2,10 @@
 import type { GetStaticPaths } from 'astro';
 import { getCollection } from 'astro:content';
 import { CATEGORIES } from '../lib/schema';
-import { getSortedTools, sortByUpdated } from '../lib/tools';
+import { sortByTrending } from '../lib/tools';
 import { getReservedSlugs } from '../lib/tag-filter';
 import { getWallThumb, getWallTools } from '../lib/logo-wall';
-import { PAGE_SIZE, MAX_CARD_TAGS } from '../lib/config';
+import { PAGE_SIZE } from '../lib/config';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CategoryNav from '../components/CategoryNav.astro';
 import ToolCard from '../components/ToolCard.astro';
@@ -13,8 +13,8 @@ import Pagination from '../components/Pagination.astro';
 import { SITE_NAME, itemListLd, pagedDescription, websiteLd, organizationLd } from '../lib/seo';
 
 export const getStaticPaths = (async ({ paginate }) => {
-	const tools = await getSortedTools();
-	return paginate(tools, { pageSize: PAGE_SIZE });
+	const tools = await getCollection('tools');
+	return paginate(sortByTrending(tools), { pageSize: PAGE_SIZE });
 }) satisfies GetStaticPaths;
 
 const { page } = Astro.props;
@@ -22,7 +22,7 @@ const { page } = Astro.props;
 // The <select> options are built from the FULL collection so filtering works
 // across every page, not just this page's slice. The search index itself lives
 // at /api/search-index.json and is fetched only when the user starts searching.
-const allTools = sortByUpdated(await getCollection('tools'));
+const allTools = await getCollection('tools');
 const languages = [...new Set(allTools.map((tool) => tool.data.language))].sort();
 const usedCategories = new Set(allTools.map((tool) => tool.data.category));
 const categories = CATEGORIES.filter((category) => usedCategories.has(category)).sort((a, b) => a.localeCompare(b));
@@ -103,9 +103,9 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 			</select>
 
 			<select id="sort-filter" aria-label="Sort order">
-				<option value="">Recently updated</option>
+				<option value="">Trending (2 weeks)</option>
 				<option value="stars">Most stars</option>
-				<option value="trending">Trending (2 weeks)</option>
+				<option value="updated">Recently updated</option>
 				<option value="verified">Verified only</option>
 				<option value="commented">With comments</option>
 			</select>
@@ -125,29 +125,8 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 	</div>
 	</div>
 
-	<script type="application/json" id="card-config" set:html={JSON.stringify({ maxTags: MAX_CARD_TAGS })} />
-
 	<script>
-		import { formatAge } from '../lib/repo-age';
-		import { VERIFIED_TITLE } from '../lib/badge';
-		import { RECENT_STARS_TITLE, formatRecentStars } from '../lib/trending';
-
-		interface ToolIndexEntry {
-			id: string;
-			name: string;
-			short: string;
-			category: string;
-			language: string;
-			tags: string[];
-			logo: string | null;
-			stars: number | null;
-			recent: number | null;
-			created: string | null;
-			verified: boolean;
-			comments: number;
-			commented: string | null;
-			search: string;
-		}
+		import { byStars, byTrending, loadTools, prefetchToolsOn, renderCard, type ToolIndexEntry } from '../lib/listing-client';
 
 		const search = document.getElementById('search') as HTMLInputElement;
 		const categoryFilter = document.getElementById('category-filter') as HTMLSelectElement;
@@ -167,109 +146,7 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 		const results = document.getElementById('search-results') as HTMLUListElement;
 		const pagination = document.querySelector('.pagination') as HTMLElement | null;
 		const emptyState = document.getElementById('empty-state') as HTMLElement;
-		// The full index is only downloaded once the user engages with search or
-		// filters (click, tap or focus), so plain browsing stays lightweight.
 		let tools: ToolIndexEntry[] | null = null;
-		let toolsPromise: Promise<ToolIndexEntry[]> | null = null;
-		function loadTools(): Promise<ToolIndexEntry[]> {
-			toolsPromise ??= fetch('/api/search-index.json')
-				.then((res) => {
-					if (!res.ok) throw new Error(`search index: HTTP ${res.status}`);
-					return res.json() as Promise<ToolIndexEntry[]>;
-				})
-				.then((data) => (tools = data))
-				.catch((error) => {
-					toolsPromise = null; // allow a retry on the next interaction
-					throw error;
-				});
-			return toolsPromise;
-		}
-		const { maxTags } = JSON.parse(
-			(document.getElementById('card-config') as HTMLScriptElement).textContent!,
-		) as { maxTags: number };
-		const compactNumber = new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 });
-
-		function span(className: string, text: string, title?: string): HTMLSpanElement {
-			const el = document.createElement('span');
-			if (className) el.className = className;
-			el.textContent = text;
-			if (title) el.title = title;
-			return el;
-		}
-
-		// keep in sync with ToolCard.astro — builds the same markup from the search index.
-		function renderCard(tool: ToolIndexEntry): HTMLLIElement {
-			const li = document.createElement('li');
-			li.className = 'tool-card';
-			li.dataset.category = tool.category;
-			li.dataset.language = tool.language;
-
-			const a = document.createElement('a');
-			a.href = `/tools/${tool.id}/`;
-
-			if (tool.logo) {
-				const img = document.createElement('img');
-				img.className = 'tool-logo';
-				img.src = tool.logo;
-				img.alt = '';
-				img.width = 52;
-				img.height = 52;
-				img.loading = 'lazy';
-				a.append(img);
-			} else {
-				const monogram = span('tool-logo', tool.name.slice(0, 1));
-				monogram.ariaHidden = 'true';
-				a.append(monogram);
-			}
-
-			const text = document.createElement('div');
-			text.className = 'tool-text';
-
-			const name = document.createElement('div');
-			name.className = 'tool-name';
-			const h2 = document.createElement('h2');
-			h2.textContent = tool.name;
-			name.append(h2);
-			if (tool.verified) name.append(span('badge-verified', '✓ verified', VERIFIED_TITLE));
-
-			const desc = document.createElement('p');
-			desc.textContent = tool.short;
-
-			const meta = document.createElement('div');
-			meta.className = 'tool-meta';
-			meta.append(span('', tool.language), span('', tool.category));
-			if (tool.created) meta.append(span('', formatAge(tool.created), `Created ${tool.created.slice(0, 10)}`));
-			if (tool.comments > 0) meta.append(span('comment-count', `${tool.comments} comment${tool.comments === 1 ? '' : 's'}`));
-
-			const tags = document.createElement('ul');
-			tags.className = 'tags';
-			for (const tag of tool.tags.slice(0, maxTags)) {
-				const tagLi = document.createElement('li');
-				tagLi.textContent = tag;
-				tags.append(tagLi);
-			}
-			if (tool.tags.length > maxTags) {
-				const moreLi = document.createElement('li');
-				moreLi.className = 'more';
-				moreLi.textContent = `+${tool.tags.length - maxTags}`;
-				tags.append(moreLi);
-			}
-			meta.append(tags);
-
-			text.append(name, desc, meta);
-			a.append(text);
-
-			if (tool.stars !== null) {
-				const stats = document.createElement('div');
-				stats.className = 'tool-stats';
-				stats.append(span('badge-stars', `★ ${compactNumber.format(tool.stars)}`, `${tool.stars} stars`));
-				if (tool.recent) stats.append(span('badge-trending', formatRecentStars(tool.recent), RECENT_STARS_TITLE(tool.recent)));
-				a.append(stats);
-			}
-
-			li.append(a);
-			return li;
-		}
 
 		// Mirror the filter state into the query string so results are shareable
 		// and survive Back. replaceState: typing shouldn't flood the history.
@@ -331,8 +208,6 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 			const query = search.value.trim().toLowerCase();
 			const category = categoryFilter.value;
 			const language = languageFilter.value;
-			const sortByStars = sortFilter.value === 'stars';
-			const sortByTrending = sortFilter.value === 'trending';
 			const verifiedOnly = sortFilter.value === 'verified';
 			const commentedOnly = sortFilter.value === 'commented';
 			const filtering = query !== '' || category !== '' || language !== '' || sortFilter.value !== '';
@@ -360,7 +235,7 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 			if (!tools) {
 				if (statusSeg) statusSeg.textContent = 'Searching…';
 				try {
-					await loadTools();
+					tools = await loadTools();
 				} catch {
 					if (run === filterRun && statusSeg) statusSeg.textContent = 'Search couldn’t load. Check your connection and try again.';
 					return;
@@ -379,13 +254,12 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 			});
 			updateCategoryCounts(candidates);
 			const matches = candidates.filter((tool) => !category || tool.category === category);
-			// The index is already in recently-updated order; stars/trending need a re-sort
-			// (trending ties fall back to total stars).
+			// The index is already in recently-updated order, which "updated" and "verified" keep.
 			// With a query, rank by relevance first; the stable sort keeps the chosen order within a tier.
-			if (sortByStars) matches.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1));
+			if (sortFilter.value === '') matches.sort(byTrending);
+			if (sortFilter.value === 'stars') matches.sort(byStars);
 			// Most recently discussed first.
 			if (commentedOnly) matches.sort((a, b) => (b.commented ?? '').localeCompare(a.commented ?? ''));
-			if (sortByTrending) matches.sort((a, b) => (b.recent ?? -1) - (a.recent ?? -1) || (b.stars ?? -1) - (a.stars ?? -1));
 			if (query) matches.sort((a, b) => relevance(b, query) - relevance(a, query));
 
 			results.replaceChildren(...matches.map(renderCard));
@@ -409,13 +283,7 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 
 		filtersToggle.addEventListener('click', () => setFiltersOpen(!filtersSection.classList.contains('open')));
 
-		// Start the download as soon as the user reaches for search or filters.
-		const prefetch = () => void loadTools().catch(() => {});
-		for (const el of [search, categoryFilter, languageFilter, sortFilter, filtersToggle]) {
-			for (const type of ['focus', 'pointerdown'] as const) {
-				el.addEventListener(type, prefetch, { once: true, passive: true });
-			}
-		}
+		prefetchToolsOn([search, categoryFilter, languageFilter, sortFilter, filtersToggle, ...categoryLinks]);
 
 		search.addEventListener('input', applyFilters);
 		categoryFilter.addEventListener('change', applyFilters);
@@ -425,7 +293,6 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 		// Sidebar categories filter in place, so they combine with the search and
 		// the other filters. Modified clicks still open the category's own page.
 		for (const link of categoryLinks) {
-			link.addEventListener('pointerdown', prefetch, { once: true, passive: true });
 			link.addEventListener('click', (event) => {
 				if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
 				event.preventDefault();

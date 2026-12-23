@@ -1905,6 +1905,15 @@ dd {
 		grid-column: 1 / -1;
 	}
 
+	/* category pages: only two selects, so no toggle */
+	.filters.compact .filter-selects {
+		display: grid;
+	}
+
+	.filters.compact #language-filter + #sort-filter {
+		grid-column: auto;
+	}
+
 	.tool-card > a {
 		grid-template-columns: 44px minmax(0, 1fr);
 		gap: 0 0.9rem;

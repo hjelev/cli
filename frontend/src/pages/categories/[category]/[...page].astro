@@ -9,6 +9,7 @@ import { PAGE_SIZE, MIN_INDEXABLE_LISTINGS } from '../../../lib/config';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CategoryNav from '../../../components/CategoryNav.astro';
 import ToolCard from '../../../components/ToolCard.astro';
+import ListingFilters from '../../../components/ListingFilters.astro';
 import Pagination from '../../../components/Pagination.astro';
 import TileIcon from '../../../components/TileIcon.astro';
 import { categoryHeading, hubOgImage, itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
@@ -24,13 +25,13 @@ export const getStaticPaths = (async ({ paginate }) => {
 		const description = categories.find((entry) => entry.id === slug)?.data.description;
 		return paginate(sortForListing(list), {
 			params: { category: slug },
-			props: { category, description, reservedSlugs },
+			props: { category, description, reservedSlugs, languages: [...new Set(list.map((tool) => tool.data.language))].sort() },
 			pageSize: PAGE_SIZE,
 		});
 	});
 }) satisfies GetStaticPaths;
 
-const { page, category, description, reservedSlugs } = Astro.props;
+const { page, category, description, reservedSlugs, languages } = Astro.props;
 const metaDescription = pagedDescription(
 	description ?? `${page.total} ${category} command-line tools, including ${sampleNames(page.data)}.`,
 	page.currentPage,
@@ -59,7 +60,9 @@ const metaDescription = pagedDescription(
 	<div class="browse-layout">
 		<CategoryNav current={category} />
 		<div>
+			<ListingFilters category={category} languages={languages} />
 			<ul id="tool-grid">{page.data.map((tool) => <ToolCard tool={tool} reservedSlugs={reservedSlugs} />)}</ul>
+			<ul id="search-results" hidden></ul>
 			<Pagination page={page} />
 		</div>
 	</div>

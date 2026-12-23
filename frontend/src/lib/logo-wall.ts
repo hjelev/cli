@@ -1,22 +1,14 @@
 import type { CollectionEntry } from 'astro:content';
 import sharp from 'sharp';
 import { readLogoBytes } from './og-image';
+import { sortByTrending } from './tools';
 
 type Tool = CollectionEntry<'tools'>;
 
-// The home page hero's logo wall: the trending tools (most stars gained in the
-// last 14 days, repo_stars_recent) that have a logo. Ties, and hosts that can't
-// report recent stars, fall back to total stars — same order as the "Trending" sort.
+// The home page hero's logo wall: the top trending tools that have a logo.
 const WALL_SIZE = 25;
 export const getWallTools = (tools: Tool[]): Tool[] =>
-	tools
-		.filter((tool) => tool.data.logo)
-		.sort(
-			(a, b) =>
-				(b.data.repo_stars_recent ?? -1) - (a.data.repo_stars_recent ?? -1) ||
-				(b.data.repo_stars ?? 0) - (a.data.repo_stars ?? 0),
-		)
-		.slice(0, WALL_SIZE);
+	sortByTrending(tools.filter((tool) => tool.data.logo)).slice(0, WALL_SIZE);
 
 // Small copies served from this site as /logos/<id>.webp (pages/logos), so the
 // wall doesn't wait on a dozen other hosts. Null when a logo can't be fetched
