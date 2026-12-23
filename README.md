@@ -91,9 +91,9 @@
 | [croc](https://getcroc.com) | Easily and securely send things from one computer to another 🐊 📦 | Go | 41.2k (+124) | [Repo](https://github.com/schollz/croc), [Website](https://getcroc.com) |
 | [ffsend](https://gitlab.com/timvisee/ffsend) | 📬 Easily and securely share files from the command line. A fully featured Firefox Send client. | Rust | 7.4k (+13) | [Repo](https://github.com/timvisee/ffsend), [Website](https://gitlab.com/timvisee/ffsend) |
 | [gobackup](https://gobackup.github.io) | 🗄 CLI tool for backup your databases, files to cloud storages in schedully. | Go | 3.1k | [Repo](https://github.com/gobackup/gobackup), [Website](https://gobackup.github.io) |
-| [rclone](https://rclone.org) | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic,… | Go | 61.9k (+271) | [Repo](https://github.com/rclone/rclone), [Website](https://rclone.org) |
+| [rclone](https://rclone.org) | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, OneDrive, Azure Blob and many… | Go | 61.9k (+271) | [Repo](https://github.com/rclone/rclone), [Website](https://rclone.org) |
 | [restic](https://restic.net) | Fast, secure, efficient backup program | Go | 38.1k (+298) | [Repo](https://github.com/restic/restic), [Website](https://restic.net) |
-| [rsync](https://rsync.samba.org) | An open source utility that provides fast incremental file transfer. It also has useful features… | C | 5.4k (+29) | [Repo](https://github.com/RsyncProject/rsync), [Website](https://rsync.samba.org) |
+| [rsync](https://rsync.samba.org) | An open source utility that provides fast incremental file transfer, with useful features for… | C | 5.4k (+29) | [Repo](https://github.com/RsyncProject/rsync), [Website](https://rsync.samba.org) |
 | [termscp](https://termscp.rs) | 🖥 A feature rich terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB/WebDAV | Rust | 3.2k (+8) | [Repo](https://github.com/veeso/termscp), [Website](https://termscp.rs) |
 
 ### Shell & Terminal
@@ -105,7 +105,7 @@
 | [byobu](https://byobu.org) | text window manager, shell multiplexer, integrated DevOps environment | Python | 1.8k (+8) | [Repo](https://github.com/dustinkirkland/byobu), [Website](https://byobu.org) |
 | [chezmoi](https://www.chezmoi.io) | Manage your dotfiles across multiple diverse machines, securely. | Go | 22.7k (+172) | [Repo](https://github.com/twpayne/chezmoi), [Website](https://www.chezmoi.io) |
 | [Clipboard](https://getclipboard.app/) | 😎🏖️🐬 Your new, 𝙧𝙞𝙙𝙤𝙣𝙠𝙪𝙡𝙞𝙘𝙞𝙤𝙪𝙨𝙡𝙮 smart clipboard manager | C++ | 6k (+7) | [Repo](https://github.com/Slackadays/Clipboard), [Website](https://getclipboard.app/) |
-| [flyline](https://github.com/HalFrgrd/flyline) | Flyline: a Bash plugin to replace readline for a modern line editing experience: syntax… | Rust | 1.5k (+11) | [Repo](https://github.com/HalFrgrd/flyline) |
+| [flyline](https://github.com/HalFrgrd/flyline) | A Bash plugin to replace readline for a modern line editing experience: syntax highlighting, agent… | Rust | 1.5k (+11) | [Repo](https://github.com/HalFrgrd/flyline) |
 | [fzf](https://junegunn.github.io/fzf) | 🌸 A command-line fuzzy finder | Go | 85.1k (+85) | [Repo](https://github.com/junegunn/fzf), [Website](https://junegunn.github.io/fzf) |
 | [ghostty-config](https://github.com/Vitruves/ghostty-config) | TUI for Ghostty terminal customization | Go | 220 (+3) | [Repo](https://github.com/Vitruves/ghostty-config) |
 | [gum](https://github.com/charmbracelet/gum) | A tool for glamorous shell scripts 🎀 | Go | 24.8k | [Repo](https://github.com/charmbracelet/gum) |
@@ -376,7 +376,7 @@
 | [slack-term](https://github.com/jpbruinsslot/slack-term) | Slack client for your terminal | Go | 6.6k | [Repo](https://github.com/jpbruinsslot/slack-term) |
 | [tidemail](https://github.com/allisonhere/tidemail) | TUI Key first email client | Go | 328 (+61) | [Repo](https://github.com/allisonhere/tidemail) |
 | [tmail](https://crates.io/crates/tmail) | A terminal email client with a spatial workspace for conversations. | Rust | 78 (+3) | [Repo](https://github.com/tuna4ll/tmail), [Website](https://crates.io/crates/tmail) |
-| [tuimessenger](https://github.com/whyyor/tuimessenger) | WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local bridges, | Go | 248 (+26) | [Repo](https://github.com/whyyor/tuimessenger) |
+| [tuimessenger](https://github.com/whyyor/tuimessenger) | WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app | Go | 248 (+26) | [Repo](https://github.com/whyyor/tuimessenger) |
 | [weechat](https://weechat.org) | The extensible chat client. | C | 3.4k (+6) | [Repo](https://github.com/weechat/weechat), [Website](https://weechat.org) |
 
 ### Text Editors
@@ -386,7 +386,7 @@
 | [ad](https://crates.io/crates/ad-editor) | an adaptable text editor | Rust | 765 (+3) | [Repo](https://github.com/sminez/ad), [Website](https://crates.io/crates/ad-editor) |
 | [amp](https://amp.rs) | A complete text editor for your terminal. | Rust | 4.1k (+1) | [Repo](https://github.com/jmacdonald/amp), [Website](https://amp.rs) |
 | [bluerig](https://blue-panels.github.io/bluerig/) | A terminal IDE grown out of mcedit, the editor of Midnight Commander. | C | 12 | [Repo](https://github.com/blue-panels/bluerig), [Website](https://blue-panels.github.io/bluerig/) |
-| [cleecode](https://cleecode.marunja.com/) | CleeCode: a terminal IDE written in Rust — micro-style editor, file tree, integrated terminals,… | Rust | 93 | [Repo](https://github.com/msavox/cleecode), [Website](https://cleecode.marunja.com/) |
+| [cleecode](https://cleecode.marunja.com/) | A terminal IDE written in Rust: micro-style editor, file tree, integrated terminals, syntax… | Rust | 93 | [Repo](https://github.com/msavox/cleecode), [Website](https://cleecode.marunja.com/) |
 | [croft](https://docs.croft.software) | VSCode-style TUI written in Rust | Rust | 68 | [Repo](https://codeberg.org/vitali87/croft), [Website](https://docs.croft.software) |
 | [edit](https://github.com/microsoft/edit) | We all edit. | Rust | 14.9k (+45) | [Repo](https://github.com/microsoft/edit) |
 | [emacs](https://github.com/emacs-mirror/emacs) | GNU Emacs is an extensible, customizable, free/libre text editor — and more. | C | 5.3k (+10) | [Repo](https://github.com/emacs-mirror/emacs) |
@@ -536,7 +536,7 @@
 |------|-------------|----------|---------|-------|
 | [goaccess](https://goaccess.io) | GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix… | C | 21.2k (+33) | [Repo](https://github.com/allinurl/goaccess), [Website](https://goaccess.io) |
 | [hl](https://github.com/pamburus/hl) | A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear… | Rust | 3.4k (+25) | [Repo](https://github.com/pamburus/hl) |
-| [lazyjournal](https://pkg.go.dev/github.com/Lifailon/lazyjournal) | TUI for viewing logs from journald, auditd, file system, Docker and Podman containers, Compose… | Go | 1.5k (+9) | [Repo](https://github.com/Lifailon/lazyjournal), [Website](https://pkg.go.dev/github.com/Lifailon/lazyjournal) |
+| [lazyjournal](https://pkg.go.dev/github.com/Lifailon/lazyjournal) | TUI for viewing logs from journald, auditd, the file system, Docker and Podman containers, Compose… | Go | 1.5k (+9) | [Repo](https://github.com/Lifailon/lazyjournal), [Website](https://pkg.go.dev/github.com/Lifailon/lazyjournal) |
 | [lnav](http://lnav.org) | Log file navigator | C++ | 10.9k (+24) | [Repo](https://github.com/tstack/lnav), [Website](http://lnav.org) |
 | [nerdlog](https://dmitryfrank.com/projects/nerdlog/article) | Nerdlog: fast, remote-first, multi-host TUI log viewer with timeline histogram and no central server | Go | 1.6k (+6) | [Repo](https://github.com/dimonomid/nerdlog), [Website](https://dmitryfrank.com/projects/nerdlog/article) |
 | [tailspin](https://github.com/bensadeh/tailspin) | 🌀 A log file highlighter | Rust | 8.1k | [Repo](https://github.com/bensadeh/tailspin) |
@@ -552,7 +552,7 @@
 | [chess-tui](https://thomas-mauran.github.io/chess-tui/) | Play chess in any terminal. Rust TUI, Stockfish, Lichess. | Rust | 1.2k (+4) | [Repo](https://github.com/thomas-mauran/chess-tui), [Website](https://thomas-mauran.github.io/chess-tui/) |
 | [cmatrix](http://github.com/abishekvashok/cmatrix) | Terminal based "The Matrix" like implementation | C | 5.3k (+6) | [Repo](http://github.com/abishekvashok/cmatrix) |
 | [ditto](https://github.com/arvingarciabtw/ditto) | a system-wide ascii keyboard visualizer in the terminal | Go | 131 (+1) | [Repo](https://github.com/arvingarciabtw/ditto) |
-| [durdraw](http://durdraw.org) | Versatile ASCII and ANSI Art text editor for drawing in the Linux/Unix/macOS terminal, with… | Python | 1.9k (+4) | [Repo](https://github.com/durdraw/durdraw), [Website](http://durdraw.org) |
+| [durdraw](http://durdraw.org) | Versatile ASCII and ANSI art editor for the Linux/Unix/macOS terminal, with animation, 256 and 16… | Python | 1.9k (+4) | [Repo](https://github.com/durdraw/durdraw), [Website](http://durdraw.org) |
 | [linecast](https://github.com/ashuttl/linecast) | Weather, tides, the sun, the moon, maps, and a planetarium, in your terminal. The Old Farmer's… | Python | 723 (+11) | [Repo](https://github.com/ashuttl/linecast) |
 | [mapscii](https://github.com/rastapasta/mapscii) | 🗺 MapSCII is a Braille & ASCII world map renderer for your console. | JavaScript | 9.3k (+9) | [Repo](https://github.com/rastapasta/mapscii) |
 | [rust-stakeholder](https://github.com/giacomo-b/rust-stakeholder) | Generate impressive-looking terminal output to look busy when stakeholders walk by | Rust | 2.6k | [Repo](https://github.com/giacomo-b/rust-stakeholder) |
@@ -572,11 +572,11 @@
 | Name | Description | Language | ⭐ Stars | Links |
 |------|-------------|----------|---------|-------|
 | [agent-qa](https://vostride.com) | Natural-language QA with persistent memory and evidence-gated self-improvement | TypeScript | 846 (+12) | [Repo](https://github.com/vostride/agent-qa), [Website](https://vostride.com) |
-| [aichat](https://github.com/sigoden/aichat) | All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access… | Rust | 10.7k (+29) | [Repo](https://github.com/sigoden/aichat) |
+| [aichat](https://github.com/sigoden/aichat) | All-in-one LLM CLI tool with shell assistant, chat REPL, RAG, AI tools and agents, for OpenAI,… | Rust | 10.7k (+29) | [Repo](https://github.com/sigoden/aichat) |
 | [aider](https://aider.chat/) | aider is AI pair programming in your terminal | Python | 50.6k (+170) | [Repo](https://github.com/Aider-AI/aider), [Website](https://aider.chat/) |
 | [Backlog.md](https://backlog.md) | Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git… | TypeScript | 7.9k (+212) | [Repo](https://github.com/MrLesk/Backlog.md), [Website](https://backlog.md) |
 | [Bosun](https://yetidevworks.com/bosun) | Tmux-native orchestrator for AI agent sessions. | Rust | 50 | [Repo](https://github.com/yetidevworks/bosun), [Website](https://yetidevworks.com/bosun) |
-| [claude-code](https://code.claude.com/docs/en/overview) | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and… | TypeScript | 160k (+1.7k) | [Repo](https://github.com/anthropics/claude-code), [Website](https://code.claude.com/docs/en/overview) |
+| [claude-code](https://code.claude.com/docs/en/overview) | An agentic coding tool that lives in your terminal, understands your codebase, and helps you code… | TypeScript | 160k (+1.7k) | [Repo](https://github.com/anthropics/claude-code), [Website](https://code.claude.com/docs/en/overview) |
 | [codex](https://github.com/openai/codex) | Lightweight coding agent that runs in your terminal | Rust | 140k (+2.1k) | [Repo](https://github.com/openai/codex) |
 | [crush](https://github.com/charmbracelet/crush) | Glamourous agentic coding for all 💘 | Go | 29.8k (+517) | [Repo](https://github.com/charmbracelet/crush) |
 | [herdr](https://herdr.dev) | agent multiplexer that lives in your terminal. | Rust | 56.2k (+1.4k) | [Repo](https://github.com/ogulcancelik/herdr), [Website](https://herdr.dev) |
