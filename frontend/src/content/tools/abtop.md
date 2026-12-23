@@ -2,8 +2,7 @@
 name: abtop
 category: System Monitoring
 short_description: >-
-  Like htop, but for AI coding agents. Monitor Claude    Code & Codex CLI
-  sessions, tokens, context window,    rate limits, and ports in real-
+  Like htop, but for AI coding agents. Monitor Claude Code & Codex CLI sessions, tokens, context window, rate limits, and ports
 description: >-
   abtop is a terminal-based monitoring tool written in Rust designed like htop
   specifically for AI coding agents.   

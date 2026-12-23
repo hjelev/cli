@@ -2,8 +2,7 @@
 name: tuimessenger
 category: Email, Chat & Feeds
 short_description: >-
-  WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app — local
-  bridges,
+  WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app
 description: >-
   tuimessenger is a Go-based terminal user interface (TUI) chat client that
   unifies messaging networks—including WhatsApp, Telegram, Slack, Instagram, and

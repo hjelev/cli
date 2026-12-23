@@ -2,8 +2,7 @@
 name: aichat
 category: AI
 short_description: >-
-  All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools &
-  Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, a
+  All-in-one LLM CLI tool with shell assistant, chat REPL, RAG, AI tools and agents, for OpenAI, Claude, Gemini, Ollama and more
 description: >-
   aichat is an all-in-one Rust-based CLI tool that unifies dozens of LLM
   providers into a single terminal workflow for chat, shell command generation,

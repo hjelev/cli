@@ -2,8 +2,7 @@
 name: matcha
 category: Email, Chat & Feeds
 short_description: >-
-  A beautiful and functional email client for your terminal, built with Go and
-  the charming Bubble Tea TUI library. Never leave your command l
+  A beautiful and functional email client for your terminal, built with Go and the charming Bubble Tea TUI library
 description: >-
   A modern, keyboard-native terminal email client written in Go and built with
   the Bubble Tea framework.   

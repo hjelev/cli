@@ -2,8 +2,7 @@
 name: claude-code
 category: AI
 short_description: >-
-  Claude Code is an agentic coding tool that lives in your terminal, understands
-  your codebase, and helps you code faster by executing routine
+  An agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster
 description: >-
   Claude Code is an official agentic coding tool by Anthropic that runs directly
   inside your terminal to understand codebases and assist with development.   

@@ -2,8 +2,7 @@
 name: flyline
 category: Shell & Terminal
 short_description: >-
-  Flyline: a Bash plugin to replace readline for a modern line editing
-  experience: syntax highlighting, agent integration, rich prompts, toolt
+  A Bash plugin to replace readline for a modern line editing experience: syntax highlighting, agent integration, rich prompts
 description: >-
   When Bash prompts you for a command, a library called readline handles your
   keystrokes. Readline lacks many features users have come to expect. Flyline is

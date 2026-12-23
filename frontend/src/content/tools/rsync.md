@@ -2,8 +2,7 @@
 name: rsync
 category: Backup, Sync & Transfer
 short_description: >-
-  An open source utility that provides fast incremental file transfer. It also
-  has useful features for backup and restore operations among man
+  An open source utility that provides fast incremental file transfer, with useful features for backup and restore
 description: >-
   Fast incremental syncing: Transfers only changed file data and directory trees
   to speed up local and remote file synchronization.  

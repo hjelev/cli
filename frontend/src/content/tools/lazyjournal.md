@@ -2,8 +2,7 @@
 name: lazyjournal
 category: Logs
 short_description: >-
-  TUI for viewing logs from journald, auditd, file system, Docker and Podman
-  containers, Compose stacks and Kubernetes pods with support for l
+  TUI for viewing logs from journald, auditd, the file system, Docker and Podman containers, Compose stacks and Kubernetes pods
 description: >-
   TUI for viewing logs from journald, auditd, file system, Docker and Podman
   containers, Compose stacks and Kubernetes pods with support for log
