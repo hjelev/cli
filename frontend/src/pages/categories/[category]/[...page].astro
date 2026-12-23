@@ -11,7 +11,7 @@ import CategoryNav from '../../../components/CategoryNav.astro';
 import ToolCard from '../../../components/ToolCard.astro';
 import Pagination from '../../../components/Pagination.astro';
 import TileIcon from '../../../components/TileIcon.astro';
-import { hubOgImage, itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
+import { categoryHeading, hubOgImage, itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
 
 export const getStaticPaths = (async ({ paginate }) => {
 	const tools = await getCollection('tools');
@@ -39,7 +39,7 @@ const metaDescription = pagedDescription(
 ---
 
 <BaseLayout
-	title={pageTitle(`${category} CLI Tools`, page.currentPage)}
+	title={pageTitle(categoryHeading(category), page.currentPage)}
 	description={metaDescription}
 	jsonLd={[itemListLd(page.data, page.start)]}
 	ogImage={hubOgImage('categories', slugify(category))}
@@ -50,7 +50,7 @@ const metaDescription = pagedDescription(
 	<header class="page-head tile-hero">
 		<TileIcon kind="category" slug={slugify(category)} size={88} />
 		<div>
-			<h1>{category}</h1>
+			<h1>{categoryHeading(category)}</h1>
 			{description && <p class="entity-description">{description}</p>}
 			<p class="tagline">{page.total} tool{page.total === 1 ? '' : 's'} in this category</p>
 		</div>

@@ -24,6 +24,19 @@ export function pageTitle(base: string, currentPage = 1): string {
 	return branded.length <= TITLE_MAX ? branded : paged;
 }
 
+// Heading and <title> for a category page. Most names read well with "CLI
+// Tools" after them; these already name a kind of tool, or don't.
+const CATEGORY_HEADINGS: Record<string, string> = {
+	'Development Tools': 'CLI Development Tools',
+	'HTTP & API Clients': 'HTTP & API Clients for the Terminal',
+	'Text Editors': 'CLI & TUI Text Editors',
+	Logs: 'CLI Tools for Logs',
+	'Shell & Terminal': 'Shell & Terminal Tools',
+	'Video & Images': 'Video & Image CLI Tools',
+	'Utilities & Other': 'CLI Utilities',
+};
+export const categoryHeading = (category: string): string => CATEGORY_HEADINGS[category] ?? `${category} CLI Tools`;
+
 // Max meta description length before Google cuts it off in results.
 const DESCRIPTION_MAX = 160;
 
