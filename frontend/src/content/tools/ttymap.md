@@ -38,14 +38,14 @@ tags:
   - rataui
   - rust
   - tui
-media: https://kohei-wada.github.io/ttymap/img/film-2d.mp4
-logo: https://avatars.githubusercontent.com/u/64008205?v=4
-updated: '2026-12-19'
+media: https://kohei-wada.github.io/ttymap/img/film-hero.mp4
+logo: https://cli.masoko.net/uploads/ttymap/logo.svg
+updated: '2026-12-23'
+comments: []
 repo_stars: 168
 repo_stars_recent: 32
-repo_updated: "2026-12-23"
-repo_created: "2026-04-14"
-repo_release: "v0.15.0"
-repo_release_date: "2026-12-22"
-comments: []
+repo_updated: '2026-12-23'
+repo_created: '2026-04-14'
+repo_release: v0.15.0
+repo_release_date: '2026-12-22'
 ---
