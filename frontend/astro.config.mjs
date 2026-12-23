@@ -21,6 +21,14 @@ const isFormPage = (pathname) =>
 	// /<section>/<slug>/edit/ only: /tools/edit/ is the listing for the `edit` tool.
 	/^\/[^/]+\/[^/]+\/edit\/$/.test(pathname);
 
+// Page 2 and up of the home, tag index, category, language and tag listings.
+// They repeat cards whose tool pages are already in the sitemap, and take crawl
+// budget from them. Tool and guide slugs may be plain numbers, so those
+// sections are deliberately not matched.
+/** @param {string} pathname */
+const isPaginatedPage = (pathname) =>
+	/^\/(?:(?:tags\/)?|(?:categories|languages|tags)\/[^/]+\/)\d+\/$/.test(pathname);
+
 // Any other page that ended up noindex (e.g. tag pages below
 // MIN_INDEXABLE_TAG_LISTINGS): the sitemap runs after the HTML is written, so
 // read the page's robots meta instead of repeating each page's rule here.
@@ -52,6 +60,9 @@ export default defineConfig({
 		'/categories/games-fun/': '/categories/fun-eye-candy/',
 		// Split into json-tools and csv-spreadsheet-tools; the category covers both.
 		'/collections/json-csv-data-tools/': '/categories/data-processing/',
+		// Removed listing that still ranks in search: a database client, so send
+		// visitors to the other database clients.
+		'/tools/dbdelve/': '/alternatives/dbeaver/',
 		// Tag spellings folded together by lib/tag-noise.ts.
 		'/tags/golang/': '/languages/go/',
 		'/tags/rust-lang/': '/languages/rust/',
@@ -68,6 +79,7 @@ export default defineConfig({
 				const { pathname } = new URL(page);
 				return (
 					!isFormPage(pathname) &&
+					!isPaginatedPage(pathname) &&
 					!thinPaths.some((thinPath) => pathname.startsWith(thinPath)) &&
 					!isNoindexPage(pathname)
 				);

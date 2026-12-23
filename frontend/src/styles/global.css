@@ -539,6 +539,10 @@ button[type='submit']:hover,
 	gap: 0.5rem;
 }
 
+.pagination + .man-section {
+	margin-top: 3rem;
+}
+
 .guide-links a {
 	padding: 0.4rem 0.8rem;
 	font-size: 0.925rem;

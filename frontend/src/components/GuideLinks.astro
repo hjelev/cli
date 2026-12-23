@@ -1,0 +1,32 @@
+---
+import type { Alternative, Guide } from '../lib/guides';
+
+// Links to guide pages from the home and category pages.
+interface Props {
+	alternatives: Alternative[];
+	collections: Guide[];
+}
+
+const { alternatives, collections } = Astro.props;
+---
+
+{
+	alternatives.length > 0 && (
+		<section class="man-section">
+			<h2>Find an alternative to</h2>
+			<nav class="guide-links" aria-label="Alternatives">
+				{alternatives.map((guide) => <a href={`/alternatives/${guide.slug}/`} title={guide.title}>{guide.replaces}</a>)}
+			</nav>
+		</section>
+	)
+}
+{
+	collections.length > 0 && (
+		<section class="man-section">
+			<h2>Collections</h2>
+			<nav class="guide-links" aria-label="Collections">
+				{collections.map((guide) => <a href={`/collections/${guide.slug}/`}>{guide.title}</a>)}
+			</nav>
+		</section>
+	)
+}

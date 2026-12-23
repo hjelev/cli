@@ -314,7 +314,7 @@ const posterSize = poster && `${Math.max(1, Math.round(poster.bytes / 1e6))} MB`
 					<h2>See also</h2>
 					<ul class="see-also">
 						{seeAlso.alternatives.map((guide) => (
-							<li>{data.name} is a modern alternative to <a href={`/alternatives/${guide.slug}/`}>{guide.replaces}</a></li>
+							<li>{data.name} is a <a href={`/alternatives/${guide.slug}/`}>modern alternative to {guide.replaces}</a></li>
 						))}
 						{seeAlso.collections.map((guide) => (
 							<li>Featured in <a href={`/collections/${guide.slug}/`}>{guide.title}</a></li>

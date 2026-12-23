@@ -1,9 +1,8 @@
 User-agent: *
 Allow: /
-# Forms and the OAuth landing page: noindex and worthless to crawl.
-Disallow: /tools/*/edit/
-Disallow: /categories/*/edit/
-Disallow: /languages/*/edit/
+# Edit forms (/tools/x/edit/ etc.) are deliberately not blocked: they are
+# noindex, and Google can only see that if it may crawl them.
+# The OAuth landing page and the submit form: worthless to crawl.
 Disallow: /auth/
 Disallow: /submit/
 

@@ -122,6 +122,31 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
 			"Glow, from Charm, renders Markdown with styling in the terminal, so READMEs, changelogs and notes read like documents instead of raw text. Use it as a one-shot pager (glow README.md) or as a TUI that finds and browses every Markdown file in a project; mdcat and frogmouth are close alternatives.",
 	},
 
+	himalaya: {
+		tagline: 'Email CLI for IMAP, SMTP and JMAP',
+		description:
+			'Himalaya is a fast command-line email client in Rust: read, send and organize mail over IMAP, SMTP and JMAP. Install: brew install himalaya.',
+	},
+	herdr: {
+		tagline: 'Run and monitor AI coding agents in one terminal',
+		description:
+			'herdr is a terminal multiplexer for AI coding agents: see which are blocked, working or done, and reattach over SSH. Install: brew install herdr.',
+	},
+	tidemail: {
+		tagline: 'Keyboard-first terminal email client (TUI)',
+		description:
+			'TideMail is a three-pane TUI email client in Go with Vim motions, inline images and multiple IMAP accounts. Install: yay -S tidemail-bin or use go install.',
+	},
+	bencher: {
+		tagline: 'Continuous benchmarking for CI',
+		description:
+			'Bencher tracks benchmarks over time and catches performance regressions in CI, failing pull requests that slow your code. CLI for Linux, macOS and Windows.',
+	},
+	termide: {
+		tagline: 'Terminal IDE with LSP, file manager and git',
+		description:
+			'termide is a terminal IDE in one static Rust binary: LSP editor, file manager, git and database viewer. Install: brew install termide/termide/termide.',
+	},
 	// Popular tools whose listing has only a short description: blurb only, the
 	// generated title and meta description already read well.
 	fzf: {
@@ -197,6 +222,9 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
 			"dive shows what each layer of a Docker image adds, changes or removes, and estimates how much space is wasted. That makes it the quickest way to find out why an image is larger than expected. It can also run in CI and fail a build when an image falls below an efficiency threshold you set.",
 	},
 	gh: {
+		tagline: 'Official GitHub CLI: install and commands',
+		description:
+			'gh is the official GitHub CLI for pull requests, issues, Actions and releases. Install: brew install gh, winget install GitHub.cli or sudo apt install gh.',
 		blurb:
 			"gh is GitHub's official command-line client. Use it to create and review pull requests, follow Actions runs and manage releases without switching to a browser, or call the GitHub API from scripts. It complements git instead of replacing it. glab is the equivalent for GitLab, and gh-dash adds a dashboard on top.",
 	},
@@ -285,6 +313,9 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
 			"tokei counts lines of code, comments and blanks by language, and finishes in moments even on large projects. It is a good choice for a quick overview. scc is similarly fast and adds complexity estimates, while cloc is slower but supports more specialized comparisons, such as counting the difference between versions.",
 	},
 	edit: {
+		tagline: 'Microsoft’s simple terminal text editor',
+		description:
+			'Edit is Microsoft’s open-source terminal text editor for Windows, Linux and macOS, with mouse support. Install: winget install Microsoft.Edit.',
 		blurb:
 			"Edit is a small open-source editor from Microsoft that works the way people expect from Windows: menus, mouse support and shortcuts such as Ctrl+S. It is meant for quick changes to a file, not for programming. micro is just as approachable and adds plugins and broader syntax highlighting.",
 	},

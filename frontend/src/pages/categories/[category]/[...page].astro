@@ -12,6 +12,8 @@ import ToolCard from '../../../components/ToolCard.astro';
 import ListingFilters from '../../../components/ListingFilters.astro';
 import Pagination from '../../../components/Pagination.astro';
 import TileIcon from '../../../components/TileIcon.astro';
+import GuideLinks from '../../../components/GuideLinks.astro';
+import { guidesForCategory } from '../../../lib/guides';
 import { categoryHeading, hubOgImage, itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
 
 export const getStaticPaths = (async ({ paginate }) => {
@@ -25,13 +27,13 @@ export const getStaticPaths = (async ({ paginate }) => {
 		const description = categories.find((entry) => entry.id === slug)?.data.description;
 		return paginate(sortForListing(list), {
 			params: { category: slug },
-			props: { category, description, reservedSlugs, languages: [...new Set(list.map((tool) => tool.data.language))].sort() },
+			props: { category, description, reservedSlugs, guides: guidesForCategory(category, tools), languages: [...new Set(list.map((tool) => tool.data.language))].sort() },
 			pageSize: PAGE_SIZE,
 		});
 	});
 }) satisfies GetStaticPaths;
 
-const { page, category, description, reservedSlugs, languages } = Astro.props;
+const { page, category, description, reservedSlugs, guides, languages } = Astro.props;
 const metaDescription = pagedDescription(
 	description ?? `${page.total} ${category} command-line tools, including ${sampleNames(page.data)}.`,
 	page.currentPage,
@@ -64,6 +66,7 @@ const metaDescription = pagedDescription(
 			<ul id="tool-grid">{page.data.map((tool) => <ToolCard tool={tool} reservedSlugs={reservedSlugs} />)}</ul>
 			<ul id="search-results" hidden></ul>
 			<Pagination page={page} />
+			{page.currentPage === 1 && <GuideLinks {...guides} />}
 		</div>
 	</div>
 </BaseLayout>

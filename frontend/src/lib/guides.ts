@@ -599,6 +599,23 @@ export function resolveGuidePicks(guide: Guide, tools: Tool[]): { tool: Tool; wh
 	});
 }
 
+// Guides whose tools mostly come from this category, for the links on its page.
+// Every guide belongs to exactly one category (the first listed wins a tie), so
+// each one gets a link from a category page.
+export function guidesForCategory(category: string, allTools: Tool[]) {
+	const categoryOf = new Map(allTools.map((tool) => [tool.id, tool.data.category]));
+	const belongs = (guide: Guide) => {
+		const counts = new Map<string, number>();
+		for (const id of guide.tools) {
+			const name = categoryOf.get(id);
+			if (name) counts.set(name, (counts.get(name) ?? 0) + 1);
+		}
+		const [main] = [...counts].sort((a, b) => b[1] - a[1])[0] ?? [];
+		return main === category;
+	};
+	return { alternatives: ALTERNATIVES.filter(belongs), collections: COLLECTIONS.filter(belongs) };
+}
+
 // Guides a tool appears in, for the SEE ALSO line on its page.
 export function guidesForTool(toolId: string) {
 	return {

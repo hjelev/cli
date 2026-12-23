@@ -10,6 +10,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import CategoryNav from '../components/CategoryNav.astro';
 import ToolCard from '../components/ToolCard.astro';
 import Pagination from '../components/Pagination.astro';
+import GuideLinks from '../components/GuideLinks.astro';
+import { ALTERNATIVES, COLLECTIONS } from '../lib/guides';
 import { SITE_NAME, itemListLd, pagedDescription, websiteLd, organizationLd } from '../lib/seo';
 
 export const getStaticPaths = (async ({ paginate }) => {
@@ -122,6 +124,7 @@ const title = page.currentPage > 1 ? `${SITE_NAME} — Page ${page.currentPage}`
 	<ul id="search-results" hidden></ul>
 
 	<Pagination page={page} />
+	{page.currentPage === 1 && <GuideLinks alternatives={ALTERNATIVES} collections={COLLECTIONS} />}
 	</div>
 	</div>
 
