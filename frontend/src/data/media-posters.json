@@ -1,0 +1,814 @@
+{
+	"abtop": {
+		"media": "https://raw.githubusercontent.com/graykode/abtop/main/assets/demo.gif",
+		"width": 1000,
+		"height": 545,
+		"bytes": 2334782,
+		"animated": true
+	},
+	"act": {
+		"media": "https://raw.githubusercontent.com/nektos/act/main/docs/img/act-quickstart.gif",
+		"width": 1000,
+		"height": 631,
+		"bytes": 1134824,
+		"animated": true
+	},
+	"aethertune": {
+		"media": "https://github.com/nevermore23274/AetherTune/blob/main/img/showcase.gif?raw=true",
+		"width": 800,
+		"height": 450,
+		"bytes": 2272793,
+		"animated": true
+	},
+	"ali": {
+		"media": "https://raw.githubusercontent.com/nakabonne/ali/master/images/demo.gif",
+		"width": 1000,
+		"height": 584,
+		"bytes": 2759877,
+		"animated": true
+	},
+	"alphai-tui": {
+		"media": "https://raw.githubusercontent.com/makeev/alphai-tui/main/assets/demo.gif",
+		"width": 1000,
+		"height": 583,
+		"bytes": 4377268,
+		"animated": true
+	},
+	"ascii-patrol": {
+		"media": "https://github.com/msokalski/ascii-patrol/raw/master/ascii-patrol.gif",
+		"width": 528,
+		"height": 258,
+		"bytes": 3083928,
+		"animated": true
+	},
+	"astroterm": {
+		"media": "https://github.com/da-luce/astroterm/raw/main/assets/SG_2025-01-02.gif",
+		"width": 1000,
+		"height": 709,
+		"bytes": 19988695,
+		"animated": true
+	},
+	"atac": {
+		"media": "https://github.com/Julien-cpsn/ATAC/raw/main/gifs/demo.gif",
+		"width": 1000,
+		"height": 506,
+		"bytes": 10929598,
+		"animated": true
+	},
+	"backlog-md": {
+		"media": "https://raw.githubusercontent.com/MrLesk/Backlog.md/main/.github/backlog-v1.40.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 2632070,
+		"animated": true
+	},
+	"bandwhich": {
+		"media": "https://raw.githubusercontent.com/imsnif/bandwhich/main/res/demo.gif",
+		"width": 1000,
+		"height": 527,
+		"bytes": 3698090,
+		"animated": true
+	},
+	"blip": {
+		"media": "https://raw.githubusercontent.com/picogeeks/blip/main/assets/demo-tui.gif",
+		"width": 1000,
+		"height": 598,
+		"bytes": 2492240,
+		"animated": true
+	},
+	"borg-commander": {
+		"media": "https://raw.githubusercontent.com/0xcd21h/borg-commander/main/docs/demo.gif",
+		"width": 1000,
+		"height": 501,
+		"bytes": 2443942,
+		"animated": true
+	},
+	"bottom": {
+		"media": "https://raw.githubusercontent.com/ClementTsang/bottom/main/demos/demo.gif",
+		"width": 768,
+		"height": 432,
+		"bytes": 3263338,
+		"animated": true
+	},
+	"broot": {
+		"media": "https://dystroy.org/broot/img/20241027-cows.png",
+		"width": 1000,
+		"height": 589,
+		"bytes": 1043072,
+		"animated": false
+	},
+	"carbon-now-cli": {
+		"media": "https://raw.githubusercontent.com/mixn/carbon-now-cli/master/static/demo.gif",
+		"width": 1000,
+		"height": 607,
+		"bytes": 8835287,
+		"animated": true
+	},
+	"cava": {
+		"media": "https://raw.githubusercontent.com/karlstav/cava/master/example_files/cava.gif",
+		"width": 882,
+		"height": 344,
+		"bytes": 1729735,
+		"animated": true
+	},
+	"claude-code": {
+		"media": "https://github.com/anthropics/claude-code/raw/main/demo.gif",
+		"width": 1000,
+		"height": 639,
+		"bytes": 11002760,
+		"animated": true
+	},
+	"cleecode": {
+		"media": "https://cleecode.marunja.com/assets/demo.gif",
+		"width": 1000,
+		"height": 556,
+		"bytes": 2462879,
+		"animated": true
+	},
+	"clipboard": {
+		"media": "https://raw.githubusercontent.com/Slackadays/Clipboard/main/documentation/readme-assets/ClipboardDemo.gif",
+		"width": 1000,
+		"height": 667,
+		"bytes": 3094907,
+		"animated": true
+	},
+	"cloudlens": {
+		"media": "https://github.com/one2nc/cloudlens/raw/main/assets/cloudlensdemo.gif",
+		"width": 600,
+		"height": 375,
+		"bytes": 1799268,
+		"animated": true
+	},
+	"comchan": {
+		"media": "https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki/videos/normal.gif",
+		"width": 1000,
+		"height": 633,
+		"bytes": 2670287,
+		"animated": true
+	},
+	"ctty": {
+		"media": "https://raw.githubusercontent.com/zsuroy/ctty/master/images/ctty.gif",
+		"width": 1000,
+		"height": 591,
+		"bytes": 4065239,
+		"animated": true
+	},
+	"diskonaut": {
+		"media": "https://raw.githubusercontent.com/imsnif/diskonaut/main/demo.gif",
+		"width": 777,
+		"height": 812,
+		"bytes": 2740335,
+		"animated": true
+	},
+	"dive": {
+		"media": "https://github.com/wagoodman/dive/raw/main/.data/demo.gif",
+		"width": 1000,
+		"height": 625,
+		"bytes": 1910463,
+		"animated": true
+	},
+	"dnsglobe": {
+		"media": "https://raw.githubusercontent.com/514-labs/dnsglobe/main/demo/demo.gif",
+		"width": 1000,
+		"height": 488,
+		"bytes": 2432851,
+		"animated": true
+	},
+	"doggo": {
+		"media": "https://raw.githubusercontent.com/mr-karan/doggo/main/www/static/doggo.png",
+		"width": 1000,
+		"height": 699,
+		"bytes": 1761266,
+		"animated": false
+	},
+	"dtop": {
+		"media": "https://raw.githubusercontent.com/amir20/dtop/master/demo.gif",
+		"width": 1000,
+		"height": 378,
+		"bytes": 3527699,
+		"animated": true
+	},
+	"durdraw": {
+		"media": "https://durdraw.org/durdraw-0.28-demo.gif",
+		"width": 1000,
+		"height": 516,
+		"bytes": 1164620,
+		"animated": true
+	},
+	"eget": {
+		"media": "https://raw.githubusercontent.com/zyedidia/blobs/master/eget-demo.gif",
+		"width": 1000,
+		"height": 371,
+		"bytes": 5032689,
+		"animated": true
+	},
+	"ekphos": {
+		"media": "https://raw.githubusercontent.com/nostacks/ekphos/main/examples/ekphos-screenshot.png",
+		"width": 1000,
+		"height": 653,
+		"bytes": 1090936,
+		"animated": false
+	},
+	"emeraldian": {
+		"media": "https://raw.githubusercontent.com/iamrohithrnair/emeraldian/main/docs/demo.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 1059733,
+		"animated": true
+	},
+	"flow": {
+		"media": "https://github.com/programmersd21/flow/raw/main/assets/demo.gif",
+		"width": 1000,
+		"height": 629,
+		"bytes": 6532942,
+		"animated": true
+	},
+	"flyline": {
+		"media": "https://github.com/HalFrgrd/flyline/releases/download/assets/demo_overview.gif",
+		"width": 1000,
+		"height": 489,
+		"bytes": 3182152,
+		"animated": true
+	},
+	"fresh": {
+		"media": "https://raw.githubusercontent.com/sinelaw/fresh/master/docs/fresh-demo2.gif",
+		"width": 1000,
+		"height": 598,
+		"bytes": 4647636,
+		"animated": true
+	},
+	"gh-enhance": {
+		"media": "https://github.com/dlvhdr/gh-enhance/raw/main/tapes/demo.gif",
+		"width": 1000,
+		"height": 421,
+		"bytes": 5095794,
+		"animated": true
+	},
+	"gifski": {
+		"media": "https://gif.ski/demo.gif",
+		"width": 320,
+		"height": 134,
+		"bytes": 5167147,
+		"animated": true
+	},
+	"git-cliff": {
+		"media": "https://git-cliff.org/img/git-cliff-anim.gif",
+		"width": 1000,
+		"height": 500,
+		"bytes": 8305452,
+		"animated": true
+	},
+	"gitu": {
+		"media": "https://github.com/altsem/gitu/raw/master/vhs/rec.gif",
+		"width": 1000,
+		"height": 667,
+		"bytes": 3533338,
+		"animated": true
+	},
+	"gitui": {
+		"media": "https://github.com/gitui-org/gitui/raw/master/demo.gif",
+		"width": 1000,
+		"height": 607,
+		"bytes": 1877839,
+		"animated": true
+	},
+	"gobang": {
+		"media": "https://raw.githubusercontent.com/TaKO8Ki/gobang/main/resources/gobang.gif",
+		"width": 1000,
+		"height": 538,
+		"bytes": 2394333,
+		"animated": true
+	},
+	"gopass": {
+		"media": "https://github.com/gopasspw/gopass/raw/master/docs/showcase.png",
+		"width": 1000,
+		"height": 815,
+		"bytes": 1570583,
+		"animated": false
+	},
+	"gpg-tui": {
+		"media": "https://raw.githubusercontent.com/orhun/gpg-tui/master/demo/gpg-tui-showcase.gif",
+		"width": 898,
+		"height": 448,
+		"bytes": 1073075,
+		"animated": true
+	},
+	"gping": {
+		"media": "https://raw.githubusercontent.com/orf/gping/main/images/readme-example.gif",
+		"width": 1000,
+		"height": 536,
+		"bytes": 1236707,
+		"animated": true
+	},
+	"hstr": {
+		"media": "https://raw.githubusercontent.com/dvorka/hstr/master/doc/hstr-v2.gif",
+		"width": 735,
+		"height": 410,
+		"bytes": 1296459,
+		"animated": true
+	},
+	"jira-cli": {
+		"media": "https://github.com/ankitpokhrel/jira-cli/raw/main/.github/assets/demo.gif",
+		"width": 960,
+		"height": 523,
+		"bytes": 34835683,
+		"animated": true
+	},
+	"jjui": {
+		"media": "https://idursun.github.io/jjui/gifs/jjui_details_split.gif",
+		"width": 1000,
+		"height": 600,
+		"bytes": 1389088,
+		"animated": true
+	},
+	"kew": {
+		"media": "https://kewplayer.com/images/kew-terminal-music-player.gif",
+		"width": 596,
+		"height": 548,
+		"bytes": 6864120,
+		"animated": true
+	},
+	"kiwi": {
+		"media": "https://raw.githubusercontent.com/0x4D696E61/Kiwi/main/assets/KiwiDemo.gif",
+		"width": 1000,
+		"height": 571,
+		"bytes": 1238190,
+		"animated": true
+	},
+	"kudu": {
+		"media": "https://vhs.charm.sh/vhs-ZWwzVXQeM183nMda585zA.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 9781425,
+		"animated": true
+	},
+	"lazydocker": {
+		"media": "https://github.com/jesseduffield/lazydocker/raw/master/docs/resources/demo3.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 5447632,
+		"animated": true
+	},
+	"lazyjournal": {
+		"media": "https://github.com/Lifailon/lazyjournal/raw/main/img/demo.png",
+		"width": 1000,
+		"height": 592,
+		"bytes": 1449155,
+		"animated": false
+	},
+	"lazymark": {
+		"media": "https://github.com/MathiasDrizzy/lazymark/raw/main/assets/readme/main.gif",
+		"width": 1000,
+		"height": 583,
+		"bytes": 1346650,
+		"animated": true
+	},
+	"lazyskills": {
+		"media": "https://github.com/alvinunreal/lazyskills/raw/main/assets/demo.gif",
+		"width": 760,
+		"height": 636,
+		"bytes": 4223112,
+		"animated": true
+	},
+	"levi": {
+		"media": "https://github.com/rsdlt/levi/raw/main/docs/demo.gif",
+		"width": 1000,
+		"height": 557,
+		"bytes": 3349672,
+		"animated": true
+	},
+	"linecast": {
+		"media": "https://raw.githubusercontent.com/ashuttl/linecast/main/screenshots/hero.png",
+		"width": 1000,
+		"height": 625,
+		"bytes": 2320567,
+		"animated": false
+	},
+	"llmfit": {
+		"media": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif",
+		"width": 1000,
+		"height": 551,
+		"bytes": 1353745,
+		"animated": true
+	},
+	"lyrtui": {
+		"media": "https://github.com/hjelev/lyrtui/raw/main/screenshots/lyrtui.gif",
+		"width": 1000,
+		"height": 500,
+		"bytes": 3106711,
+		"animated": true
+	},
+	"matcha": {
+		"media": "https://raw.githubusercontent.com/floatpane/matcha/master/public/assets/demo.gif",
+		"width": 1000,
+		"height": 667,
+		"bytes": 1605716,
+		"animated": true
+	},
+	"mcat": {
+		"media": "https://github.com/Skardyy/assets-for-repos/raw/main/mcat_opt.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 24609294,
+		"animated": true
+	},
+	"miru": {
+		"media": "https://codeberg.org/Vaishnav-Sabari-Girish/miru/raw/commit/8f4052f72beac56d7609d01fd7445ea9af406739/miru_img.png",
+		"width": 1000,
+		"height": 625,
+		"bytes": 2389360,
+		"animated": false
+	},
+	"mise": {
+		"media": "https://github.com/jdx/mise/raw/main/docs/tapes/demo.gif",
+		"width": 1000,
+		"height": 500,
+		"bytes": 1847583,
+		"animated": true
+	},
+	"mole": {
+		"media": "https://raw.githubusercontent.com/tw93/Mole/main/docs/img/big-mole.png",
+		"width": 1000,
+		"height": 562,
+		"bytes": 2244236,
+		"animated": false
+	},
+	"mq": {
+		"media": "https://mqlang.org/demo.gif",
+		"width": 1000,
+		"height": 500,
+		"bytes": 1331291,
+		"animated": true
+	},
+	"neomutt": {
+		"media": "https://user-images.githubusercontent.com/5733531/87884539-35786d80-c9e5-11ea-8b4e-c0b0e32f8cde.png",
+		"width": 1000,
+		"height": 521,
+		"bytes": 1510875,
+		"animated": false
+	},
+	"nerdlog": {
+		"media": "https://dmitryfrank.com/_media/projects/nerdlog/nerdlog_demo.gif",
+		"width": 810,
+		"height": 459,
+		"bytes": 1677352,
+		"animated": true
+	},
+	"netwatch": {
+		"media": "https://www.netwatchlabs.com/netwatch-tui-demo.gif",
+		"width": 1000,
+		"height": 744,
+		"bytes": 7176116,
+		"animated": true
+	},
+	"nnn": {
+		"media": "https://github.com/user-attachments/assets/541ca36d-ae26-49fb-97da-d1f7a12d4b9a",
+		"width": 1000,
+		"height": 563,
+		"bytes": 7779025,
+		"animated": true
+	},
+	"nothing-less": {
+		"media": "https://github.com/mpryor/nothing-less/raw/main/docs/assets/demo.webp",
+		"width": 1000,
+		"height": 500,
+		"bytes": 3302186,
+		"animated": true
+	},
+	"oha": {
+		"media": "https://github.com/hatoo/oha/raw/master/demo.gif",
+		"width": 1000,
+		"height": 1055,
+		"bytes": 2174942,
+		"animated": true
+	},
+	"ox": {
+		"media": "https://github.com/curlpipe/ox/raw/master/assets/showcase.gif?raw=true",
+		"width": 1000,
+		"height": 606,
+		"bytes": 6860346,
+		"animated": true
+	},
+	"pastel": {
+		"media": "https://raw.githubusercontent.com/sharkdp/pastel/master/doc/pastel.gif",
+		"width": 730,
+		"height": 673,
+		"bytes": 3213807,
+		"animated": true
+	},
+	"payk": {
+		"media": "https://github.com/yusupkhemraev/payk/raw/main/docs/demo.gif",
+		"width": 1000,
+		"height": 527,
+		"bytes": 1518246,
+		"animated": true
+	},
+	"pet": {
+		"media": "https://raw.githubusercontent.com/knqyf263/pet/main/doc/pet01.gif",
+		"width": 1000,
+		"height": 769,
+		"bytes": 1398078,
+		"animated": true
+	},
+	"process-compose": {
+		"media": "https://raw.githubusercontent.com/F1bonacc1/process-compose/main/imgs/demo.gif",
+		"width": 1000,
+		"height": 571,
+		"bytes": 1743179,
+		"animated": true
+	},
+	"qsv": {
+		"media": "https://qsv.dathere.com/img/qsv-web-demo.gif",
+		"width": 1000,
+		"height": 520,
+		"bytes": 2729441,
+		"animated": true
+	},
+	"rainfrog": {
+		"media": "https://raw.githubusercontent.com/achristmascarl/rainfrog/main/vhs/demo.gif",
+		"width": 1000,
+		"height": 556,
+		"bytes": 3501463,
+		"animated": true
+	},
+	"recoverpy": {
+		"media": "https://github.com/PabloLec/RecoverPy/raw/main/docs/assets/demo.gif",
+		"width": 830,
+		"height": 428,
+		"bytes": 2753015,
+		"animated": true
+	},
+	"rustnet": {
+		"media": "https://github.com/domcyrus/rustnet/raw/main/assets/rustnet.gif",
+		"width": 1000,
+		"height": 663,
+		"bytes": 4449285,
+		"animated": true
+	},
+	"sauva": {
+		"media": "https://raw.githubusercontent.com/lusingander/sauva/master/img/demo.gif",
+		"width": 800,
+		"height": 400,
+		"bytes": 1156362,
+		"animated": true
+	},
+	"scooter": {
+		"media": "https://github.com/thomasschafer/scooter/raw/main/media/preview.gif",
+		"width": 1000,
+		"height": 575,
+		"bytes": 1190943,
+		"animated": true
+	},
+	"serie": {
+		"media": "https://raw.githubusercontent.com/lusingander/serie/master/img/demo.gif",
+		"width": 800,
+		"height": 469,
+		"bytes": 3471876,
+		"animated": true
+	},
+	"sidekick": {
+		"media": "https://github.com/MightyMoud/sidekick/raw/main/demo/imgs/init.png",
+		"width": 1000,
+		"height": 1000,
+		"bytes": 1078398,
+		"animated": false
+	},
+	"snitch": {
+		"media": "https://raw.githubusercontent.com/karol-broda/snitch/master/demo/demo.gif",
+		"width": 1000,
+		"height": 500,
+		"bytes": 1585522,
+		"animated": true
+	},
+	"spotatui": {
+		"media": "https://github.com/LargeModGames/spotatui/raw/main/.github/demo.gif",
+		"width": 1000,
+		"height": 586,
+		"bytes": 1728061,
+		"animated": true
+	},
+	"spotify-tui": {
+		"media": "https://user-images.githubusercontent.com/12150276/75177190-91d4ab00-572d-11ea-80bd-c5e28c7b17ad.gif",
+		"width": 1000,
+		"height": 531,
+		"bytes": 7463333,
+		"animated": true
+	},
+	"sqlmux": {
+		"media": "https://raw.githubusercontent.com/kackerx/sqlmux/main/assets/demo.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 3261072,
+		"animated": true
+	},
+	"sttr": {
+		"media": "https://raw.githubusercontent.com/abhimanyu003/sttr/main/media/demo.gif",
+		"width": 1000,
+		"height": 682,
+		"bytes": 1131317,
+		"animated": true
+	},
+	"superfile": {
+		"media": "https://raw.githubusercontent.com/yorukot/superfile/main/asset/readme/demo.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 2218447,
+		"animated": true
+	},
+	"tabiew": {
+		"media": "https://raw.githubusercontent.com/wiki/shshemi/tabiew/gifs/demo.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 5171770,
+		"animated": true
+	},
+	"termide": {
+		"media": "https://termide.github.io/assets/screenshots/agent.gif",
+		"width": 1000,
+		"height": 585,
+		"bytes": 1950773,
+		"animated": true
+	},
+	"terminal-gameboy": {
+		"media": "https://raw.githubusercontent.com/dquigles/terminal_gameboy/main/media/terminal_gameboy.gif",
+		"width": 640,
+		"height": 480,
+		"bytes": 5480992,
+		"animated": true
+	},
+	"terminaltexteffects": {
+		"media": "https://chrisbuilds.github.io/terminaltexteffects/img/effects_demos/beams_demo.webp",
+		"width": 556,
+		"height": 540,
+		"bytes": 1668894,
+		"animated": true
+	},
+	"termscp": {
+		"media": "https://raw.githubusercontent.com/veeso/termscp/main/assets/images/explorer.gif",
+		"width": 1000,
+		"height": 526,
+		"bytes": 3333527,
+		"animated": true
+	},
+	"termshark": {
+		"media": "https://github.com/gcla/termshark/raw/gh-pages/images/demo4.gif?raw=true",
+		"width": 724,
+		"height": 590,
+		"bytes": 4337769,
+		"animated": true
+	},
+	"termusic": {
+		"media": "https://raw.githubusercontent.com/tramhao/termusic/master/screenshots/tageditor.png",
+		"width": 1000,
+		"height": 625,
+		"bytes": 1596759,
+		"animated": false
+	},
+	"terrascope": {
+		"media": "https://github.com/a-shygun/Terrascope/raw/main/docs/images/terrascope-ui-promo.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 27081953,
+		"animated": true
+	},
+	"tetrigo": {
+		"media": "https://raw.githubusercontent.com/Broderick-Westrope/tetrigo/main/docs/readme-demo.gif",
+		"width": 800,
+		"height": 642,
+		"bytes": 5529960,
+		"animated": true
+	},
+	"tetro-tui": {
+		"media": "https://github.com/Strophox/tetro-tui/blob/15d6f8a13d146d2655f80559e0aee0430527f1c9/demo_assets/tetro-tui-v3.5.0_demo.gif?raw=true",
+		"width": 835,
+		"height": 524,
+		"bytes": 1255759,
+		"animated": true
+	},
+	"ticker": {
+		"media": "https://raw.githubusercontent.com/achannarasappa/ticker/master/docs/ticker.gif",
+		"width": 638,
+		"height": 434,
+		"bytes": 1765542,
+		"animated": true
+	},
+	"tio": {
+		"media": "https://raw.githubusercontent.com/tio/tio/master/images/tio-demo.gif",
+		"width": 830,
+		"height": 652,
+		"bytes": 3550199,
+		"animated": true
+	},
+	"tmail": {
+		"media": "https://raw.githubusercontent.com/tuna4ll/tmail/refs/heads/main/docs/demo.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 2259550,
+		"animated": true
+	},
+	"toast": {
+		"media": "https://raw.githubusercontent.com/paradise-runner/toast/main/toast-demo.gif",
+		"width": 1000,
+		"height": 944,
+		"bytes": 5213387,
+		"animated": true
+	},
+	"topgrade": {
+		"media": "https://raw.githubusercontent.com/topgrade-rs/topgrade/main/doc/topgrade_demo.gif",
+		"width": 1000,
+		"height": 639,
+		"bytes": 4273466,
+		"animated": true
+	},
+	"tork": {
+		"media": "https://github.com/melqtx/tork/raw/main/docs/results.png",
+		"width": 1000,
+		"height": 888,
+		"bytes": 3508912,
+		"animated": false
+	},
+	"trippy": {
+		"media": "https://raw.githubusercontent.com/fujiapple852/trippy/master/assets/0.12.0/demo.gif",
+		"width": 1000,
+		"height": 806,
+		"bytes": 2160468,
+		"animated": true
+	},
+	"ttt": {
+		"media": "https://github.com/eugenioenko/ttt/raw/main/docs-web/public/demo/demo.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 3791394,
+		"animated": true
+	},
+	"typepper": {
+		"media": "https://github.com/leodiegues/typepper/raw/main/assets/gifs/hero.gif",
+		"width": 714,
+		"height": 708,
+		"bytes": 8828559,
+		"animated": true
+	},
+	"usbtree": {
+		"media": "https://raw.githubusercontent.com/gnomeria/usbtree/main/docs/screenshots/demo.gif",
+		"width": 1000,
+		"height": 533,
+		"bytes": 1117187,
+		"animated": true
+	},
+	"viddy": {
+		"media": "https://raw.githubusercontent.com/sachaos/viddy/master/images/demo.gif",
+		"width": 759,
+		"height": 470,
+		"bytes": 1288005,
+		"animated": true
+	},
+	"waxon": {
+		"media": "https://github.com/danfry1/waxon/raw/main/demo/recordings/full-tour.gif",
+		"width": 1000,
+		"height": 571,
+		"bytes": 1442936,
+		"animated": true
+	},
+	"weathr": {
+		"media": "https://github.com/Veirt/weathr/raw/main/docs/thunderstorm-night.gif",
+		"width": 1000,
+		"height": 583,
+		"bytes": 1239171,
+		"animated": true
+	},
+	"whosthere": {
+		"media": "https://raw.githubusercontent.com/ramonvermeulen/whosthere/main/.github/assets/demo.gif",
+		"width": 1000,
+		"height": 563,
+		"bytes": 2473493,
+		"animated": true
+	},
+	"whyd": {
+		"media": "https://github.com/vmaltarello/whyd/raw/main/docs/screenshots/whyd.gif",
+		"width": 1000,
+		"height": 745,
+		"bytes": 3293368,
+		"animated": true
+	},
+	"xleak": {
+		"media": "https://github.com/bgreenwell/xleak/raw/devel/assets/demo.gif",
+		"width": 1000,
+		"height": 583,
+		"bytes": 1098429,
+		"animated": true
+	},
+	"zeit": {
+		"media": "https://raw.githubusercontent.com/mrusme/zeit/refs/heads/master/.README.md/zeit.gif",
+		"width": 960,
+		"height": 960,
+		"bytes": 1478187,
+		"animated": true
+	},
+	"zellij": {
+		"media": "https://raw.githubusercontent.com/zellij-org/zellij/main/assets/demo.gif",
+		"width": 825,
+		"height": 435,
+		"bytes": 4843386,
+		"animated": true
+	}
+}

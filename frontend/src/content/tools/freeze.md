@@ -29,7 +29,7 @@ platforms:
 tags:
   - cli
 media: https://cli.masoko.net/uploads/freeze/media.gif
-logo: https://stuff.charm.sh/freeze/freeze-4k.png
+logo: https://cli.masoko.net/uploads/freeze/logo.webp
 updated: '2026-10-29'
 repo_stars: 4946
 repo_stars_recent: 7

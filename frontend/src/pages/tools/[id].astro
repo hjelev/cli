@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import { renderMarkdown } from '../../lib/markdown';
 import { getAsciinemaId, getMediaKind, getYouTubeEmbedUrl, getYouTubeId } from '../../lib/media';
+import { getMediaPoster } from '../../lib/media-posters';
 import { slugify } from '../../lib/slug';
 import { getRelatedTools } from '../../lib/tools';
 import { getReservedSlugs, filterDisplayTags, getIndexableTagSlugs } from '../../lib/tag-filter';
@@ -64,6 +65,9 @@ const badge = badgeSnippets(Astro.site!, tool.id, data.name);
 
 const asciinemaId = data.media ? getAsciinemaId(data.media) : undefined;
 const youTubeId = data.media ? getYouTubeId(data.media) : undefined;
+// Demos over 1 MB show a small still; the original loads on click.
+const poster = data.media ? getMediaPoster(tool.id, data.media) : undefined;
+const posterSize = poster && `${Math.max(1, Math.round(poster.bytes / 1e6))} MB`;
 ---
 
 <BaseLayout
@@ -180,7 +184,19 @@ const youTubeId = data.media ? getYouTubeId(data.media) : undefined;
 						/>
 					: getMediaKind(data.media) === 'video'
 						? <video class="media" src={data.media} autoplay loop muted playsinline controls />
-						: <img class="media" src={data.media} alt={`${data.name} demo`} decoding="async" fetchpriority="high" />
+						: poster
+							? <div class="media media-poster">
+									<img src={poster.src} alt={`${data.name} demo`} width={poster.width} height={poster.height} decoding="async" fetchpriority="high" />
+									{poster.animated
+										? <Fragment>
+												<button type="button" class="media-play" data-src={data.media} data-poster={poster.src} aria-label={`Play ${data.name} demo (${posterSize})`}>
+													<span class="media-play-label">Play demo ({posterSize})</span>
+												</button>
+												<noscript><a class="media-full" href={data.media}>Open demo ({posterSize})</a></noscript>
+											</Fragment>
+										: <a class="media-full" href={data.media} target="_blank" rel="noopener">Full size ({posterSize})</a>}
+								</div>
+							: <img class="media" src={data.media} alt={`${data.name} demo`} decoding="async" fetchpriority="high" />
 			)}
 
 			<section class="man-section">
@@ -399,6 +415,40 @@ const youTubeId = data.media ? getYouTubeId(data.media) : undefined;
 				const panel = container.querySelector<HTMLElement>(`#${tab.getAttribute('aria-controls')}`);
 				if (panel) panel.hidden = false;
 			});
+		});
+	});
+
+	// Heavy demos: the first click loads the original over its still, the next
+	// click goes back to the still.
+	document.querySelectorAll<HTMLButtonElement>('.media-play').forEach((btn) => {
+		const img = btn.parentElement?.querySelector('img');
+		const label = btn.querySelector<HTMLElement>('.media-play-label');
+		const { src, poster } = btn.dataset;
+		if (!img || !label || !src || !poster) return;
+		const playText = label.textContent ?? '';
+		const playLabel = btn.getAttribute('aria-label') ?? playText;
+
+		const setState = (state: 'idle' | 'loading' | 'playing', text: string, ariaLabel = text) => {
+			btn.dataset.state = state;
+			label.textContent = text;
+			btn.setAttribute('aria-label', ariaLabel);
+		};
+
+		btn.addEventListener('click', () => {
+			if (btn.dataset.state === 'loading') return;
+			if (btn.dataset.state === 'playing') {
+				img.src = poster;
+				setState('idle', playText, playLabel);
+				return;
+			}
+			setState('loading', 'Loading…');
+			const full = new Image();
+			full.onload = () => {
+				img.src = src;
+				setState('playing', 'Stop demo');
+			};
+			full.onerror = () => setState('idle', "Couldn't load the demo. Try again");
+			full.src = src;
 		});
 	});
 

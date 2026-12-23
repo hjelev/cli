@@ -36,7 +36,7 @@ tags:
   - zsh
 media: >-
   https://raw.githubusercontent.com/Hyde46/hoard/main/img/hoard_usage_example.gif
-logo: https://raw.githubusercontent.com/Hyde46/hoard/main/img/hoard_icon.png
+logo: https://cli.masoko.net/uploads/hoard/logo.webp
 updated: '2026-08-21'
 repo_stars: 658
 repo_stars_recent: 0

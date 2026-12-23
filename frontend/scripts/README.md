@@ -63,6 +63,16 @@ npx tsx scripts/check-images.ts --live      # also fetch uploads from the deploy
 npx tsx scripts/check-images.ts --json      # machine-readable output
 ```
 
+## generate-posters.ts
+
+For every listing whose remote `media` image is over 1 MB, saves a small still to `public/posters/<slug>.webp` and records it in `src/data/media-posters.json`. The tool page shows the still and loads the original only on click. A listing without a poster, or whose `media` URL changed since, loads the original directly. Manual/local-only: run it after adding listings and commit the result.
+
+```bash
+npx tsx scripts/generate-posters.ts          # new or changed media only
+npx tsx scripts/generate-posters.ts jnv bat  # only these slugs
+npx tsx scripts/generate-posters.ts --force  # redo existing posters too
+```
+
 ## lib/
 
 Shared helpers used by the scripts above:

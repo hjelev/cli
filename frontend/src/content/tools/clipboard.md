@@ -58,8 +58,7 @@ tags:
   - windows
 media: >-
   https://raw.githubusercontent.com/Slackadays/Clipboard/main/documentation/readme-assets/ClipboardDemo.gif
-logo: >-
-  https://raw.githubusercontent.com/Slackadays/Clipboard/main/documentation/readme-assets/CBBanner.png
+logo: https://cli.masoko.net/uploads/clipboard/logo.webp
 updated: '2026-12-08'
 repo_stars: 5962
 repo_stars_recent: 7

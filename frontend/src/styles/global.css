@@ -1245,6 +1245,87 @@ a.chip:hover {
 	border-radius: var(--radius);
 }
 
+/* Still of a heavy demo; the button covers it and swaps in the original. */
+.media-poster {
+	position: relative;
+	width: fit-content;
+	overflow: hidden;
+}
+
+.media-poster img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+.media-play {
+	position: absolute;
+	inset: 0;
+	display: grid;
+	place-items: center;
+	width: 100%;
+	padding: 0;
+	border: 0;
+	border-radius: inherit;
+	background: rgb(0 0 0 / 0.25);
+	color: var(--pine-fg);
+	font: inherit;
+	cursor: pointer;
+}
+
+.media-play:focus-visible {
+	outline-offset: -4px;
+}
+
+.media-play-label,
+.media-full {
+	padding: 0.5rem 1rem;
+	border: 1px solid var(--pine-green);
+	border-radius: var(--radius-sm);
+	background: var(--pine);
+	color: var(--pine-fg);
+	font-weight: 600;
+}
+
+.media-play:hover .media-play-label,
+.media-full:hover {
+	background: var(--pine-hi);
+}
+
+.media-play:not([data-state='loading'], [data-state='playing']) .media-play-label::before {
+	content: '▶' / '';
+	margin-right: 0.5rem;
+	color: var(--pine-green);
+}
+
+/* While it plays, keep the picture clear: the stop label shows on hover/focus. */
+.media-play[data-state='playing'] {
+	place-items: end;
+	padding: 0.75rem;
+	background: none;
+}
+
+.media-play[data-state='playing'] .media-play-label {
+	opacity: 0;
+}
+
+.media-play[data-state='playing']:is(:hover, :focus-visible) .media-play-label {
+	opacity: 1;
+}
+
+@media (hover: none) {
+	.media-play[data-state='playing'] .media-play-label {
+		opacity: 0.85;
+	}
+}
+
+.media-full {
+	position: absolute;
+	right: 0.75rem;
+	bottom: 0.75rem;
+	font-size: 0.875rem;
+}
+
 .media-embed {
 	width: 100%;
 	height: auto;
