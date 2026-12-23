@@ -1,7 +1,9 @@
 ---
 name: f*ck_data_brokers
 category: Security
-short_description: Local privacy-rights CLI for drafting and tracking data-broker deletion requests
+short_description: >-
+  Local privacy-rights CLI for drafting and tracking data-broker deletion
+  requests
 description: >-
   f*ck_data_brokers is a zero-dependency Python CLI that turns official public
   data-broker registries into jurisdiction-specific deletion and opt-out
@@ -31,10 +33,11 @@ tags:
   - opt-out
   - security
   - mcp
-media: https://databrokers.dev/og.png
+media: https://www.youtube.com/watch?v=KT4f1s6nM44
 logo: https://databrokers.dev/apple-touch-icon.png
-updated: '2026-12-21'
+updated: '2026-12-23'
+comments: []
 repo_stars: 11462
-repo_updated: "2026-12-23"
-repo_created: "2026-11-26"
+repo_updated: '2026-12-23'
+repo_created: '2026-11-26'
 ---
