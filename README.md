@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-445-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-447-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**445 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**447 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (40) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (21) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (17) · [Text Editors](#text-editors) (21) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (19) · [Data Processing](#data-processing) (24) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
+[File Management](#file-management) (41) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (21) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (17) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (11) · [DevOps & Cloud](#devops--cloud) (19) · [Data Processing](#data-processing) (24) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
 
 ### File Management
 
@@ -66,6 +66,7 @@
 | [lsix](https://github.com/hackerb9/lsix) | Like "ls", but for images. Shows thumbnails in terminal using sixel graphics. | Shell | 4.2k (+1) | [Repo](https://github.com/hackerb9/lsix) |
 | [lstr](https://github.com/bgreenwell/lstr) | A fast, minimalist directory tree viewer, written in Rust. | Rust | 1.6k (+1) | [Repo](https://github.com/bgreenwell/lstr) |
 | [mc](https://midnight-commander.org) | GNU Midnight Commander, a text-mode full-screen file manager. | C | 1.1k (+11) | [Repo](https://github.com/MidnightCommander/mc), [Website](https://midnight-commander.org) |
+| [mcommander](https://blue-panels.github.io/mcommander/) | A two-panel file manager continuing GNU Midnight Commander, with panel plugins. | C | 156 | [Repo](https://github.com/blue-panels/mcommander), [Website](https://blue-panels.github.io/mcommander/) |
 | [nat](https://github.com/willdoescode/nat) | ls alternative with useful info and a splash of color 🎨 | Rust | 1.3k | [Repo](https://github.com/willdoescode/nat) |
 | [nls](https://github.com/nolight132/nls) | A modern ls with useful tables | Go | 77 (+1) | [Repo](https://github.com/nolight132/nls) |
 | [nnn](https://github.com/jarun/nnn) | n³ The unorthodox terminal file manager | C | 22.2k (+39) | [Repo](https://github.com/jarun/nnn) |
@@ -384,6 +385,7 @@
 |------|-------------|----------|---------|-------|
 | [ad](https://crates.io/crates/ad-editor) | an adaptable text editor | Rust | 765 (+3) | [Repo](https://github.com/sminez/ad), [Website](https://crates.io/crates/ad-editor) |
 | [amp](https://amp.rs) | A complete text editor for your terminal. | Rust | 4.1k (+1) | [Repo](https://github.com/jmacdonald/amp), [Website](https://amp.rs) |
+| [bluerig](https://blue-panels.github.io/bluerig/) | A terminal IDE grown out of mcedit, the editor of Midnight Commander. | C | 12 | [Repo](https://github.com/blue-panels/bluerig), [Website](https://blue-panels.github.io/bluerig/) |
 | [cleecode](https://cleecode.marunja.com/) | CleeCode: a terminal IDE written in Rust — micro-style editor, file tree, integrated terminals,… | Rust | 93 | [Repo](https://github.com/msavox/cleecode), [Website](https://cleecode.marunja.com/) |
 | [croft](https://docs.croft.software) | VSCode-style TUI written in Rust | Rust | 68 | [Repo](https://codeberg.org/vitali87/croft), [Website](https://docs.croft.software) |
 | [edit](https://github.com/microsoft/edit) | We all edit. | Rust | 14.9k (+45) | [Repo](https://github.com/microsoft/edit) |
