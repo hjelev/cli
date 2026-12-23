@@ -41,9 +41,9 @@ tags:
 media: https://kohei-wada.github.io/ttymap/img/film-2d.mp4
 logo: https://avatars.githubusercontent.com/u/64008205?v=4
 updated: '2026-12-19'
-repo_stars: 155
-repo_stars_recent: 19
-repo_updated: "2026-12-22"
+repo_stars: 168
+repo_stars_recent: 32
+repo_updated: "2026-12-23"
 repo_created: "2026-04-14"
 repo_release: "v0.15.0"
 repo_release_date: "2026-12-22"

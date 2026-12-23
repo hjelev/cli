@@ -27,8 +27,8 @@ tags:
 media: https://github.com/jmacdonald/amp/raw/main/screenshot.png?raw=true
 logo: https://cli.masoko.net/uploads/amp/logo.png
 updated: '2026-12-11'
-repo_stars: 4148
-repo_stars_recent: 3
+repo_stars: 4146
+repo_stars_recent: 1
 repo_updated: "2026-12-05"
 repo_created: "2015-02-01"
 repo_release: "0.7.1"

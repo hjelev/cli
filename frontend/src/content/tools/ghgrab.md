@@ -40,8 +40,8 @@ tags:
 media: https://github.com/abhixdd/ghgrab/raw/main/assets/ghgrab.gif
 logo: https://avatars.githubusercontent.com/u/71514966?v=4
 updated: '2026-07-12'
-repo_stars: 1650
-repo_stars_recent: 7
+repo_stars: 1651
+repo_stars_recent: 9
 repo_updated: "2026-12-19"
 repo_created: "2025-12-14"
 repo_release: "v2.3.1"

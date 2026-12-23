@@ -55,8 +55,8 @@ tags:
   - terminal
 logo: https://github.com/pimalaya/himalaya/raw/master/logo.svg
 updated: '2026-12-19'
-repo_stars: 7905
-repo_stars_recent: 111
+repo_stars: 7915
+repo_stars_recent: 110
 repo_updated: "2026-12-21"
 repo_created: "2020-12-23"
 repo_release: "v3.0.0"

@@ -49,8 +49,8 @@ tags:
 media: https://raw.githubusercontent.com/bahdotsh/wrkflw/main/demo.gif
 logo: https://avatars.githubusercontent.com/u/26796930?v=4
 updated: '2026-12-13'
-repo_stars: 3369
-repo_stars_recent: 6
+repo_stars: 3371
+repo_stars_recent: 8
 repo_updated: "2026-11-26"
 repo_created: "2025-03-29"
 repo_release: "v0.9.0"

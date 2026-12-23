@@ -41,10 +41,10 @@ tags:
 media: https://github.com/openai/codex/raw/main/.github/codex-cli-splash.png
 logo: https://avatars.githubusercontent.com/u/14957082?s=200&v=4
 updated: '2026-07-18'
-repo_stars: 139596
-repo_stars_recent: 2074
-repo_updated: "2026-12-22"
+repo_stars: 139750
+repo_stars_recent: 2115
+repo_updated: "2026-12-23"
 repo_created: "2025-04-13"
-repo_release: "rust-v0.179.0"
-repo_release_date: "2026-12-17"
+repo_release: "rust-v0.180.0"
+repo_release_date: "2026-12-23"
 ---

@@ -33,10 +33,10 @@ tags:
 media: https://raw.githubusercontent.com/zellij-org/zellij/main/assets/demo.gif
 logo: https://raw.githubusercontent.com/zellij-org/zellij/main/assets/logo.png
 updated: '2026-07-10'
-repo_stars: 36778
-repo_stars_recent: 209
-repo_updated: "2026-12-21"
+repo_stars: 36801
+repo_stars_recent: 185
+repo_updated: "2026-12-23"
 repo_created: "2020-09-01"
-repo_release: "v0.46.1"
-repo_release_date: "2026-11-24"
+repo_release: "v0.46.2"
+repo_release_date: "2026-12-23"
 ---
