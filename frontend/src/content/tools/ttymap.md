@@ -38,7 +38,7 @@ tags:
   - rataui
   - rust
   - tui
-media: https://kohei-wada.github.io/ttymap/img/film-hero.mp4
+media: https://kohei-wada.github.io/ttymap/img/film-roads.mp4
 logo: https://cli.masoko.net/uploads/ttymap/logo.svg
 updated: '2026-12-23'
 comments: []
