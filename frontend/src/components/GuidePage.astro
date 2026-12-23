@@ -42,28 +42,29 @@ const compactNumber = new Intl.NumberFormat('en-US', { notation: 'compact', maxi
 	<section class="man-section">
 		<h2>At a glance</h2>
 		<div class="compare-scroll">
-			<table class="compare-table">
-				<thead>
-					<tr>
-						<th scope="col">Tool</th>
-						<th scope="col">What it does</th>
-						<th scope="col">Language</th>
-						<th scope="col">Platforms</th>
-						<th scope="col">Stars</th>
-						<th scope="col">Install</th>
+			{/* Explicit roles: Safari drops table semantics when the narrow layout changes `display`. */}
+			<table class="compare-table" role="table">
+				<thead role="rowgroup">
+					<tr role="row">
+						<th scope="col" role="columnheader">Tool</th>
+						<th scope="col" role="columnheader">What it does</th>
+						<th scope="col" role="columnheader">Language</th>
+						<th scope="col" role="columnheader">Platforms</th>
+						<th scope="col" role="columnheader">Stars</th>
+						<th scope="col" role="columnheader">Install</th>
 					</tr>
 				</thead>
-				<tbody>
+				<tbody role="rowgroup">
 					{tools.map((tool) => {
 						const command = primaryInstallCommand(tool);
 						return (
-							<tr>
-								<th scope="row"><a href={`/tools/${tool.id}/`}>{tool.data.name}</a></th>
-								<td>{stripLeadingEmoji(tool.data.short_description)}</td>
-								<td>{tool.data.language}</td>
-								<td>{tool.data.platforms.join(', ') || '—'}</td>
-								<td class="num">{tool.data.repo_stars !== undefined ? compactNumber.format(tool.data.repo_stars) : '—'}</td>
-								<td>{command ? <code>{command}</code> : tool.data.installation.map((entry) => entry.method).slice(0, 2).join(', ')}</td>
+							<tr role="row">
+								<th scope="row" role="rowheader"><a href={`/tools/${tool.id}/`}>{tool.data.name}</a></th>
+								<td role="cell">{stripLeadingEmoji(tool.data.short_description)}</td>
+								<td role="cell">{tool.data.language}</td>
+								<td role="cell">{tool.data.platforms.join(', ') || '—'}</td>
+								<td role="cell" class:list={['num', { none: tool.data.repo_stars === undefined }]}>{tool.data.repo_stars !== undefined ? compactNumber.format(tool.data.repo_stars) : '—'}</td>
+								<td role="cell">{command ? <code>{command}</code> : tool.data.installation.map((entry) => entry.method).slice(0, 2).join(', ')}</td>
 							</tr>
 						);
 					})}
