@@ -6,6 +6,7 @@
 // Keep each list at MIN_INDEXABLE_LISTINGS (3) or more so no page is thin.
 
 import type { CollectionEntry } from 'astro:content';
+import { GUIDE_PICKS } from './guide-picks';
 
 export interface Guide {
 	slug: string;
@@ -587,6 +588,15 @@ export function resolveGuideTools(guide: Guide, allTools: Tool[]): Tool[] {
 		throw new Error(`lib/guides.ts: "${guide.slug}" lists unknown tool id(s): ${missing.join(', ')}`);
 	}
 	return guide.tools.map((id) => byId.get(id)!).sort((a, b) => (b.data.repo_stars ?? -1) - (a.data.repo_stars ?? -1));
+}
+
+// The guide's "which should you pick?" entries (lib/guide-picks.ts).
+export function resolveGuidePicks(guide: Guide, tools: Tool[]): { tool: Tool; why: string }[] {
+	return Object.entries(GUIDE_PICKS[guide.slug] ?? {}).map(([id, why]) => {
+		const tool = tools.find((entry) => entry.id === id);
+		if (!tool) throw new Error(`lib/guide-picks.ts: "${guide.slug}" recommends "${id}", which that guide doesn't list`);
+		return { tool, why };
+	});
 }
 
 // Guides a tool appears in, for the SEE ALSO line on its page.

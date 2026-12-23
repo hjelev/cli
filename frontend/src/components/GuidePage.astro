@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import type { Guide } from '../lib/guides';
+import { resolveGuidePicks, type Guide } from '../lib/guides';
 import { getReservedSlugs } from '../lib/tag-filter';
 import { fitDescription, hubOgImage, itemListLd, pageTitle, primaryInstallCommand } from '../lib/seo';
 import { stripLeadingEmoji } from '../lib/text';
@@ -20,6 +20,7 @@ interface Props {
 
 const { guide, tools, allTools, section, related } = Astro.props;
 const reservedSlugs = getReservedSlugs(allTools);
+const picks = resolveGuidePicks(guide, tools);
 const compactNumber = new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 });
 ---
 
@@ -38,6 +39,17 @@ const compactNumber = new Intl.NumberFormat('en-US', { notation: 'compact', maxi
 			<p class="tagline">{tools.length} tools, most-starred first</p>
 		</div>
 	</header>
+
+	{picks.length > 0 && (
+		<section class="man-section">
+			<h2>{section === 'alternatives' ? 'Which should you pick?' : 'Where to start'}</h2>
+			<ul class="guide-picks">
+				{picks.map(({ tool, why }) => (
+					<li><a href={`/tools/${tool.id}/`}>{tool.data.name}</a> {why}</li>
+				))}
+			</ul>
+		</section>
+	)}
 
 	<section class="man-section">
 		<h2>At a glance</h2>

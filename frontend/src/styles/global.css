@@ -1986,6 +1986,30 @@ dd {
 	text-wrap: pretty;
 }
 
+/* "Which should you pick?" on alternatives and collection pages. */
+.guide-picks {
+	display: grid;
+	gap: 0.55rem;
+	max-width: 70ch;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	color: var(--fg-dim);
+	text-wrap: pretty;
+}
+
+.guide-picks a {
+	color: var(--fg);
+	font-weight: 700;
+	text-decoration: underline;
+	text-decoration-color: var(--border-strong);
+	text-underline-offset: 0.2em;
+}
+
+.guide-picks a:hover {
+	text-decoration-color: currentColor;
+}
+
 /* Side-by-side table on alternatives and collection pages. */
 .compare-scroll {
 	max-width: 100%;
