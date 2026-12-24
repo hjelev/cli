@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-448-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-449-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**448 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**449 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (41) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (21) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (17) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (19) · [Data Processing](#data-processing) (24) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
+[File Management](#file-management) (41) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (21) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (17) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (19) · [Data Processing](#data-processing) (25) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (8) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
 
 ### File Management
 
@@ -489,6 +489,7 @@
 |------|-------------|----------|---------|-------|
 | [csvlens](https://github.com/YS-L/csvlens) | Command line csv viewer | Rust | 4.1k (+12) | [Repo](https://github.com/YS-L/csvlens) |
 | [fx](https://fx.wtf) | Terminal JSON viewer & processor | Go | 20.8k (+20) | [Repo](https://github.com/antonmedv/fx), [Website](https://fx.wtf) |
+| [gloomberb](https://gloom.sh) | Open-source market research, in your terminal. | TypeScript | 3k | [Repo](https://github.com/gloom-sh/gloomberb), [Website](https://gloom.sh) |
 | [jaq](https://github.com/01mf02/jaq) | A jq clone focussed on correctness, speed, and simplicity | Rust | 3.9k (+11) | [Repo](https://github.com/01mf02/jaq) |
 | [jc](https://github.com/kellyjonbrazil/jc) | CLI tool and python library that converts the output of popular command-line tools, file-types, and… | Python | 8.7k (+12) | [Repo](https://github.com/kellyjonbrazil/jc) |
 | [jid](https://github.com/simeji/jid) | json incremental digger | Go | 7.2k | [Repo](https://github.com/simeji/jid) |
