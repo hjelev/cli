@@ -378,7 +378,7 @@
 | [slack-term](https://github.com/jpbruinsslot/slack-term) | Slack client for your terminal | Go | 6.6k | [Repo](https://github.com/jpbruinsslot/slack-term) |
 | [tidemail](https://github.com/allisonhere/tidemail) | TUI Key first email client | Go | 330 (+54) | [Repo](https://github.com/allisonhere/tidemail) |
 | [tmail](https://crates.io/crates/tmail) | A terminal email client with a spatial workspace for conversations. | Rust | 78 (+3) | [Repo](https://github.com/tuna4ll/tmail), [Website](https://crates.io/crates/tmail) |
-| [tuimessenger](https://github.com/whyyor/tuimessenger) | WhatsApp, Telegram, Slack, Instagram and Messenger in one terminal app | Go | 250 (+17) | [Repo](https://github.com/whyyor/tuimessenger) |
+| [tuimessenger](https://github.com/whyyor/tuimessenger) | WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app | Go | 250 (+17) | [Repo](https://github.com/whyyor/tuimessenger) |
 | [weechat](https://weechat.org) | The extensible chat client. | C | 3.4k (+1) | [Repo](https://github.com/weechat/weechat), [Website](https://weechat.org) |
 
 ### Text Editors
