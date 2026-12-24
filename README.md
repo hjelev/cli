@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-453-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-454-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**453 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**454 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (41) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (18) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (25) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (9) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
+[File Management](#file-management) (42) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (18) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (25) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (9) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
 
 ### File Management
 
@@ -55,6 +55,7 @@
 | [far2l](https://github.com/elfmz/far2l) | Linux port of FAR v2 | C++ | 2.3k (+3) | [Repo](https://github.com/elfmz/far2l) |
 | [fclones](https://github.com/pkolaczk/fclones) | Efficient Duplicate File Finder | Rust | 3k (+1) | [Repo](https://github.com/pkolaczk/fclones) |
 | [felix](https://kyoheiu.dev/felix/) | tui file manager with vim-like key mapping | Rust | 926 (+2) | [Repo](https://github.com/kyoheiu/felix), [Website](https://kyoheiu.dev/felix/) |
+| [Forge TUI](https://creature-studio.github.io/forge/en/) | Terminal file manager, Git client and integrated terminal with mouse and keyboard support. | Rust | 3 | [Repo](https://github.com/creature-studio/forge), [Website](https://creature-studio.github.io/forge/en/) |
 | [fselect](https://fselect.rocks) | Find files with SQL-like queries | Rust | 4.5k (+3) | [Repo](https://github.com/jhspetersson/fselect), [Website](https://fselect.rocks) |
 | [g](https://equationzhao.github.io/g/) | powerful and cross-platform ls 🌈 | Go | 357 (+2) | [Repo](https://github.com/Equationzhao/g), [Website](https://equationzhao.github.io/g/) |
 | [gdu](https://github.com/dundee/gdu) | Fast disk usage analyzer with console interface written in Go | Go | 6.3k (+36) | [Repo](https://github.com/dundee/gdu) |

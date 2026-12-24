@@ -31,4 +31,9 @@ tags:
 media: >-
   https://raw.githubusercontent.com/creature-studio/forge/master/docs/assets/forge-tour.gif
 updated: '2026-11-26'
+repo_stars: 3
+repo_updated: "2026-12-21"
+repo_created: "2026-11-03"
+repo_release: "v0.7.2"
+repo_release_date: "2026-12-15"
 ---
