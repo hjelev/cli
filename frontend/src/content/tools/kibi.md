@@ -52,8 +52,8 @@ tags:
 media: https://raw.githubusercontent.com/ilai-deutel/kibi/master/assets/recording.svg
 logo: https://raw.githubusercontent.com/ilai-deutel/kibi/master/assets/kibi.svg
 updated: '2026-08-10'
-repo_stars: 1972
-repo_stars_recent: 5
+repo_stars: 1973
+repo_stars_recent: 6
 repo_updated: "2026-12-06"
 repo_created: "2020-02-10"
 repo_release: "v0.3.3"

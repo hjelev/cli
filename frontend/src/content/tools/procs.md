@@ -43,7 +43,7 @@ logo: https://avatars.githubusercontent.com/u/4331004?v=4
 updated: '2026-07-11'
 repo_stars: 6334
 repo_stars_recent: 0
-repo_updated: "2026-12-15"
+repo_updated: "2026-12-23"
 repo_created: "2019-01-28"
 repo_release: "v0.14.12"
 repo_release_date: "2026-06-25"

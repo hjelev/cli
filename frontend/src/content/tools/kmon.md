@@ -52,8 +52,8 @@ tags:
 media: https://cli.masoko.net/uploads/kmon/media.gif
 logo: https://cli.masoko.net/uploads/kmon/logo.png
 updated: '2026-12-16'
-repo_stars: 2976
-repo_stars_recent: 4
+repo_stars: 2975
+repo_stars_recent: 0
 repo_updated: "2026-12-05"
 repo_created: "2019-11-05"
 repo_release: "v1.7.1"

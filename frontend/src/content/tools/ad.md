@@ -36,8 +36,8 @@ tags:
 media: https://raw.githubusercontent.com/sminez/ad/main/screenshot.png
 logo: https://avatars.githubusercontent.com/u/8116092?v=4
 updated: '2026-12-19'
-repo_stars: 765
-repo_stars_recent: 3
+repo_stars: 766
+repo_stars_recent: 4
 repo_updated: "2026-11-18"
 repo_created: "2023-09-27"
 repo_release: "0.4.0"

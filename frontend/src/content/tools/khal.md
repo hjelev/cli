@@ -51,7 +51,7 @@ media: https://lostpackets.de/images/khal.png
 logo: http://fav.farm/%F0%9F%93%86
 updated: '2026-12-14'
 repo_stars: 3108
-repo_stars_recent: 3
+repo_stars_recent: 0
 repo_updated: "2026-12-21"
 repo_created: "2013-08-25"
 repo_release: "v0.11.3"

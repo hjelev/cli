@@ -41,7 +41,7 @@ tags:
 media: https://cli.masoko.net/uploads/gum/media.gif
 logo: https://cli.masoko.net/uploads/gum/logo.png
 updated: '2026-10-29'
-repo_stars: 24810
+repo_stars: 24813
 repo_stars_recent: 0
 repo_updated: "2026-11-30"
 repo_created: "2022-06-10"

@@ -60,9 +60,9 @@ tags:
 media: https://cli.masoko.net/uploads/gitlogue/media.gif
 logo: https://avatars.githubusercontent.com/u/5608948?v=4
 updated: '2026-07-18'
-repo_stars: 5315
-repo_stars_recent: 11
-repo_updated: "2026-12-22"
+repo_stars: 5318
+repo_stars_recent: 13
+repo_updated: "2026-12-24"
 repo_created: "2025-11-08"
 repo_release: "v0.12.2"
 repo_release_date: "2026-10-31"

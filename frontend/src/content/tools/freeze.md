@@ -31,8 +31,8 @@ tags:
 media: https://cli.masoko.net/uploads/freeze/media.gif
 logo: https://cli.masoko.net/uploads/freeze/logo.webp
 updated: '2026-10-29'
-repo_stars: 4946
-repo_stars_recent: 7
+repo_stars: 4947
+repo_stars_recent: 8
 repo_updated: "2026-09-16"
 repo_created: "2024-01-10"
 repo_release: "v0.2.2"

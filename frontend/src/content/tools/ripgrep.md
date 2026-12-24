@@ -53,9 +53,9 @@ tags:
 media: https://burntsushi.net/stuff/ripgrep1.png
 logo: https://cli.masoko.net/uploads/ripgrep/logo.png
 updated: '2026-07-18'
-repo_stars: 71304
-repo_stars_recent: 350
-repo_updated: "2026-11-24"
+repo_stars: 71211
+repo_stars_recent: 197
+repo_updated: "2026-12-23"
 repo_created: "2016-03-11"
 repo_release: "16.0.0"
 repo_release_date: "2026-11-22"

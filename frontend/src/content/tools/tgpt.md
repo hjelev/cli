@@ -58,8 +58,8 @@ tags:
 media: https://cli.masoko.net/uploads/tgpt/media.gif
 logo: https://cli.masoko.net/uploads/tgpt/logo.png
 updated: '2026-12-13'
-repo_stars: 3319
-repo_stars_recent: 6
+repo_stars: 3320
+repo_stars_recent: 1
 repo_updated: "2026-12-21"
 repo_created: "2023-04-17"
 repo_release: "v2.17.0"

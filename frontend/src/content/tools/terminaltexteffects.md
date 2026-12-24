@@ -46,7 +46,7 @@ media: >-
 logo: https://cli.masoko.net/uploads/terminaltexteffects/logo.png
 updated: '2026-12-11'
 repo_stars: 4343
-repo_stars_recent: 7
+repo_stars_recent: 0
 repo_updated: "2026-12-22"
 repo_created: "2023-07-24"
 repo_release: "release-0.15.0"

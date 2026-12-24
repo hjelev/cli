@@ -57,8 +57,8 @@ tags:
   - password
 logo: https://hashcat.net/s/i/hashcat-icon.png
 updated: '2026-11-18'
-repo_stars: 27583
-repo_stars_recent: 101
+repo_stars: 27591
+repo_stars_recent: 95
 repo_updated: "2026-12-23"
 repo_created: "2015-12-04"
 repo_release: "v8.1.0"

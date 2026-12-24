@@ -62,7 +62,7 @@ media: >-
   https://www.avonture.be/assets/images/linux-yq-64f26ff3921b8bf27462fb7971eb0cd5.webp
 logo: https://avatars.githubusercontent.com/u/862013?v=4
 updated: '2026-12-16'
-repo_stars: 3010
+repo_stars: 3011
 repo_stars_recent: 1
 repo_updated: "2026-12-19"
 repo_created: "2017-01-13"

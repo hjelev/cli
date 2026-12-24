@@ -47,7 +47,7 @@ tags:
 media: https://raw.githubusercontent.com/amir20/dtop/master/demo.gif
 logo: https://raw.githubusercontent.com/amir20/dtop/main/docs/static/dtop-icon.svg
 updated: '2026-10-20'
-repo_stars: 1525
+repo_stars: 1527
 repo_stars_recent: 12
 repo_updated: "2026-12-22"
 repo_created: "2025-06-20"
