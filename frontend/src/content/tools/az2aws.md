@@ -31,4 +31,9 @@ tags:
 media: https://cli.masoko.net/uploads/az2aws/media.png
 logo: https://cli.masoko.net/uploads/az2aws/logo.svg
 updated: '2026-12-24'
+repo_stars: 12
+repo_updated: "2026-12-23"
+repo_created: "2025-11-06"
+repo_release: "v2.2.4"
+repo_release_date: "2026-12-14"
 ---
