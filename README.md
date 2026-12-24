@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-451-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-452-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**451 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**452 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (41) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (17) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (19) · [Data Processing](#data-processing) (25) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (9) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
+[File Management](#file-management) (41) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (18) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (19) · [Data Processing](#data-processing) (25) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (9) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
 
 ### File Management
 
@@ -374,6 +374,7 @@
 | [neomutt](https://neomutt.org/) | ✉️ A fast, highly configurable terminal email client with modern patches like a mailbox sidebar and… | C | 3.9k (+3) | [Repo](https://github.com/neomutt/neomutt), [Website](https://neomutt.org/) |
 | [newsboat](https://newsboat.org/) | An RSS/Atom feed reader for text terminals | C++ | 4k (+2) | [Repo](https://github.com/newsboat/newsboat), [Website](https://newsboat.org/) |
 | [pop](https://github.com/charmbracelet/pop) | Send emails from your terminal 📬 | Go | 2.9k (+7) | [Repo](https://github.com/charmbracelet/pop) |
+| [RTG](https://rozov1.xyz/projects/rtg/) | RTG — a fast, cross-platform Telegram TUI client in Rust, with a CLI for AI agents | Rust | 32 | [Repo](https://github.com/bercly0b/rtg), [Website](https://rozov1.xyz/projects/rtg/) |
 | [slack-term](https://github.com/jpbruinsslot/slack-term) | Slack client for your terminal | Go | 6.6k | [Repo](https://github.com/jpbruinsslot/slack-term) |
 | [tidemail](https://github.com/allisonhere/tidemail) | TUI Key first email client | Go | 330 (+54) | [Repo](https://github.com/allisonhere/tidemail) |
 | [tmail](https://crates.io/crates/tmail) | A terminal email client with a spatial workspace for conversations. | Rust | 78 (+3) | [Repo](https://github.com/tuna4ll/tmail), [Website](https://crates.io/crates/tmail) |

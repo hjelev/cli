@@ -92,4 +92,9 @@ tags:
 media: https://raw.githubusercontent.com/bercly0b/rtg/main/docs/assets/readme-demo.gif
 logo: https://raw.githubusercontent.com/bercly0b/rtg/main/docs/assets/logo/rtg-logo-tile-512.png
 updated: '2026-12-24'
+repo_stars: 32
+repo_updated: "2026-12-24"
+repo_created: "2026-02-16"
+repo_release: "v0.3.0"
+repo_release_date: "2026-12-24"
 ---
