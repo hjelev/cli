@@ -9,9 +9,12 @@ import { PAGE_SIZE, MIN_INDEXABLE_LISTINGS } from '../../../lib/config';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CategoryNav from '../../../components/CategoryNav.astro';
 import ToolCard from '../../../components/ToolCard.astro';
+import ListingFilters from '../../../components/ListingFilters.astro';
 import Pagination from '../../../components/Pagination.astro';
 import TileIcon from '../../../components/TileIcon.astro';
-import { itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
+import GuideLinks from '../../../components/GuideLinks.astro';
+import { guidesForCategory } from '../../../lib/guides';
+import { categoryHeading, hubOgImage, itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
 
 export const getStaticPaths = (async ({ paginate }) => {
 	const tools = await getCollection('tools');
@@ -24,13 +27,13 @@ export const getStaticPaths = (async ({ paginate }) => {
 		const description = categories.find((entry) => entry.id === slug)?.data.description;
 		return paginate(sortForListing(list), {
 			params: { category: slug },
-			props: { category, description, reservedSlugs },
+			props: { category, description, reservedSlugs, guides: guidesForCategory(category, tools), languages: [...new Set(list.map((tool) => tool.data.language))].sort() },
 			pageSize: PAGE_SIZE,
 		});
 	});
 }) satisfies GetStaticPaths;
 
-const { page, category, description, reservedSlugs } = Astro.props;
+const { page, category, description, reservedSlugs, guides, languages } = Astro.props;
 const metaDescription = pagedDescription(
 	description ?? `${page.total} ${category} command-line tools, including ${sampleNames(page.data)}.`,
 	page.currentPage,
@@ -39,9 +42,10 @@ const metaDescription = pagedDescription(
 ---
 
 <BaseLayout
-	title={pageTitle(`${category} CLI Tools`, page.currentPage)}
+	title={pageTitle(categoryHeading(category), page.currentPage)}
 	description={metaDescription}
 	jsonLd={[itemListLd(page.data, page.start)]}
+	ogImage={hubOgImage('categories', slugify(category))}
 	editHref={`/categories/${slugify(category)}/edit/`}
 	noindex={page.total < MIN_INDEXABLE_LISTINGS}
 	breadcrumb={[{ label: 'Categories', href: '/categories/' }, { label: category }]}
@@ -49,7 +53,7 @@ const metaDescription = pagedDescription(
 	<header class="page-head tile-hero">
 		<TileIcon kind="category" slug={slugify(category)} size={88} />
 		<div>
-			<h1>{category}</h1>
+			<h1>{categoryHeading(category)}</h1>
 			{description && <p class="entity-description">{description}</p>}
 			<p class="tagline">{page.total} tool{page.total === 1 ? '' : 's'} in this category</p>
 		</div>
@@ -58,8 +62,11 @@ const metaDescription = pagedDescription(
 	<div class="browse-layout">
 		<CategoryNav current={category} />
 		<div>
+			<ListingFilters category={category} languages={languages} />
 			<ul id="tool-grid">{page.data.map((tool) => <ToolCard tool={tool} reservedSlugs={reservedSlugs} />)}</ul>
+			<ul id="search-results" hidden></ul>
 			<Pagination page={page} />
+			{page.currentPage === 1 && <GuideLinks {...guides} />}
 		</div>
 	</div>
 </BaseLayout>

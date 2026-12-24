@@ -1,10 +1,16 @@
 ---
 name: forgit
 category: Git
-short_description: ':zzz: A utility tool powered by fzf for using git interactively.'
+short_description: 💤 A utility tool powered by fzf for using git interactively.
 description: >-
-  This tool is designed to help you use git more efficiently. It's lightweight
-  and easy to use.
+  forgit is a shell tool that turns everyday git commands into interactive menus
+  powered by fzf.  
+
+  Fuzzy-search and preview diffs, logs, branches and stashes live in the
+  terminal, then stage, check out, cherry-pick or rebase with a keypress.  
+
+  It works with bash, zsh and fish, either through short aliases like ga, glo
+  and gd or as a git forgit subcommand.
 repository_url: https://github.com/wfxr/forgit
 author: wfxr
 license: MIT
@@ -37,12 +43,13 @@ tags:
   - zsh
   - zsh-plugin
 media: https://raw.githubusercontent.com/wfxr/i/master/forgit-glo.png
-logo: https://avatars.githubusercontent.com/u/6105425?v=4
-updated: '2026-08-21'
-repo_stars: 5102
-repo_stars_recent: 6
-repo_updated: "2026-12-02"
+logo: https://fav.farm/%F0%9F%92%A4
+updated: '2026-12-10'
+repo_stars: 5101
+repo_stars_recent: 1
+repo_updated: "2026-12-23"
 repo_created: "2017-11-15"
 repo_release: "26.11.0"
 repo_release_date: "2026-11-01"
+comments: []
 ---

@@ -2,8 +2,7 @@
 name: cleecode
 category: Text Editors
 short_description: >-
-  CleeCode: a terminal IDE written in Rust — micro-style editor, file tree,
-  integrated terminals, syntax highlighting, classic drop-down menu
+  A terminal IDE written in Rust: micro-style editor, file tree, integrated terminals, syntax highlighting, classic drop-down menus
 description: >-
   An editor, a file tree and real terminals in one window. Written in Rust,
   driven from the keyboard, with the mouse as an alternative rather than the
@@ -39,9 +38,9 @@ media: https://cleecode.marunja.com/assets/demo.gif
 logo: https://cleecode.marunja.com/icon-180.png
 updated: '2026-09-05'
 repo_stars: 93
-repo_stars_recent: 2
-repo_updated: "2026-12-07"
+repo_stars_recent: 0
+repo_updated: "2026-12-21"
 repo_created: "2026-07-31"
-repo_release: "v0.30.2"
-repo_release_date: "2026-11-19"
+repo_release: "v0.30.3"
+repo_release_date: "2026-12-10"
 ---

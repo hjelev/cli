@@ -2,8 +2,7 @@
 name: durdraw
 category: Fun & Eye Candy
 short_description: >-
-  Versatile ASCII and ANSI Art text editor for drawing in the Linux/Unix/macOS
-  terminal, with animation, 256 and 16 colors, Unicode and CP437,
+  Versatile ASCII and ANSI art editor for the Linux/Unix/macOS terminal, with animation, 256 and 16 colors, Unicode and CP437
 description: >-
   durdraw is an animated ASCII and ANSI art editor designed for modern Unix-like
   terminal emulators.
@@ -61,9 +60,9 @@ tags:
 media: https://durdraw.org/durdraw-0.28-demo.gif
 logo: https://avatars.githubusercontent.com/u/305736280?s=200&v=4
 updated: '2026-11-01'
-repo_stars: 1878
-repo_stars_recent: 9
-repo_updated: "2026-12-06"
+repo_stars: 1882
+repo_stars_recent: 4
+repo_updated: "2026-12-16"
 repo_created: "2014-03-28"
 repo_release: "0.31.1"
 repo_release_date: "2026-10-19"

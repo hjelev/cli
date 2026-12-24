@@ -36,10 +36,10 @@ tags:
   - tui
   - tui-go
 media: https://raw.githubusercontent.com/Adembc/lazyssh/main/docs/list%20server.png
-logo: https://raw.githubusercontent.com/Adembc/lazyssh/main/docs/logo.png
+logo: https://cli.masoko.net/uploads/lazyssh/logo.webp
 updated: '2026-10-25'
-repo_stars: 4033
-repo_stars_recent: 17
+repo_stars: 4048
+repo_stars_recent: 15
 repo_updated: "2025-10-09"
 repo_created: "2025-08-13"
 repo_release: "v0.3.0"

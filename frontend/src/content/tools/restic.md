@@ -1,6 +1,6 @@
 ---
 name: restic
-category: File Management
+category: Backup, Sync & Transfer
 short_description: Fast, secure, efficient backup program
 description: >-
   Secure backup program: Fast, efficient, and cryptographically secure backup
@@ -62,9 +62,9 @@ tags:
 media: https://asciinema.org/a/23554
 logo: https://restic.net/apple-touch-icon-144-precomposed.png
 updated: '2026-11-18'
-repo_stars: 37814
-repo_stars_recent: 391
-repo_updated: "2026-12-02"
+repo_stars: 38150
+repo_stars_recent: 306
+repo_updated: "2026-12-24"
 repo_created: "2014-04-27"
 repo_release: "v0.20.0"
 repo_release_date: "2026-11-19"

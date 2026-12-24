@@ -1,9 +1,8 @@
 ---
 name: rclone
-category: File Management
+category: Backup, Sync & Transfer
 short_description: >-
-  "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One
-  Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azur
+  "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, OneDrive, Azure Blob and many more
 description: >-
   A feature-rich command-line program acting as an "rsync for cloud storage,"
   supporting dozens of providers like S3, Google Drive, and Dropbox.  
@@ -65,10 +64,10 @@ tags:
   - webdav
 logo: https://rclone.org/img/rclone-32x32.png
 updated: '2026-09-05'
-repo_stars: 61623
-repo_stars_recent: 394
-repo_updated: "2026-12-08"
+repo_stars: 61919
+repo_stars_recent: 259
+repo_updated: "2026-12-21"
 repo_created: "2014-03-16"
-repo_release: "v1.76.0"
-repo_release_date: "2026-11-06"
+repo_release: "v1.76.1"
+repo_release_date: "2026-12-09"
 ---

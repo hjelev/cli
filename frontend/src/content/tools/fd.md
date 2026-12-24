@@ -59,9 +59,9 @@ tags:
 media: https://raw.githubusercontent.com/sharkdp/fd/master/doc/screencast.svg
 logo: https://avatars.githubusercontent.com/u/4209276?v=4
 updated: '2026-11-15'
-repo_stars: 45481
-repo_stars_recent: 306
-repo_updated: "2026-12-07"
+repo_stars: 45568
+repo_stars_recent: 76
+repo_updated: "2026-12-21"
 repo_created: "2017-05-09"
 repo_release: "v10.5.2"
 repo_release_date: "2026-11-07"

@@ -1,3 +1,4 @@
+import { clipWords } from './text';
 export type RepoHost = 'github' | 'codeberg';
 
 export function parseRepoUrl(url: string): { host: RepoHost; owner: string; repo: string } | null {
@@ -58,7 +59,7 @@ async function fetchGitHubAutofill(token: string | null, owner: string, repo: st
 
 	return {
 		name: data.name,
-		short_description: description?.slice(0, 140),
+		short_description: description && clipWords(description, 140),
 		description,
 		website: data.homepage?.trim() || undefined,
 		author: data.owner.login,
@@ -91,7 +92,7 @@ async function fetchCodebergAutofill(owner: string, repo: string): Promise<RepoA
 
 	return {
 		name: data.name,
-		short_description: description?.slice(0, 140),
+		short_description: description && clipWords(description, 140),
 		description,
 		website: data.website?.trim() || undefined,
 		author: data.owner.login,

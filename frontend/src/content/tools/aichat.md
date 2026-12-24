@@ -2,8 +2,7 @@
 name: aichat
 category: AI
 short_description: >-
-  All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools &
-  Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, a
+  All-in-one LLM CLI tool with shell assistant, chat REPL, RAG, AI tools and agents, for OpenAI, Claude, Gemini, Ollama and more
 description: >-
   aichat is an all-in-one Rust-based CLI tool that unifies dozens of LLM
   providers into a single terminal workflow for chat, shell command generation,
@@ -54,8 +53,8 @@ tags:
 media: https://cli.masoko.net/uploads/aichat/media.png
 logo: https://avatars.githubusercontent.com/u/4012553?v=4
 updated: '2026-11-28'
-repo_stars: 10641
-repo_stars_recent: 29
+repo_stars: 10670
+repo_stars_recent: 27
 repo_updated: "2026-02-23"
 repo_created: "2023-03-03"
 repo_release: "v0.30.0"

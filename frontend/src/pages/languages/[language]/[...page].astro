@@ -8,7 +8,7 @@ import { PAGE_SIZE, MIN_INDEXABLE_LISTINGS } from '../../../lib/config';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ToolCard from '../../../components/ToolCard.astro';
 import Pagination from '../../../components/Pagination.astro';
-import { itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
+import { hubOgImage, itemListLd, pageTitle, pagedDescription, sampleNames } from '../../../lib/seo';
 import LanguageTile from '../../../components/LanguageTile.astro';
 
 export const getStaticPaths = (async ({ paginate }) => {
@@ -48,6 +48,7 @@ const { page, language, description, reservedSlugs } = Astro.props;
 		page.lastPage,
 	)}
 	jsonLd={[itemListLd(page.data, page.start)]}
+	ogImage={hubOgImage('languages', Astro.params.language!)}
 	editHref={`/languages/${slugify(language)}/edit/`}
 	noindex={page.total < MIN_INDEXABLE_LISTINGS}
 	breadcrumb={[{ label: 'Languages', href: '/languages/' }, { label: language }]}

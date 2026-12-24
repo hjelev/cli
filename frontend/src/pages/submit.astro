@@ -2,11 +2,12 @@
 import ToolForm from '../components/ToolForm.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { renderBadge } from '../lib/badge';
+import { MIN_REPO_STARS } from '../lib/repo-stars';
 ---
 
 <BaseLayout title="Submit a tool — The Terminal Index" noindex narrow>
 	<h1>Submit a tool</h1>
-	<p class="form-note" id="submit-intro">Sign in with GitHub to submit a tool. Submitting opens a pull request from your own fork.</p>
+	<p class="form-note" id="submit-intro">Sign in with GitHub to submit a tool. Submitting opens a pull request from your own fork. The tool's repository needs at least {MIN_REPO_STARS} stars.</p>
 
 	<section id="submit-success" hidden>
 		<p id="submit-success-message" role="status"></p>
@@ -48,6 +49,7 @@ import { renderBadge } from '../lib/badge';
 		import { getStoredToken, redirectToGitHubSignIn, signOut, fetchGitHubUser } from '../lib/github-auth';
 		import { fetchRepoAutofill } from '../lib/github-repo';
 		import { submitTool } from '../lib/github-submit';
+		import { fetchListingSuggestion } from '../lib/suggest';
 		import { TARGET_OWNER } from '../lib/config';
 		import { toolFormSchema } from '../lib/schema';
 		import {
@@ -56,6 +58,7 @@ import { renderBadge } from '../lib/badge';
 			initInstallationRows,
 			initPreview,
 			initUploadToggles,
+			requireImages,
 			setUploadsAllowed,
 			readCandidate,
 			resetInstallationRows,
@@ -78,7 +81,16 @@ import { renderBadge } from '../lib/badge';
 
 		initInstallationRows(installationRows, addInstallationRowBtn);
 		initUploadToggles(form);
-		initAutofill(form, (host, owner, repo) => fetchRepoAutofill(getStoredToken(), host, owner, repo));
+		// AI suggestions are reserved for the repo owner; set once signed in.
+		let canSuggest = false;
+		initAutofill(
+			form,
+			(host, owner, repo) => fetchRepoAutofill(getStoredToken(), host, owner, repo),
+			(host, owner, repo) => {
+				const token = getStoredToken();
+				return canSuggest && token ? fetchListingSuggestion(token, host, owner, repo) : null;
+			},
+		);
 		initPreview(form, previewDialog);
 
 		document.getElementById('sign-in-btn')?.addEventListener('click', () => {
@@ -101,7 +113,10 @@ import { renderBadge } from '../lib/badge';
 			try {
 				const user = await fetchGitHubUser(token);
 				signedInAs.textContent = `Signed in as @${user.login}`;
-				setUploadsAllowed(form, user.login.toLowerCase() === TARGET_OWNER.toLowerCase());
+				const isOwner = user.login.toLowerCase() === TARGET_OWNER.toLowerCase();
+				setUploadsAllowed(form, isOwner);
+				if (!isOwner) requireImages(form);
+				canSuggest = isOwner;
 				signedOutSection.hidden = true;
 				signedInSection.hidden = false;
 			} catch {

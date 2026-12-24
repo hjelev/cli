@@ -40,10 +40,10 @@ tags:
 media: https://github.com/mpryor/nothing-less/raw/main/docs/assets/demo.webp
 logo: https://cli.masoko.net/uploads/nothing-less/logo.png
 updated: '2026-07-12'
-repo_stars: 287
-repo_stars_recent: 0
-repo_updated: "2026-05-08"
+repo_stars: 288
+repo_stars_recent: 1
+repo_updated: "2026-12-22"
 repo_created: "2025-09-17"
-repo_release: "1.17.0"
-repo_release_date: "2026-05-08"
+repo_release: "2.2.0"
+repo_release_date: "2026-12-22"
 ---

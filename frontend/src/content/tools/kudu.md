@@ -27,11 +27,11 @@ tags:
 media: https://vhs.charm.sh/vhs-ZWwzVXQeM183nMda585zA.gif
 logo: https://avatars.githubusercontent.com/u/57548585?v=4
 updated: '2026-10-30'
-repo_stars: 214
-repo_stars_recent: 2
-repo_updated: "2026-11-27"
+repo_stars: 221
+repo_stars_recent: 7
+repo_updated: "2026-12-20"
 repo_created: "2026-07-27"
-repo_release: "v0.6.0"
-repo_release_date: "2026-11-01"
+repo_release: "v0.6.1"
+repo_release_date: "2026-12-20"
 comments: []
 ---

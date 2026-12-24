@@ -1,6 +1,6 @@
 import rss from '@astrojs/rss';
 import type { APIRoute } from 'astro';
-import { marked } from 'marked';
+import { renderMarkdown } from '../lib/markdown';
 import { getCollection } from 'astro:content';
 import { sortByUpdated } from '../lib/tools';
 
@@ -19,7 +19,7 @@ export const GET: APIRoute = async (context) => {
 			title: `${tool.data.name}: ${tool.data.short_description}`,
 			link: `/tools/${tool.id}/`,
 			pubDate: new Date(tool.data.updated!),
-			description: marked.parse(tool.data.description, { async: false }),
+			description: renderMarkdown(tool.data.description),
 			categories: [tool.data.category, ...tool.data.tags],
 		})),
 	});

@@ -350,6 +350,11 @@ function starsAtWindowStart(): Map<string, number> {
 	return snapshot;
 }
 
+// --new-only: sync just the listings that have never been synced (no
+// repo_stars yet), so a freshly merged submission gets its stats right away
+// without refetching every repo. repo_stars_recent is left to the nightly run.
+const newOnly = process.argv.includes('--new-only');
+
 const files = fs.readdirSync(toolsDir).filter((file) => file.endsWith('.md'));
 
 const toolFiles: ToolFile[] = [];
@@ -364,6 +369,8 @@ for (const file of files) {
 		console.warn(`⚠️  ${file}: repository_url is not a github.com, codeberg.org, or gitlab.com URL, skipping`);
 		continue;
 	}
+
+	if (newOnly && data.repo_stars !== undefined) continue;
 
 	toolFiles.push({ file, fullPath, host: parsed.host, owner: parsed.owner, repo: parsed.repo, badge: data.repo_badge === true });
 }
@@ -390,7 +397,7 @@ for (const [file, repoStats] of gitlabStats) {
 	stats.set(file, repoStats);
 }
 
-const pastStars = starsAtWindowStart();
+const pastStars = newOnly ? new Map<string, number>() : starsAtWindowStart();
 
 let updatedCount = 0;
 for (const tool of toolFiles) {

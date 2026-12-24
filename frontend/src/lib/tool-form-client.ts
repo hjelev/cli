@@ -1,5 +1,6 @@
 import type { RepoAutofillData, RepoHost } from './github-repo';
 import { parseRepoUrl } from './github-repo';
+import type { ListingSuggestion } from './suggest';
 import { INSTALL_METHODS } from './schema';
 import { renderToolPreview } from './tool-preview-render';
 import { validateUploadFile, type UploadableField } from './upload';
@@ -212,8 +213,8 @@ export function extractUploadFiles(form: HTMLFormElement): Partial<Record<Upload
 	return result;
 }
 
-// File uploads are reserved for the repo owner; everyone else can only link
-// to an image/video URL. The toggles ship hidden and are revealed once the
+// File uploads and repo autofill are reserved for the repo owner; everyone else
+// can only link to an image/video URL. Owner-only controls ship hidden and are revealed once the
 // signed-in user is confirmed to be the owner. When disallowed, both fields
 // are forced back to "url" so no stale upload selection can be submitted.
 export function setUploadsAllowed(form: HTMLFormElement, allowed: boolean): void {
@@ -229,6 +230,20 @@ export function setUploadsAllowed(form: HTMLFormElement, allowed: boolean): void
 		}
 		const fileInput = form.elements.namedItem(`${field}_file`) as HTMLInputElement | null;
 		if (fileInput) fileInput.value = '';
+	}
+}
+
+// New submissions from anyone but the repo owner must include a logo and a
+// screenshot/demo. Both fields ship marked optional; the submit page calls
+// this once the signed-in user is known not to be the owner.
+export function requireImages(form: HTMLFormElement): void {
+	form.querySelectorAll<HTMLElement>('[data-image-field]').forEach((field) => {
+		field.classList.remove('optional');
+		field.querySelector('[data-optional-label]')?.remove();
+	});
+	for (const field of UPLOADABLE_FIELDS) {
+		const input = form.elements.namedItem(field);
+		if (input instanceof HTMLInputElement) input.required = true;
 	}
 }
 
@@ -362,17 +377,25 @@ export function initPreview(form: HTMLFormElement, dialog: HTMLDialogElement): v
 // Wires the "Autofill from repo" button: parses the repository URL field,
 // fetches repo metadata (caller supplies `fetchInfo`, typically
 // fetchRepoAutofill bound to the current auth token), and overwrites the
-// fields the repo host can supply. `category`, `installation`, and
-// `platforms` have no reliable repo-host source and are left for the user to
-// fill in.
+// fields the repo host can supply. `installation` and `platforms` have no
+// reliable repo-host source and are left for the user to fill in. When
+// `fetchSuggestion` is supplied, it then drafts `description` and `category`
+// (returning null skips this); a category the user picked by hand is kept.
 export function initAutofill(
 	form: HTMLFormElement,
 	fetchInfo: (host: RepoHost, owner: string, repo: string) => Promise<RepoAutofillData>,
+	fetchSuggestion?: (host: RepoHost, owner: string, repo: string) => Promise<ListingSuggestion> | null,
 ): void {
 	const btn = form.querySelector<HTMLButtonElement>('#autofill-btn');
 	const status = form.querySelector<HTMLElement>('#autofill-status');
 	const urlInput = form.elements.namedItem('repository_url');
 	if (!btn || !(urlInput instanceof HTMLInputElement)) return;
+
+	const category = form.elements.namedItem('category');
+	const description = form.elements.namedItem('description');
+	let categoryPicked = false;
+	if (category instanceof HTMLSelectElement) category.addEventListener('change', () => (categoryPicked = true));
+	form.addEventListener('reset', () => (categoryPicked = false));
 
 	btn.addEventListener('click', async () => {
 		const parsed = parseRepoUrl(urlInput.value);
@@ -394,7 +417,26 @@ export function initAutofill(
 			setFieldValue(form, 'license', data.license);
 			setFieldValue(form, 'language', data.language);
 			if (data.tags.length) setFieldValue(form, 'tags', data.tags.join(', '));
-			if (status) status.textContent = 'Auto-filled from repository. Review before submitting.';
+
+			const pending = fetchSuggestion?.(parsed.host, parsed.owner, parsed.repo);
+			if (!pending) {
+				if (status) status.textContent = 'Auto-filled from repository. Review before submitting.';
+				return;
+			}
+
+			if (status) status.textContent = 'Writing a description and picking a category…';
+			const draftedOver = description instanceof HTMLTextAreaElement ? description.value : '';
+			try {
+				const suggestion = await pending;
+				// Keep anything the user typed or picked while waiting.
+				if (description instanceof HTMLTextAreaElement && description.value === draftedOver) {
+					description.value = suggestion.description;
+				}
+				if (category instanceof HTMLSelectElement && !categoryPicked) category.value = suggestion.category;
+				if (status) status.textContent = 'Auto-filled, with an AI-written description and category. Review before submitting.';
+			} catch {
+				if (status) status.textContent = 'Auto-filled from repository, but the AI description failed. Fill in the description and category yourself.';
+			}
 		} catch (error) {
 			if (status) status.textContent = error instanceof Error ? error.message : 'Could not fetch repository info.';
 		} finally {

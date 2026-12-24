@@ -447,7 +447,7 @@ button[type='submit']:hover,
 	display: grid;
 	place-items: center;
 	height: 100%;
-	background: #9ccfb2; /* sage: white logos stay visible */
+	background: #d9dedb; /* light gray, a touch darker than white so white logos stay visible */
 	border-radius: 20px;
 	transition: scale 0.15s ease;
 }
@@ -537,6 +537,10 @@ button[type='submit']:hover,
 	display: flex;
 	flex-wrap: wrap;
 	gap: 0.5rem;
+}
+
+.pagination + .man-section {
+	margin-top: 3rem;
 }
 
 .guide-links a {
@@ -731,7 +735,7 @@ span.tool-logo {
 	gap: 0.25rem 0.6rem;
 }
 
-.tool-card h2 {
+.tool-card :is(h2, h3) {
 	font-size: 1.125rem;
 	font-weight: 700;
 	letter-spacing: -0.015em;
@@ -1245,6 +1249,87 @@ a.chip:hover {
 	border-radius: var(--radius);
 }
 
+/* Still of a heavy demo; the button covers it and swaps in the original. */
+.media-poster {
+	position: relative;
+	width: fit-content;
+	overflow: hidden;
+}
+
+.media-poster img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+.media-play {
+	position: absolute;
+	inset: 0;
+	display: grid;
+	place-items: center;
+	width: 100%;
+	padding: 0;
+	border: 0;
+	border-radius: inherit;
+	background: rgb(0 0 0 / 0.25);
+	color: var(--pine-fg);
+	font: inherit;
+	cursor: pointer;
+}
+
+.media-play:focus-visible {
+	outline-offset: -4px;
+}
+
+.media-play-label,
+.media-full {
+	padding: 0.5rem 1rem;
+	border: 1px solid var(--pine-green);
+	border-radius: var(--radius-sm);
+	background: var(--pine);
+	color: var(--pine-fg);
+	font-weight: 600;
+}
+
+.media-play:hover .media-play-label,
+.media-full:hover {
+	background: var(--pine-hi);
+}
+
+.media-play:not([data-state='loading'], [data-state='playing']) .media-play-label::before {
+	content: '▶' / '';
+	margin-right: 0.5rem;
+	color: var(--pine-green);
+}
+
+/* While it plays, keep the picture clear: the stop label shows on hover/focus. */
+.media-play[data-state='playing'] {
+	place-items: end;
+	padding: 0.75rem;
+	background: none;
+}
+
+.media-play[data-state='playing'] .media-play-label {
+	opacity: 0;
+}
+
+.media-play[data-state='playing']:is(:hover, :focus-visible) .media-play-label {
+	opacity: 1;
+}
+
+@media (hover: none) {
+	.media-play[data-state='playing'] .media-play-label {
+		opacity: 0.85;
+	}
+}
+
+.media-full {
+	position: absolute;
+	right: 0.75rem;
+	bottom: 0.75rem;
+	font-size: 0.875rem;
+}
+
 .media-embed {
 	width: 100%;
 	height: auto;
@@ -1752,8 +1837,27 @@ dd {
 		scroll-padding-top: 1rem;
 	}
 
+	/* brand and Submit, then a full-width search, then the sections */
+	.site-actions {
+		display: contents;
+	}
+
+	.site-actions .btn {
+		margin-left: auto;
+	}
+
+	.site-search {
+		order: 2;
+		flex: 0 0 100%;
+	}
+
+	.site-search input {
+		width: 100%;
+		padding: 0.55rem 0.85rem;
+		font-size: 1rem; /* iOS zooms the page into fields under 16px */
+	}
+
 	/* GitHub stays in the footer; tags stay on the tool page */
-	.site-search,
 	.site-header .icon-link,
 	.btn-more,
 	.logo-wall,
@@ -1803,6 +1907,15 @@ dd {
 
 	#sort-filter {
 		grid-column: 1 / -1;
+	}
+
+	/* category pages: only two selects, so no toggle */
+	.filters.compact .filter-selects {
+		display: grid;
+	}
+
+	.filters.compact #language-filter + #sort-filter {
+		grid-column: auto;
 	}
 
 	.tool-card > a {
@@ -1876,4 +1989,192 @@ dd {
 	.logo-wall a {
 		transition: none;
 	}
+}
+
+/* One-line lead under a section heading (e.g. a tool page's alternatives). */
+.section-intro {
+	max-width: 70ch;
+	margin: 0 0 1rem;
+	color: var(--fg-dim);
+	text-wrap: pretty;
+}
+
+/* "Which should you pick?" on alternatives and collection pages. */
+.guide-picks {
+	display: grid;
+	gap: 0.55rem;
+	max-width: 70ch;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	color: var(--fg-dim);
+	text-wrap: pretty;
+}
+
+.guide-picks a {
+	color: var(--fg);
+	font-weight: 700;
+	text-decoration: underline;
+	text-decoration-color: var(--border-strong);
+	text-underline-offset: 0.2em;
+}
+
+.guide-picks a:hover {
+	text-decoration-color: currentColor;
+}
+
+/* Side-by-side table on alternatives and collection pages. */
+.compare-scroll {
+	max-width: 100%;
+	overflow-x: auto;
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+}
+
+.compare-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.925rem;
+}
+
+.compare-table :where(th, td) {
+	padding: 0.55rem 0.8rem;
+	text-align: left;
+	vertical-align: top;
+	border-bottom: 1px solid var(--border);
+}
+
+.compare-table tbody tr:last-child :where(th, td) {
+	border-bottom: 0;
+}
+
+.compare-table thead th {
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	color: var(--fg-dim);
+	white-space: nowrap;
+	background: var(--panel-hi);
+}
+
+.compare-table tbody th {
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.compare-table td:nth-child(2) {
+	min-width: 18rem;
+	color: var(--fg-dim);
+}
+
+.compare-table .num {
+	text-align: right;
+	white-space: nowrap;
+}
+
+.compare-table code {
+	white-space: nowrap;
+}
+
+/* Too narrow for six columns: each row becomes a block with the name and
+   stars, then the description, language and platforms, and install command. */
+@media (max-width: 1160px) {
+	.compare-table,
+	.compare-table tbody {
+		display: block;
+	}
+
+	.compare-table thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+	}
+
+	.compare-table tbody tr {
+		display: grid;
+		grid-template-columns: auto minmax(0, 1fr) auto;
+		gap: 0.3rem 0;
+		padding: 0.85rem 1rem;
+		border-bottom: 1px solid var(--border);
+	}
+
+	.compare-table tbody tr:last-child {
+		border-bottom: 0;
+	}
+
+	.compare-table tbody :where(th, td) {
+		grid-column: 1 / -1;
+		min-width: 0;
+		padding: 0;
+		border: 0;
+	}
+
+	.compare-table tbody th {
+		grid-area: 1 / 1 / auto / 3;
+		font-size: 1rem;
+		white-space: normal;
+	}
+
+	.compare-table tbody .num {
+		grid-area: 1 / 3;
+		color: var(--amber-text);
+		font-weight: 600;
+	}
+
+	.compare-table .num:not(.none)::before {
+		content: '★ ' / '';
+	}
+
+	.compare-table .num.none {
+		display: none;
+	}
+
+	.compare-table td:nth-child(2) {
+		min-width: 0;
+	}
+
+	.compare-table td:nth-child(3) {
+		grid-column: 1;
+	}
+
+	.compare-table td:nth-child(4) {
+		grid-column: 2 / -1;
+	}
+
+	.compare-table td:nth-child(4)::before {
+		content: '·' / '';
+		margin-inline: 0.5rem;
+	}
+
+	.compare-table td:is(:nth-child(3), :nth-child(4)) {
+		font-size: 0.85rem;
+		color: var(--fg-faint);
+	}
+
+	.compare-table code {
+		white-space: normal;
+		overflow-wrap: anywhere;
+	}
+}
+
+/* Hand-written "In short" summary above a tool's README-derived description. */
+.tool-blurb {
+	max-width: 70ch;
+	margin: 0 0 1.25rem;
+	padding: 0.85rem 1.1rem;
+	font-size: 1.02rem;
+	line-height: 1.6;
+	background: var(--panel-hi);
+	border-left: 3px solid var(--accent-green);
+	border-radius: 0 var(--radius) var(--radius) 0;
+	text-wrap: pretty;
+}
+
+/* "2 comments" in a card's meta line. */
+.tool-meta .comment-count {
+	color: var(--accent-green);
+	font-weight: 600;
 }

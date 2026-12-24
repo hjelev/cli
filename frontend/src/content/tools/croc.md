@@ -1,6 +1,6 @@
 ---
 name: croc
-category: File Management
+category: Backup, Sync & Transfer
 short_description: Easily and securely send things from one computer to another 🐊 📦
 description: >-
   Command-line file transfer: Securely and easily send files and folders
@@ -57,11 +57,11 @@ tags:
 media: https://github.com/schollz/croc/raw/main/src/install/customization.gif
 logo: https://cli.masoko.net/uploads/croc/logo.png
 updated: '2026-11-24'
-repo_stars: 41124
-repo_stars_recent: 92
-repo_updated: "2026-12-08"
+repo_stars: 41252
+repo_stars_recent: 114
+repo_updated: "2026-12-23"
 repo_created: "2017-10-17"
-repo_release: "v11.7.2"
-repo_release_date: "2026-12-07"
+repo_release: "v11.7.5"
+repo_release_date: "2026-12-21"
 comments: []
 ---

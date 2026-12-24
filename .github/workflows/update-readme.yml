@@ -1,5 +1,10 @@
 name: Update README
 
+# Runs on every merge that touches a listing. Besides regenerating the
+# README, it fills in repo stats (stars, dates, release, badge) for listings
+# that have never been synced, so a new submission doesn't wait for the
+# nightly sync-github-stats.yml run.
+
 on:
   push:
     branches: [master]
@@ -9,13 +14,23 @@ on:
 
 permissions:
   contents: write
+  actions: write
+
+# Shared with sync-github-stats.yml: both commit to master, so serialize them.
+concurrency:
+  group: content-bot-commits
+  cancel-in-progress: false
 
 jobs:
   update-readme:
     runs-on: ubuntu-latest
     steps:
+      # Check out the branch tip, not the triggering commit, so a run that
+      # waited behind another one sees that run's commit.
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Setup Node
         uses: actions/setup-node@v6
@@ -28,18 +43,49 @@ jobs:
         working-directory: frontend
         run: npm ci
 
+      - name: Sync GitHub stats for new listings
+        id: stats
+        working-directory: frontend
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          npx tsx scripts/sync-github-stats.ts --new-only
+          if git diff --quiet -- src/content/tools; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Generate README
         working-directory: frontend
         run: npx tsx scripts/generate-readme.ts
 
       - name: Commit and push if changed
+        id: commit
         run: |
-          if git diff --quiet -- README.md; then
-            echo "README.md is already up to date."
+          if git diff --quiet -- frontend/src/content/tools README.md; then
+            echo "README.md and listing stats are already up to date."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "Update README tool list"
+          git add frontend/src/content/tools README.md
+          if [ "${{ steps.stats.outputs.changed }}" = "true" ]; then
+            git commit -m "Sync GitHub stats for new listings and update README"
+          else
+            git commit -m "Update README tool list"
+          fi
+          # Other bot workflows (e.g. clean-orphan-uploads) may have pushed
+          # since checkout.
+          git pull --rebase
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # A push made with GITHUB_TOKEN doesn't trigger deploy.yml, and the
+      # deploy started by the merge itself built the listing without stats.
+      - name: Trigger deploy workflow
+        if: steps.commit.outputs.pushed == 'true' && steps.stats.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml

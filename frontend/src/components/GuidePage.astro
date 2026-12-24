@@ -1,8 +1,9 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import type { Guide } from '../lib/guides';
+import { resolveGuidePicks, type Guide } from '../lib/guides';
 import { getReservedSlugs } from '../lib/tag-filter';
-import { itemListLd, pageTitle } from '../lib/seo';
+import { fitDescription, hubOgImage, itemListLd, pageTitle, primaryInstallCommand } from '../lib/seo';
+import { stripLeadingEmoji } from '../lib/text';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ToolCard from './ToolCard.astro';
 import TileIcon from './TileIcon.astro';
@@ -19,11 +20,14 @@ interface Props {
 
 const { guide, tools, allTools, section, related } = Astro.props;
 const reservedSlugs = getReservedSlugs(allTools);
+const picks = resolveGuidePicks(guide, tools);
+const compactNumber = new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 });
 ---
 
 <BaseLayout
 	title={pageTitle(guide.title)}
-	description={`${guide.intro} ${tools.length} tools compared, including ${tools.slice(0, 3).map((tool) => tool.data.name).join(', ')}.`}
+	description={fitDescription(guide.intro, `${tools.length} tools compared, including ${tools.slice(0, 3).map((tool) => tool.data.name).join(', ')}.`)}
+	ogImage={hubOgImage(section, guide.slug)}
 	jsonLd={[itemListLd(tools)]}
 	breadcrumb={[{ label: section === 'collections' ? 'Collections' : 'Alternatives', href: `/${section}/` }, { label: guide.title }]}
 >
@@ -36,7 +40,55 @@ const reservedSlugs = getReservedSlugs(allTools);
 		</div>
 	</header>
 
-	<ul id="tool-grid">{tools.map((tool) => <ToolCard tool={tool} reservedSlugs={reservedSlugs} />)}</ul>
+	{picks.length > 0 && (
+		<section class="man-section">
+			<h2>{section === 'alternatives' ? 'Which should you pick?' : 'Where to start'}</h2>
+			<ul class="guide-picks">
+				{picks.map(({ tool, why }) => (
+					<li><a href={`/tools/${tool.id}/`}>{tool.data.name}</a> {why}</li>
+				))}
+			</ul>
+		</section>
+	)}
+
+	<section class="man-section">
+		<h2>At a glance</h2>
+		<div class="compare-scroll">
+			{/* Explicit roles: Safari drops table semantics when the narrow layout changes `display`. */}
+			<table class="compare-table" role="table">
+				<thead role="rowgroup">
+					<tr role="row">
+						<th scope="col" role="columnheader">Tool</th>
+						<th scope="col" role="columnheader">What it does</th>
+						<th scope="col" role="columnheader">Language</th>
+						<th scope="col" role="columnheader">Platforms</th>
+						<th scope="col" role="columnheader">Stars</th>
+						<th scope="col" role="columnheader">Install</th>
+					</tr>
+				</thead>
+				<tbody role="rowgroup">
+					{tools.map((tool) => {
+						const command = primaryInstallCommand(tool);
+						return (
+							<tr role="row">
+								<th scope="row" role="rowheader"><a href={`/tools/${tool.id}/`}>{tool.data.name}</a></th>
+								<td role="cell">{stripLeadingEmoji(tool.data.short_description)}</td>
+								<td role="cell">{tool.data.language}</td>
+								<td role="cell">{tool.data.platforms.join(', ') || '—'}</td>
+								<td role="cell" class:list={['num', { none: tool.data.repo_stars === undefined }]}>{tool.data.repo_stars !== undefined ? compactNumber.format(tool.data.repo_stars) : '—'}</td>
+								<td role="cell">{command ? <code>{command}</code> : tool.data.installation.map((entry) => entry.method).slice(0, 2).join(', ')}</td>
+							</tr>
+						);
+					})}
+				</tbody>
+			</table>
+		</div>
+	</section>
+
+	<section class="man-section">
+		<h2>{section === 'alternatives' ? `The ${tools.length} tools` : `All ${tools.length} tools`}</h2>
+		<ul id="tool-grid">{tools.map((tool) => <ToolCard tool={tool} reservedSlugs={reservedSlugs} headingLevel="h3" />)}</ul>
+	</section>
 
 	{related.length > 0 && (
 		<section class="man-section">

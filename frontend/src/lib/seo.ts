@@ -16,9 +16,38 @@ export function truncate(text: string, max: number): string {
 }
 
 // "<base> — The Terminal Index", with "— Page N" on paginated pages so every
-// URL in a paginated set has a distinct title.
+// URL in a paginated set has a distinct title. The site name is dropped when
+// it would push the title past TITLE_MAX (Google shows it above the result anyway).
 export function pageTitle(base: string, currentPage = 1): string {
-	return currentPage > 1 ? `${base} — Page ${currentPage} — ${SITE_NAME}` : `${base} — ${SITE_NAME}`;
+	const paged = currentPage > 1 ? `${base} — Page ${currentPage}` : base;
+	const branded = `${paged} — ${SITE_NAME}`;
+	return branded.length <= TITLE_MAX ? branded : paged;
+}
+
+// Heading and <title> for a category page. Most names read well with "CLI
+// Tools" after them; these already name a kind of tool, or don't.
+const CATEGORY_HEADINGS: Record<string, string> = {
+	'Development Tools': 'CLI Development Tools',
+	'HTTP & API Clients': 'HTTP & API Clients for the Terminal',
+	'Text Editors': 'CLI & TUI Text Editors',
+	Logs: 'CLI Tools for Logs',
+	'Shell & Terminal': 'Shell & Terminal Tools',
+	'Video & Images': 'Video & Image CLI Tools',
+	'Utilities & Other': 'CLI Utilities',
+};
+export const categoryHeading = (category: string): string => CATEGORY_HEADINGS[category] ?? `${category} CLI Tools`;
+
+// Max meta description length before Google cuts it off in results.
+const DESCRIPTION_MAX = 160;
+
+// `lead` followed by `tail`, shortening only the lead so the whole thing fits
+// in DESCRIPTION_MAX; the tail (counts, page numbers) is the part that differs
+// between pages, so it is kept whole whenever the lead can stay readable.
+export function fitDescription(lead: string, tail = ''): string {
+	if (!tail) return truncate(lead, DESCRIPTION_MAX);
+	const room = DESCRIPTION_MAX - tail.length - 1;
+	if (room < 60) return truncate(`${lead} ${tail}`, DESCRIPTION_MAX);
+	return `${truncate(lead, room)} ${tail}`;
 }
 
 // Max <title> length worth writing: Google shows roughly 60–70 chars. The
@@ -73,9 +102,10 @@ export function toolTitle(tool: Tool): string {
 	return `${name} — ${fitTagline(tagline, Math.max(20, TITLE_MAX - name.length - 3))}`;
 }
 
-// Appends " Page N of M." to a listing description on pages after the first.
+// Appends " Page N of M." to a listing description on pages after the first,
+// keeping the result within DESCRIPTION_MAX.
 export function pagedDescription(description: string, currentPage: number, lastPage: number): string {
-	return currentPage > 1 ? `${description} Page ${currentPage} of ${lastPage}.` : description;
+	return fitDescription(description, currentPage > 1 ? `Page ${currentPage} of ${lastPage}.` : '');
 }
 
 // "a, b, c and more" — a few names to make listing descriptions specific.
@@ -83,6 +113,10 @@ export function sampleNames(tools: Tool[], count = 3): string {
 	const names = tools.slice(0, count).map((tool) => tool.data.name);
 	return tools.length > count ? `${names.join(', ')} and more` : names.join(', ');
 }
+
+// Share card made by pages/og/[section]/[file].ts for a hub page.
+export const hubOgImage = (section: 'alternatives' | 'collections' | 'categories' | 'languages', slug: string) =>
+	`/og/${section}/${slug}.png`;
 
 export const toolUrl = (tool: Tool) => `${SITE_ORIGIN}/tools/${tool.id}/`;
 
@@ -99,13 +133,29 @@ export function itemListLd(tools: Tool[], offset = 0): Record<string, unknown> {
 	};
 }
 
+// The site's own logo, for Google's knowledge panel and site-name/logo
+// display. Google needs at least 112×112 and a crawlable URL.
+export function organizationLd(): Record<string, unknown> {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'Organization',
+		'@id': `${SITE_ORIGIN}/#organization`,
+		name: SITE_NAME,
+		url: `${SITE_ORIGIN}/`,
+		logo: { '@type': 'ImageObject', url: `${SITE_ORIGIN}/apple-touch-icon.png`, width: 180, height: 180 },
+		sameAs: ['https://github.com/hjelev/cli'],
+	};
+}
+
 export function websiteLd(description: string): Record<string, unknown> {
 	return {
 		'@context': 'https://schema.org',
 		'@type': 'WebSite',
 		name: SITE_NAME,
+		alternateName: 'cli.masoko.net',
 		url: `${SITE_ORIGIN}/`,
 		description,
+		publisher: { '@id': `${SITE_ORIGIN}/#organization` },
 		potentialAction: {
 			'@type': 'SearchAction',
 			target: { '@type': 'EntryPoint', urlTemplate: `${SITE_ORIGIN}/?q={search_term_string}` },
@@ -116,13 +166,19 @@ export function websiteLd(description: string): Record<string, unknown> {
 
 export function softwareLd(tool: Tool): Record<string, unknown> {
 	const { data } = tool;
+	const card = `${SITE_ORIGIN}/og/tools/${tool.id}.png`;
 	return {
 		'@context': 'https://schema.org',
 		'@type': 'SoftwareApplication',
 		name: data.name,
 		description: data.short_description,
 		url: toolUrl(tool),
-		image: `${SITE_ORIGIN}/og/tools/${tool.id}.png`,
+		// The tool's own logo first, so Google can pick it as the result's
+		// thumbnail (and index it in Images); the share card is the fallback.
+		image: data.logo
+			? [{ '@type': 'ImageObject', url: data.logo, caption: `${data.name} logo` }, card]
+			: card,
+		thumbnailUrl: data.logo ?? card,
 		applicationCategory: 'DeveloperApplication',
 		applicationSubCategory: data.category,
 		operatingSystem: data.platforms.join(', '),
@@ -134,6 +190,30 @@ export function softwareLd(tool: Tool): Record<string, unknown> {
 		...(data.repo_created && { dateCreated: data.repo_created }),
 		...(data.updated && { dateModified: data.updated }),
 		...(data.website && { sameAs: data.website }),
+		// GitHub stars as a like count. Stars carry no score, so they must not
+		// be turned into an aggregateRating (Google treats invented ratings as
+		// spammy markup).
+		...(data.repo_stars !== undefined && {
+			interactionStatistic: {
+				'@type': 'InteractionCounter',
+				interactionType: 'https://schema.org/LikeAction',
+				userInteractionCount: data.repo_stars,
+				description: 'GitHub stars',
+			},
+		}),
+		// Visitor comments shown on the page (newest few).
+		...(data.comments.length > 0 && {
+			commentCount: data.comments.length,
+			comment: [...data.comments]
+				.sort((a, b) => b.date.localeCompare(a.date))
+				.slice(0, 5)
+				.map((entry) => ({
+					'@type': 'Comment',
+					text: entry.body,
+					dateCreated: entry.date,
+					author: { '@type': 'Person', name: entry.user, url: `https://github.com/${entry.user}` },
+				})),
+		}),
 		downloadUrl: data.repository_url,
 		isAccessibleForFree: true,
 		offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -153,6 +233,12 @@ function installCommands(tool: Tool): string | undefined {
 		return command && command.length <= 40 && !command.includes('\n') ? [command] : [];
 	});
 	return commands.length > 0 ? commands.slice(0, 2).join(' or ') : undefined;
+}
+
+// The single most common short install command, for comparison tables;
+// undefined when every command is long or multi-line.
+export function primaryInstallCommand(tool: Tool): string | undefined {
+	return installCommands(tool)?.split(' or ')[0];
 }
 
 // Meta description for a tool page: the tagline plus the facts people search

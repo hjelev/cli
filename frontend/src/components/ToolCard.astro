@@ -11,9 +11,13 @@ import { RECENT_STARS_TITLE, formatRecentStars } from '../lib/trending';
 interface Props {
 	tool: CollectionEntry<'tools'>;
 	reservedSlugs: Set<string>;
+	// h2 on listing pages, where the cards sit right under the page's h1; h3
+	// where they sit under a section heading (e.g. a tool page's alternatives).
+	headingLevel?: 'h2' | 'h3';
 }
 
-const { tool, reservedSlugs } = Astro.props;
+const { tool, reservedSlugs, headingLevel = 'h2' } = Astro.props;
+const Heading = headingLevel;
 
 const repoStars = tool.data.repo_stars;
 const repoStarsLabel =
@@ -42,7 +46,7 @@ const hiddenTagCount = displayTags.length - shownTags.length;
 			: <span class="tool-logo" aria-hidden="true">{tool.data.name.slice(0, 1)}</span>}
 		<div class="tool-text">
 			<div class="tool-name">
-				<h2>{tool.data.name}</h2>
+				<Heading>{tool.data.name}</Heading>
 				{tool.data.repo_badge && <span class="badge-verified" title={VERIFIED_TITLE}>✓ verified</span>}
 			</div>
 			<p>{stripLeadingEmoji(tool.data.short_description)}</p>
@@ -51,6 +55,9 @@ const hiddenTagCount = displayTags.length - shownTags.length;
 				<span>{tool.data.category}</span>
 				{tool.data.repo_created && (
 					<span title={`Created ${tool.data.repo_created.slice(0, 10)}`}>{formatAge(tool.data.repo_created)}</span>
+				)}
+				{tool.data.comments.length > 0 && (
+					<span class="comment-count">{tool.data.comments.length} comment{tool.data.comments.length === 1 ? '' : 's'}</span>
 				)}
 				<ul class="tags">
 					{shownTags.map((tag) => (

@@ -2,8 +2,7 @@
 name: lazyjournal
 category: Logs
 short_description: >-
-  TUI for viewing logs from journald, auditd, file system, Docker and Podman
-  containers, Compose stacks and Kubernetes pods with support for l
+  TUI for viewing logs from journald, auditd, the file system, Docker and Podman containers, Compose stacks and Kubernetes pods
 description: >-
   TUI for viewing logs from journald, auditd, file system, Docker and Podman
   containers, Compose stacks and Kubernetes pods with support for log
@@ -51,14 +50,15 @@ tags:
   - podman
   - syslog
   - tui
-media: https://github.com/Lifailon/lazyjournal/raw/main/img/fuzzy.png
+media: https://github.com/Lifailon/lazyjournal/raw/main/img/demo.png
 logo: https://cli.masoko.net/uploads/lazyjournal/logo.png
-updated: '2026-07-13'
-repo_stars: 1463
-repo_stars_recent: 10
-repo_updated: "2026-12-08"
+updated: '2026-12-19'
+repo_stars: 1472
+repo_stars_recent: 8
+repo_updated: "2026-12-24"
 repo_created: "2024-11-12"
-repo_release: "0.8.8"
-repo_release_date: "2026-12-01"
+repo_release: "0.8.9"
+repo_release_date: "2026-12-15"
 repo_badge: true
+comments: []
 ---

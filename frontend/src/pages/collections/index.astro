@@ -1,13 +1,13 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { COLLECTIONS } from '../../lib/guides';
-import { pageTitle } from '../../lib/seo';
+import { fitDescription, pageTitle } from '../../lib/seo';
 import TileIcon from '../../components/TileIcon.astro';
 ---
 
 <BaseLayout
 	title={pageTitle('Curated Collections of CLI & TUI Tools')}
-	description={`Hand-picked roundups of terminal tools: ${COLLECTIONS.slice(0, 4).map((guide) => guide.title).join(', ')} and more.`}
+	description={fitDescription(`Hand-picked roundups of terminal tools: ${COLLECTIONS.slice(0, 3).map((guide) => guide.title).join('; ')} and more.`)}
 	breadcrumb={[{ label: 'Collections' }]}
 >
 	<header class="page-head">

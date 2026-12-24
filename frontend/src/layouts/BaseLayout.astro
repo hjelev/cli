@@ -148,7 +148,11 @@ const ldJson = [...jsonLd, breadcrumbLd]
 					{editHref && <a class="edit-link" href={editHref}>Edit this page</a>}
 				</div>
 			)}
+			{/* Stops Cloudflare's Email Obfuscation rewriting install commands like
+			    `go install …/termshark@v2.4.0` as "[email protected]". */}
+			<Fragment set:html="<!--email_off-->" />
 			<slot />
+			<Fragment set:html="<!--/email_off-->" />
 		</main>
 
 		<footer class="site-footer">

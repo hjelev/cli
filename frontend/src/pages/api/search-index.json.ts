@@ -24,6 +24,9 @@ export const GET: APIRoute = async () => {
 		recent: tool.data.repo_stars_recent ?? null,
 		created: tool.data.repo_created ?? null,
 		verified: Boolean(tool.data.repo_badge),
+		comments: tool.data.comments.length,
+		// Newest comment's ISO timestamp, for the "With comments" filter's order.
+		commented: tool.data.comments.reduce<string | null>((latest, c) => (latest && latest > c.date ? latest : c.date), null),
 		search: `${tool.data.name} ${tool.data.short_description} ${tool.data.tags.join(' ')}`.toLowerCase(),
 	}));
 	return new Response(JSON.stringify(searchIndex), {

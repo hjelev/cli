@@ -2,8 +2,7 @@
 name: tuimessenger
 category: Email, Chat & Feeds
 short_description: >-
-  WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app —
-  local bridges,
+  WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app
 description: >-
   tuimessenger is a Go-based terminal user interface (TUI) chat client that
   unifies messaging networks—including WhatsApp, Telegram, Slack, Instagram,
@@ -52,9 +51,9 @@ tags:
 media: https://cli.masoko.net/uploads/tuimessenger/media.png
 logo: https://github.com/whyyor/tuimessenger/raw/main/assets/icon.svg
 updated: '2026-12-03'
-repo_stars: 222
-repo_stars_recent: 63
-repo_updated: "2026-12-07"
+repo_stars: 250
+repo_stars_recent: 17
+repo_updated: "2026-12-22"
 repo_created: "2026-11-07"
 repo_release: "v0.1.8"
 repo_release_date: "2026-12-03"

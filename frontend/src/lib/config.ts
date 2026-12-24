@@ -23,6 +23,12 @@ export const PAGE_SIZE = 10;
 // and excluded from the sitemap — too thin to be worth indexing.
 export const MIN_INDEXABLE_LISTINGS = 3;
 
+// Tags are looser than categories and languages: a tag with only a handful of
+// tools makes a near-empty page that competes with the tool pages themselves.
+// Tag pages from MIN_INDEXABLE_LISTINGS up to this count still exist (tool
+// pages link to them) but are noindex and left out of the sitemap.
+export const MIN_INDEXABLE_TAG_LISTINGS = 6;
+
 // Tags per page on the /tags index. Tag links are far lighter than tool
 // cards, so this is much larger than PAGE_SIZE.
 export const TAGS_INDEX_PAGE_SIZE = 50;

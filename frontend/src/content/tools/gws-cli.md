@@ -2,8 +2,7 @@
 name: gws-cli
 category: Productivity
 short_description: >-
-  Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar,
-  Sheets, Docs, Chat, Admin, and more. Dynamically built from Google
+  Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more
 description: >-
   Unified Google Workspace CLI (gws): A single command-line interface written in
   Rust that provides structured access to Drive, Gmail, Calendar, Sheets, Docs,
@@ -55,9 +54,9 @@ tags:
 media: https://www.youtube.com/watch?v=CVJmqBgxOlU
 logo: https://avatars.githubusercontent.com/u/3708359?s=200&v=4
 updated: '2026-11-18'
-repo_stars: 32675
-repo_stars_recent: 218
-repo_updated: "2026-12-05"
+repo_stars: 32907
+repo_stars_recent: 212
+repo_updated: "2026-12-15"
 repo_created: "2026-03-02"
 repo_release: "v0.22.5"
 repo_release_date: "2026-03-31"

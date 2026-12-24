@@ -1,6 +1,6 @@
 ---
 name: ticker
-category: Utilities & Other
+category: Productivity
 short_description: >-
   Track stocks, crypto, and derivatives prices and positions in real time from
   your terminal
@@ -62,4 +62,10 @@ tags:
 media: https://raw.githubusercontent.com/achannarasappa/ticker/master/docs/ticker.gif
 logo: https://avatars.githubusercontent.com/u/1489983?v=4
 updated: '2026-12-08'
+repo_stars: 6291
+repo_stars_recent: 10
+repo_updated: "2026-06-28"
+repo_created: "2021-01-24"
+repo_release: "v5.3.0"
+repo_release_date: "2026-06-21"
 ---

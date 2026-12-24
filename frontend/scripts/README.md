@@ -6,7 +6,10 @@ Fetches each listing's repo stats (stars, last-push date, creation date, latest 
 
 ```bash
 GITHUB_TOKEN=... npx tsx scripts/sync-github-stats.ts
+GITHUB_TOKEN=... npx tsx scripts/sync-github-stats.ts --new-only   # only listings with no repo_stars yet
 ```
+
+`.github/workflows/update-readme.yml` also runs it with `--new-only` on every push to `master` that touches a listing, so newly merged submissions get their stats (and a redeploy) right away instead of waiting for the nightly run. `repo_stars_recent` is left to the nightly run.
 
 ## sync-github-tags.ts
 
@@ -25,7 +28,7 @@ After running, review the diff in `src/content/tools/` and commit if it looks ri
 
 ## generate-readme.ts
 
-Regenerates the tool table between the `<!-- TOOLS:START -->`/`<!-- TOOLS:END -->` markers in the repo root `README.md`, and syncs the tools-count badge. Runs via `.github/workflows/update-readme.yml` on every push to `master` that touches `src/content/tools/**`.
+Regenerates the tool table between the `<!-- TOOLS:START -->`/`<!-- TOOLS:END -->` markers in the repo root `README.md`, and syncs the tools-count badge. Runs via `.github/workflows/update-readme.yml` (after the `--new-only` stats sync) on every push to `master` that touches `src/content/tools/**`.
 
 ## validate-submission.ts
 
@@ -47,6 +50,27 @@ Finds files in `public/uploads/` that nothing in `src/` references any more (an 
 ```bash
 npx tsx scripts/clean-orphan-uploads.ts           # list orphans, exit 1 if any
 npx tsx scripts/clean-orphan-uploads.ts --delete  # remove them (and empty slug folders)
+```
+
+## check-images.ts
+
+Finds broken images on the site: checks every listing's `logo` and `media`. Uploads (`/uploads/...`) must exist in `public/uploads/`. Remote URLs must return 2xx with an `image/*` (or `video/*`) Content-Type, so links to HTML pages such as `github.com/.../blob/...` are flagged too. asciinema recordings must exist, and YouTube videos must still be available. Manual/local-only, and exits 1 if anything is broken.
+
+```bash
+npx tsx scripts/check-images.ts             # all listings (~2 min)
+npx tsx scripts/check-images.ts ttt bat     # only these slugs
+npx tsx scripts/check-images.ts --live      # also fetch uploads from the deployed site
+npx tsx scripts/check-images.ts --json      # machine-readable output
+```
+
+## generate-posters.ts
+
+For every listing whose remote `media` image is over 1 MB, saves a small still to `public/posters/<slug>.webp` and records it in `src/data/media-posters.json`. The tool page shows the still and loads the original only on click. A listing without a poster, or whose `media` URL changed since, loads the original directly. Manual/local-only: run it after adding listings and commit the result.
+
+```bash
+npx tsx scripts/generate-posters.ts          # new or changed media only
+npx tsx scripts/generate-posters.ts jnv bat  # only these slugs
+npx tsx scripts/generate-posters.ts --force  # redo existing posters too
 ```
 
 ## lib/
