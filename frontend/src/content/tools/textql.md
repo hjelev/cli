@@ -40,8 +40,7 @@ tags:
 media: https://cli.masoko.net/uploads/textql/media.gif
 logo: https://avatars.githubusercontent.com/u/606028?v=4
 updated: '2026-11-28'
-repo_stars: 9105
-repo_stars_recent: 13
+repo_stars: 9104
 repo_updated: "2026-12-21"
 repo_created: "2014-02-03"
 repo_release: "v2.2.0"

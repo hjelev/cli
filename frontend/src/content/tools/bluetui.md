@@ -50,8 +50,7 @@ media: https://cli.masoko.net/uploads/bluetui/media.gif
 logo: >-
   https://raw.githubusercontent.com/pythops/bluetui/master/assets/bluetui-logo-anim.svg
 updated: '2026-12-14'
-repo_stars: 3100
-repo_stars_recent: 1
+repo_stars: 3102
 repo_updated: "2026-11-23"
 repo_created: "2024-02-21"
 repo_release: "v0.8.3"

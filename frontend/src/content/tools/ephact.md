@@ -25,7 +25,6 @@ media: https://codeberg.org/gbrennon/ephact/media/branch/main/docs/gifs/tui-gith
 logo: https://codeberg.org/avatars/80b799010127422ef3986abab1ab1dadd696aff2b87f6b04cb103d065d5ff6fe
 updated: '2026-11-18'
 repo_stars: 2
-repo_stars_recent: 0
 repo_updated: "2026-11-29"
 repo_created: "2026-06-11"
 repo_release: "v0.4.0"

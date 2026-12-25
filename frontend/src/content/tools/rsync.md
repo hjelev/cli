@@ -55,7 +55,6 @@ tags:
 logo: https://cli.masoko.net/uploads/rsync/logo.png
 updated: '2026-12-10'
 repo_stars: 5445
-repo_stars_recent: 2
 repo_updated: "2026-12-23"
 repo_created: "2020-05-25"
 repo_release: "v3.5.2"

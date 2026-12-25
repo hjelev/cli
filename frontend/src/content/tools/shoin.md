@@ -31,7 +31,6 @@ media: https://raw.githubusercontent.com/nol00p/Shoin/main/docs/media/hero.gif
 logo: https://avatars.githubusercontent.com/u/63861454?v=4
 updated: '2026-10-27'
 repo_stars: 105
-repo_stars_recent: 2
 repo_updated: "2026-12-23"
 repo_created: "2026-08-28"
 repo_release: "v0.2.7"

@@ -42,7 +42,6 @@ logo: >-
   https://github.com/abishekvashok/cmatrix/raw/master/data/img/capture_bold_font.png
 updated: '2026-12-10'
 repo_stars: 5335
-repo_stars_recent: 2
 repo_updated: "2024-08-21"
 repo_created: "2013-10-31"
 repo_release: "v2.0"

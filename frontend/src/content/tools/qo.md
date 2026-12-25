@@ -50,10 +50,9 @@ tags:
 media: https://raw.githubusercontent.com/kiki-ki/go-qo/main/doc/demo/demo.gif
 logo: https://cli.masoko.net/uploads/qo/logo.png
 updated: '2026-08-21'
-repo_stars: 407
-repo_stars_recent: 0
-repo_updated: "2026-12-19"
+repo_stars: 408
+repo_updated: "2026-12-24"
 repo_created: "2025-11-25"
-repo_release: "v0.5.3"
-repo_release_date: "2026-11-28"
+repo_release: "v1.0.0"
+repo_release_date: "2026-12-24"
 ---

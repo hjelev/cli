@@ -52,7 +52,6 @@ logo: >-
   https://raw.githubusercontent.com/amanusk/s-tui/master/ScreenShots/s-tui-logo-small.png
 updated: '2026-12-10'
 repo_stars: 5124
-repo_stars_recent: 0
 repo_updated: "2026-12-23"
 repo_created: "2017-04-09"
 repo_release: "v1.5.1"

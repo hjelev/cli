@@ -37,7 +37,6 @@ media: https://cli.masoko.net/uploads/ditto/media.png
 logo: https://cli.masoko.net/uploads/ditto/logo.png
 updated: '2026-07-18'
 repo_stars: 131
-repo_stars_recent: 1
 repo_updated: "2026-12-19"
 repo_created: "2026-06-11"
 repo_release: "v1.3.3"

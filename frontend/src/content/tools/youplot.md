@@ -41,8 +41,7 @@ tags:
 media: https://cli.masoko.net/uploads/youplot/media.png
 logo: https://raw.githubusercontent.com/red-data-tools/YouPlot/main/logo.svg
 updated: '2026-12-10'
-repo_stars: 4881
-repo_stars_recent: 0
+repo_stars: 4882
 repo_updated: "2026-12-24"
 repo_created: "2020-07-28"
 repo_release: "v0.5.0"

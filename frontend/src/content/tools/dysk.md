@@ -50,7 +50,7 @@ tags:
 media: https://cli.masoko.net/uploads/dysk/media.png
 logo: https://cli.masoko.net/uploads/dysk/logo.svg
 updated: '2026-12-24'
-repo_stars: 2914
+repo_stars: 2916
 repo_updated: "2026-12-12"
 repo_created: "2020-10-09"
 repo_release: "v3.8.2"

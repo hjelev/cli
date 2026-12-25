@@ -69,8 +69,7 @@ tags:
 media: https://raw.githubusercontent.com/tio/tio/master/images/tio-demo.gif
 logo: https://raw.githubusercontent.com/tio/tio/master/images/tio-icon.png
 updated: '2026-12-14'
-repo_stars: 3271
-repo_stars_recent: 1
+repo_stars: 3273
 repo_updated: "2026-01-22"
 repo_created: "2014-09-27"
 repo_release: "v3.9"

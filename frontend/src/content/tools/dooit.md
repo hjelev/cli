@@ -54,7 +54,6 @@ media: https://cli.masoko.net/uploads/dooit/media.webp
 logo: http://fav.farm/%E2%9C%94%EF%B8%8F
 updated: '2026-12-16'
 repo_stars: 2984
-repo_stars_recent: 0
 repo_updated: "2026-08-15"
 repo_created: "2022-04-19"
 repo_release: "v3.3.4"

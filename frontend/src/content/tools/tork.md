@@ -36,9 +36,8 @@ media: https://github.com/melqtx/tork/raw/main/docs/results.png
 logo: https://cli.masoko.net/uploads/tork/logo.png
 updated: '2026-11-05'
 repo_stars: 654
-repo_stars_recent: 5
-repo_updated: "2026-12-15"
+repo_updated: "2026-12-25"
 repo_created: "2026-07-07"
-repo_release: "v0.5.1"
-repo_release_date: "2026-11-15"
+repo_release: "v0.6.1"
+repo_release_date: "2026-12-25"
 ---

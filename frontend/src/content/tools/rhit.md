@@ -40,7 +40,7 @@ tags:
 media: https://raw.githubusercontent.com/Canop/rhit/main/doc/intro.png
 logo: https://cli.masoko.net/uploads/rhit/logo.png
 updated: '2026-12-24'
-repo_stars: 1008
+repo_stars: 1009
 repo_updated: "2026-12-22"
 repo_created: "2021-01-20"
 repo_release: "v2.1.0"

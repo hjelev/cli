@@ -55,8 +55,7 @@ media: >-
 logo: https://cli.masoko.net/uploads/miru/logo.svg
 updated: '2026-10-22'
 repo_stars: 16
-repo_stars_recent: 0
-repo_updated: "2026-12-24"
+repo_updated: "2026-12-25"
 repo_created: "2026-08-07"
 repo_release: "v0.17.0"
 repo_release_date: "2026-12-20"

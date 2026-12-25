@@ -54,8 +54,7 @@ tags:
 media: https://raw.githubusercontent.com/sharkdp/pastel/master/doc/pastel.gif
 logo: https://avatars.githubusercontent.com/u/4209276?v=4
 updated: '2026-12-08'
-repo_stars: 6682
-repo_stars_recent: 0
+repo_stars: 6683
 repo_updated: "2026-05-01"
 repo_created: "2019-06-02"
 repo_release: "v0.12.0"

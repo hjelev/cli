@@ -57,8 +57,7 @@ tags:
 media: https://weechat.org/media/images/ft_irc.png
 logo: https://weechat.org/media/images/weechat_logo_large.png
 updated: '2026-12-13'
-repo_stars: 3432
-repo_stars_recent: 1
+repo_stars: 3434
 repo_updated: "2026-12-22"
 repo_created: "2014-03-03"
 repo_release: "v4.10.6"

@@ -41,8 +41,7 @@ media: https://blue-panels.github.io/bluerig/assets/overview.gif
 logo: https://avatars.githubusercontent.com/u/312675749?v=4
 updated: '2026-11-23'
 repo_stars: 12
-repo_stars_recent: 0
-repo_updated: "2026-12-23"
+repo_updated: "2026-12-25"
 repo_created: "2026-09-29"
 repo_release: "bluerig-1.0.2"
 repo_release_date: "2026-11-18"

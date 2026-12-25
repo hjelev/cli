@@ -30,7 +30,6 @@ media: https://raw.githubusercontent.com/paradise-runner/toast/main/toast-demo.g
 logo: https://raw.githubusercontent.com/paradise-runner/toast/main/toast-logo.png
 updated: '2026-09-05'
 repo_stars: 298
-repo_stars_recent: 3
 repo_updated: "2026-12-21"
 repo_created: "2026-03-23"
 repo_release: "v0.17.0"

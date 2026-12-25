@@ -38,8 +38,7 @@ media: >-
   https://raw.githubusercontent.com/Hyde46/hoard/main/img/hoard_usage_example.gif
 logo: https://cli.masoko.net/uploads/hoard/logo.webp
 updated: '2026-08-21'
-repo_stars: 658
-repo_stars_recent: 0
+repo_stars: 659
 repo_updated: "2024-09-09"
 repo_created: "2021-07-04"
 repo_release: "v1.4.2"

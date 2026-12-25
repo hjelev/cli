@@ -36,9 +36,8 @@ tags:
 media: https://basalt.page/assets/dark/demo.avif
 logo: https://cli.masoko.net/uploads/basalt/logo.webp
 updated: '2026-11-02'
-repo_stars: 1434
-repo_stars_recent: 15
-repo_updated: "2026-12-24"
+repo_stars: 1436
+repo_updated: "2026-12-25"
 repo_created: "2023-09-19"
 repo_release: "basalt/v0.14.0"
 repo_release_date: "2026-11-24"

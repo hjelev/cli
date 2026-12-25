@@ -45,9 +45,8 @@ media: >-
 logo: >-
   https://gitlab.com/uploads/-/system/project/avatar/34675721/cli-logo.png?width=48
 updated: '2026-07-21'
-repo_stars: 1181
-repo_stars_recent: 19
-repo_updated: "2026-12-24"
+repo_stars: 1183
+repo_updated: "2026-12-25"
 repo_created: "2022-03-21"
 repo_release: "v1.141.0"
 repo_release_date: "2026-12-22"

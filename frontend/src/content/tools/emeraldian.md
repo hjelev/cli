@@ -36,9 +36,8 @@ media: https://raw.githubusercontent.com/iamrohithrnair/emeraldian/main/docs/dem
 logo: https://emeraldian-tui.github.io/logo.png
 updated: '2026-08-09'
 repo_stars: 604
-repo_stars_recent: 7
-repo_updated: "2026-10-30"
+repo_updated: "2026-12-24"
 repo_created: "2026-07-27"
-repo_release: "v0.10.2"
-repo_release_date: "2026-10-30"
+repo_release: "v0.10.4"
+repo_release_date: "2026-12-24"
 ---

@@ -58,8 +58,7 @@ tags:
 media: https://qsv.dathere.com/img/qsv-web-demo.gif
 logo: https://qsv.dathere.com/favicon.ico
 updated: '2026-12-11'
-repo_stars: 3934
-repo_stars_recent: 2
+repo_stars: 3936
 repo_updated: "2026-12-24"
 repo_created: "2020-12-11"
 repo_release: "30.0.0"

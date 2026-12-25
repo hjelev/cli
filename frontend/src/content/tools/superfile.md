@@ -50,8 +50,7 @@ tags:
 media: https://raw.githubusercontent.com/yorukot/superfile/main/asset/readme/demo.gif
 logo: https://superfile.dev/logo.svg
 updated: '2026-12-19'
-repo_stars: 24276
-repo_stars_recent: 71
+repo_stars: 24282
 repo_updated: "2026-12-22"
 repo_created: "2024-03-19"
 repo_release: "v1.6.1"
