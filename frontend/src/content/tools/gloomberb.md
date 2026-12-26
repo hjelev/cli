@@ -48,6 +48,7 @@ media: https://raw.githubusercontent.com/gloom-sh/gloomberb/main/docs/assets/glo
 logo: https://cli.masoko.net/uploads/gloomberb/logo.svg
 updated: '2026-12-24'
 repo_stars: 2962
+repo_stars_recent: 3
 repo_updated: "2026-12-26"
 repo_created: "2026-03-25"
 repo_release: "v0.21.8"

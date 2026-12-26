@@ -57,6 +57,7 @@ media: >-
 logo: https://jrnl.sh/en/stable/img/jrnl_white.svg
 updated: '2026-12-01'
 repo_stars: 7384
+repo_stars_recent: 9
 repo_updated: "2026-12-26"
 repo_created: "2012-03-29"
 repo_release: "v4.6"

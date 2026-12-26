@@ -42,6 +42,7 @@ media: https://github.com/Veirt/weathr/raw/main/docs/thunderstorm-night.gif
 logo: https://avatars.githubusercontent.com/u/55097092?v=4
 updated: '2026-07-11'
 repo_stars: 3117
+repo_stars_recent: 6
 repo_updated: "2026-12-22"
 repo_created: "2026-02-08"
 repo_release: "v1.4.0"

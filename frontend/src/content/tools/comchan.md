@@ -55,6 +55,7 @@ media: https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki/videos/normal.gif
 logo: https://cli.masoko.net/uploads/comchan/logo.png
 updated: '2026-12-13'
 repo_stars: 181
+repo_stars_recent: 1
 repo_updated: "2026-12-26"
 repo_created: "2025-06-28"
 repo_release: "v0.16.0"

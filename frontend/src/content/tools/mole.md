@@ -56,7 +56,8 @@ tags:
 media: https://raw.githubusercontent.com/tw93/Mole/main/docs/img/big-mole.png
 logo: https://mole.fit/img/mole-mark-de4ad137.png
 updated: '2026-11-15'
-repo_stars: 79092
+repo_stars: 79141
+repo_stars_recent: 1186
 repo_updated: "2026-12-26"
 repo_created: "2025-09-23"
 repo_release: "V1.78.0"

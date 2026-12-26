@@ -40,6 +40,7 @@ tags:
 logo: https://avatars.githubusercontent.com/u/452612?v=4
 updated: '2026-07-12'
 repo_stars: 245
+repo_stars_recent: 1
 repo_updated: "2021-10-05"
 repo_created: "2018-04-10"
 ---

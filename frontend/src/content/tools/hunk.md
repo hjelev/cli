@@ -46,6 +46,7 @@ media: >-
 logo: https://www.hunk.dev/favicon.svg
 updated: '2026-11-28'
 repo_stars: 10090
+repo_stars_recent: 94
 repo_updated: "2026-12-25"
 repo_created: "2026-03-17"
 repo_release: "v0.26.0"

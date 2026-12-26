@@ -41,6 +41,7 @@ logo: >-
   https://raw.githubusercontent.com/kenn-io/msgvault/main/.github/assets/msgvault-mark.svg
 updated: '2026-11-01'
 repo_stars: 2269
+repo_stars_recent: 26
 repo_updated: "2026-12-26"
 repo_created: "2026-01-28"
 repo_release: "v0.29.0"
