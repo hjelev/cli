@@ -34,8 +34,8 @@ const README_CONCURRENCY = 8;
 
 // "Trending" window for repo_stars_recent. GitHub hides stargazer timestamps
 // on most repos, so instead we diff against the repo_stars this same script
-// committed RECENT_STARS_DAYS ago — git history is the time series. The
-// workflow deepens its shallow clone far enough to reach that commit.
+// committed RECENT_STARS_DAYS ago — git history is the time series, which is
+// why the workflow checks out full history.
 const RECENT_STARS_DAYS = 14;
 
 interface RepoStats {
@@ -53,6 +53,7 @@ interface ToolFile {
 	owner: string;
 	repo: string;
 	badge: boolean; // current repo_badge value, kept when the README can't be fetched
+	recentStars: number | null; // current repo_stars_recent, kept when there's no baseline
 }
 
 const REPO_FIELD_PATTERN = /^repo_(stars|stars_recent|updated|release|release_date|created|badge):/;
@@ -315,12 +316,13 @@ function starsAtWindowStart(): Map<string, number> {
 
 	let commit: string;
 	try {
-		commit = git('rev-list', '-1', `--before=${RECENT_STARS_DAYS} days ago`, 'HEAD').trim();
+		// --first-parent: a merged PR branch's own commits carry stale stats.
+		commit = git('rev-list', '-1', '--first-parent', `--before=${RECENT_STARS_DAYS} days ago`, 'HEAD').trim();
 	} catch {
 		commit = '';
 	}
 	if (!commit) {
-		console.warn(`⚠️  No commit older than ${RECENT_STARS_DAYS} days in history (shallow clone?), skipping repo_stars_recent`);
+		console.warn(`⚠️  No commit older than ${RECENT_STARS_DAYS} days in history (shallow clone?), keeping repo_stars_recent as-is`);
 		return snapshot;
 	}
 
@@ -372,7 +374,7 @@ for (const file of files) {
 
 	if (newOnly && data.repo_stars !== undefined) continue;
 
-	toolFiles.push({ file, fullPath, host: parsed.host, owner: parsed.owner, repo: parsed.repo, badge: data.repo_badge === true });
+	toolFiles.push({ file, fullPath, host: parsed.host, owner: parsed.owner, repo: parsed.repo, badge: data.repo_badge === true, recentStars: data.repo_stars_recent ?? null });
 }
 
 const githubTools = toolFiles.filter((tool) => tool.host === 'github');
@@ -413,7 +415,7 @@ for (const tool of toolFiles) {
 	// net unstars shouldn't read as negative trending.
 	const createdInWindow = Date.parse(repoStats.created) >= Date.now() - RECENT_STARS_DAYS * 24 * 60 * 60 * 1000;
 	const past = createdInWindow ? 0 : pastStars.get(tool.file);
-	const recentStars = past === undefined ? null : Math.max(0, repoStats.stars - past);
+	const recentStars = past === undefined ? tool.recentStars : Math.max(0, repoStats.stars - past);
 
 	const newLines = [
 		`repo_stars: ${repoStats.stars}`,
