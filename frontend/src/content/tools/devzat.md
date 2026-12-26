@@ -40,7 +40,7 @@ tags:
 media: https://asciinema.org/a/477083?speed=3
 logo: https://cli.masoko.net/uploads/devzat/logo.png
 updated: '2026-12-11'
-repo_stars: 4079
+repo_stars: 4078
 repo_updated: "2026-12-24"
 repo_created: "2021-04-04"
 repo_release: "release-86c1ea0"

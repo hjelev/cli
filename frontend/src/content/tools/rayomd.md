@@ -79,7 +79,7 @@ tags:
 media: https://cli.masoko.net/uploads/rayomd/media.png
 logo: https://github.com/Butterski/rayomd/raw/master/docs/assets/branding/rayomd.png
 updated: '2026-10-20'
-repo_stars: 25
+repo_stars: 26
 repo_updated: "2026-12-24"
 repo_created: "2026-06-05"
 repo_release: "v6.2.1"

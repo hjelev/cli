@@ -56,7 +56,7 @@ media: >-
 logo: >-
   https://raw.githubusercontent.com/orhun/binsider/main/website/src/assets/binsider-logo-dark.png#gh-dark-mode-only
 updated: '2026-12-10'
-repo_stars: 4556
+repo_stars: 4555
 repo_updated: "2026-12-20"
 repo_created: "2023-08-14"
 repo_release: "v0.3.2"

@@ -53,7 +53,7 @@ tags:
 media: https://asciinema.org/a/kDnXUOeqBxZVMoWuFNqzfpeey
 logo: https://avatars.githubusercontent.com/u/63622?v=4
 updated: '2026-12-08'
-repo_stars: 6606
+repo_stars: 6608
 repo_updated: "2026-12-14"
 repo_created: "2019-05-29"
 repo_release: "v3.2.0"

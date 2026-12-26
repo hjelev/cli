@@ -57,7 +57,7 @@ logo: >-
   https://raw.githubusercontent.com/Achno/gowall/main/assets/go-sticker-overlay-small.png
 updated: '2026-11-01'
 repo_stars: 2353
-repo_updated: "2026-12-18"
+repo_updated: "2026-12-25"
 repo_created: "2024-07-22"
 repo_release: "v0.2.5"
 repo_release_date: "2026-12-18"

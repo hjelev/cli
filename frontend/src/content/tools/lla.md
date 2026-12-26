@@ -36,7 +36,7 @@ media: https://linkedlist.org/public/2025/lla-long@1x.jpg
 logo: https://cli.masoko.net/uploads/lla/logo.png
 updated: '2026-07-08'
 repo_stars: 1240
-repo_updated: "2026-12-18"
+repo_updated: "2026-12-26"
 repo_created: "2023-07-31"
 repo_release: "v0.9.3"
 repo_release_date: "2026-12-18"

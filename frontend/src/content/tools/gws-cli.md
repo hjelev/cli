@@ -54,7 +54,7 @@ tags:
 media: https://www.youtube.com/watch?v=CVJmqBgxOlU
 logo: https://avatars.githubusercontent.com/u/3708359?s=200&v=4
 updated: '2026-11-18'
-repo_stars: 32931
+repo_stars: 32935
 repo_updated: "2026-12-15"
 repo_created: "2026-03-02"
 repo_release: "v0.22.5"

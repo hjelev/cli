@@ -68,7 +68,7 @@ tags:
 media: https://miller.readthedocs.io/en/6.23.0/coverart/cover-combined.png
 logo: https://miller.readthedocs.io/en/6.23.0/images/favicon.png
 updated: '2026-11-28'
-repo_stars: 10078
+repo_stars: 10079
 repo_updated: "2026-12-23"
 repo_created: "2015-05-03"
 repo_release: "v6.25.0"

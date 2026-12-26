@@ -48,7 +48,7 @@ tags:
 media: https://raw.githubusercontent.com/zyedidia/blobs/master/eget-demo.gif
 logo: https://avatars.githubusercontent.com/u/5513065?v=4
 updated: '2026-12-13'
-repo_stars: 2120
+repo_stars: 2119
 repo_updated: "2024-07-09"
 repo_created: "2021-08-17"
 repo_release: "v1.3.4"

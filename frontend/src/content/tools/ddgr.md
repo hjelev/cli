@@ -57,7 +57,7 @@ tags:
 media: https://asciinema.org/a/212198
 logo: https://fav.farm/%F0%9F%A6%86
 updated: '2026-12-13'
-repo_stars: 3595
+repo_stars: 3596
 repo_updated: "2026-12-25"
 repo_created: "2016-07-06"
 repo_release: "v2.3"

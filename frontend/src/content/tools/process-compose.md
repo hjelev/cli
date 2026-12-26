@@ -45,7 +45,7 @@ tags:
 media: https://raw.githubusercontent.com/F1bonacc1/process-compose/main/imgs/demo.gif
 logo: https://cli.masoko.net/uploads/process-compose/logo.png
 updated: '2026-07-13'
-repo_stars: 3008
+repo_stars: 3009
 repo_updated: "2026-12-24"
 repo_created: "2022-04-05"
 repo_release: "v1.130.0"

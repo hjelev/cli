@@ -60,7 +60,7 @@ media: >-
   https://raw.githubusercontent.com/Slackadays/Clipboard/main/documentation/readme-assets/ClipboardDemo.gif
 logo: https://cli.masoko.net/uploads/clipboard/logo.webp
 updated: '2026-12-08'
-repo_stars: 5963
+repo_stars: 5964
 repo_updated: "2026-05-06"
 repo_created: "2022-11-20"
 repo_release: "0.10.0"

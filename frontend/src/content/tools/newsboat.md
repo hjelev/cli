@@ -52,8 +52,8 @@ tags:
 media: https://cli.masoko.net/uploads/newsboat/media.png
 logo: https://cli.masoko.net/uploads/newsboat/logo.svg
 updated: '2026-12-12'
-repo_stars: 3965
-repo_updated: "2026-12-24"
+repo_stars: 3966
+repo_updated: "2026-12-26"
 repo_created: "2017-09-17"
 repo_release: "r2.45.1"
 repo_release_date: "2026-11-05"

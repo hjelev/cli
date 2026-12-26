@@ -52,7 +52,7 @@ tags:
 media: https://raw.githubusercontent.com/RivoLink/leaf/main/images/preview.png
 logo: https://leaf.rivolink.mg/images/logo/logo.svg
 updated: '2026-11-05'
-repo_stars: 2614
+repo_stars: 2615
 repo_updated: "2026-12-22"
 repo_created: "2026-04-06"
 repo_release: "1.29.4"

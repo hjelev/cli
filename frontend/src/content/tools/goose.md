@@ -44,8 +44,8 @@ tags:
   - sqlite
 logo: https://raw.githubusercontent.com/pressly/goose/main/assets/goose_logo.png
 updated: '2026-11-25'
-repo_stars: 11897
-repo_updated: "2026-12-17"
+repo_stars: 11903
+repo_updated: "2026-12-26"
 repo_created: "2016-02-25"
 repo_release: "v3.30.2"
 repo_release_date: "2026-11-25"

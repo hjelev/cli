@@ -52,7 +52,7 @@ media: https://cli.masoko.net/uploads/kari/media.png
 logo: >-
   https://github.com/Dhairya3391/kari/blob/main/assets/discord/kari_logo.png?raw=true
 updated: '2026-10-25'
-repo_stars: 87
+repo_stars: 88
 repo_updated: "2026-12-24"
 repo_created: "2026-06-08"
 repo_release: "v8.9.2"
