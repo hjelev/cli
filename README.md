@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-457-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-458-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**457 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**458 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (34) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (18) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
+[File Management](#file-management) (42) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (34) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (18) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (14) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
 
 ### File Management
 
@@ -527,6 +527,7 @@
 | [gobang](https://github.com/TaKO8Ki/gobang) | A cross-platform TUI database management tool written in Rust | Rust | 3.3k | [Repo](https://github.com/TaKO8Ki/gobang) |
 | [goose](http://pressly.github.io/goose/) | A database migration tool. Supports SQL migrations and Go functions. | Go | 11.9k | [Repo](https://github.com/pressly/goose), [Website](http://pressly.github.io/goose/) |
 | [harlequin](https://harlequin.sh) | The SQL IDE for Your Terminal. | Python | 6.6k (+11) | [Repo](https://github.com/tconbeer/harlequin), [Website](https://harlequin.sh) |
+| [iredis](https://iredis.xbin.io) | Interactive Redis: A Terminal Client for Redis with AutoCompletion and Syntax Highlighting. | Python | 2.8k | [Repo](https://github.com/laixintao/iredis), [Website](https://iredis.xbin.io) |
 | [lazysql](https://github.com/jorgerojas26/lazysql) | A cross-platform TUI database management tool written in Go. | Go | 4.5k (+12) | [Repo](https://github.com/jorgerojas26/lazysql) |
 | [mycli](http://mycli.net) | Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes | Python | 12k | [Repo](https://github.com/dbcli/mycli), [Website](http://mycli.net) |
 | [octosql](https://github.com/cube2222/octosql) | OctoSQL is a query tool that allows you to join, analyse and transform data from multiple databases… | Go | 5.3k | [Repo](https://github.com/cube2222/octosql) |

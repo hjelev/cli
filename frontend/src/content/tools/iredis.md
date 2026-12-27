@@ -45,4 +45,9 @@ tags:
 media: https://raw.githubusercontent.com/laixintao/iredis/master/docs/assets/demo.svg
 logo: https://cli.masoko.net/uploads/iredis/logo.png
 updated: '2026-12-27'
+repo_stars: 2764
+repo_updated: "2026-11-02"
+repo_created: "2019-01-18"
+repo_release: "v1.16.0"
+repo_release_date: "2026-02-20"
 ---
