@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-454-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-455-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**454 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**455 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (42) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (33) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (18) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (25) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (9) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
+[File Management](#file-management) (42) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (14) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (34) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (26) · [Networking](#networking) (31) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (18) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (25) · [Databases & SQL](#databases--sql) (13) · [Logs](#logs) (9) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (11)
 
 ### File Management
 
@@ -235,6 +235,7 @@
 | [carbon-now-cli](https://github.com/mixn/carbon-now-cli) | 🎨 Beautiful images of your code — from right inside your terminal. | TypeScript | 6k | [Repo](https://github.com/mixn/carbon-now-cli) |
 | [cloc](https://github.com/AlDanial/cloc) | cloc counts blank lines, comment lines, and physical lines of source code in many programming… | Perl | 23.7k (+19) | [Repo](https://github.com/AlDanial/cloc) |
 | [ComChan](https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki) | A Blazingly Fast Minimal Serial Monitor with serial plottter TUI and more | Rust | 181 (+1) | [Repo](https://github.com/Vaishnav-Sabari-Girish/ComChan), [Website](https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki) |
+| [dekit](https://dekit.run/) | Process manager for dev and prod | Rust | 2.9k | [Repo](https://github.com/pvolok/dekit), [Website](https://dekit.run/) |
 | [difftastic](https://difftastic.wilfred.me.uk/) | a structural diff that understands syntax 🟥🟩 | Rust | 26.4k (+6) | [Repo](https://github.com/Wilfred/difftastic), [Website](https://difftastic.wilfred.me.uk/) |
 | [dyff](https://github.com/homeport/dyff) | /ˈdʏf/ - diff tool for YAML files, and sometimes JSON | Go | 1.9k (+10) | [Repo](https://github.com/homeport/dyff) |
 | [dz6](https://dz6.dev.br) | Fast Vim-inspired hex editor for the terminal | Rust | 222 | [Repo](https://github.com/mentebinaria/dz6), [Website](https://dz6.dev.br) |
