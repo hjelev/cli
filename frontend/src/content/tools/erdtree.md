@@ -57,4 +57,9 @@ tags:
 media: https://raw.githubusercontent.com/solidiquis/erdtree/master/assets/top_showcase.png
 logo: https://avatars.githubusercontent.com/u/45523555?v=4
 updated: '2026-12-27'
+repo_stars: 2606
+repo_updated: "2024-05-19"
+repo_created: "2022-05-05"
+repo_release: "v3.1.2"
+repo_release_date: "2023-07-02"
 ---

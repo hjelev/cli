@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-464-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-465-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**464 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**465 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (43) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (15) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (35) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (18) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (14) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (12)
+[File Management](#file-management) (44) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (15) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (35) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (18) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (20) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (14) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (18) · [Utilities & Other](#utilities--other) (12)
 
 ### File Management
 
@@ -51,6 +51,7 @@
 | [dust](https://github.com/bootandy/dust) | A more intuitive version of du in rust | Rust | 12.9k | [Repo](https://github.com/bootandy/dust) |
 | [dutree](https://github.com/nachoparker/dutree) | a tool to analyze file system usage written in Rust | Rust | 877 (+1) | [Repo](https://github.com/nachoparker/dutree) |
 | [elio](https://elio-fm.github.io/) | Snappy, batteries-included terminal file manager with rich previews. | Rust | 957 (+20) | [Repo](https://github.com/elio-fm/elio), [Website](https://elio-fm.github.io/) |
+| [erdtree](https://crates.io/crates/erdtree) | A modern, cross-platform, multi-threaded, and general purpose filesystem and disk-usage utility… | Rust | 2.6k | [Repo](https://github.com/solidiquis/erdtree), [Website](https://crates.io/crates/erdtree) |
 | [eza](https://eza.rocks) | A modern, maintained replacement for ls. | Rust | 24.5k (+152) | [Repo](https://github.com/eza-community/eza), [Website](https://eza.rocks) |
 | [far2l](https://github.com/elfmz/far2l) | Linux port of FAR v2 | C++ | 2.3k (+3) | [Repo](https://github.com/elfmz/far2l) |
 | [fclones](https://github.com/pkolaczk/fclones) | Efficient Duplicate File Finder | Rust | 3.1k (+8) | [Repo](https://github.com/pkolaczk/fclones) |
