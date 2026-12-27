@@ -59,4 +59,9 @@ tags:
 media: https://raw.githubusercontent.com/neilotoole/sq/master/site/static/images/repo/splash.png
 logo: https://sq.io/favicon.ico
 updated: '2026-12-27'
+repo_stars: 2593
+repo_updated: "2026-12-27"
+repo_created: "2016-02-16"
+repo_release: "v0.59.0"
+repo_release_date: "2026-12-24"
 ---
