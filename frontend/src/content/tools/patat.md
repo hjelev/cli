@@ -47,4 +47,9 @@ tags:
 media: https://raw.githubusercontent.com/jaspervdj/patat/main/extra/demo.gif
 logo: https://fav.farm/%F0%9F%A5%94
 updated: '2026-12-27'
+repo_stars: 2752
+repo_updated: "2026-06-25"
+repo_created: "2016-09-23"
+repo_release: "v0.15.2.0"
+repo_release_date: "2025-08-06"
 ---
