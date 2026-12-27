@@ -39,4 +39,9 @@ tags:
 media: https://cli.masoko.net/uploads/jqp/media.png
 logo: https://avatars.githubusercontent.com/u/23270779?v=4
 updated: '2026-12-27'
+repo_stars: 2854
+repo_updated: "2026-12-25"
+repo_created: "2022-08-28"
+repo_release: "v0.9.0"
+repo_release_date: "2026-12-12"
 ---
