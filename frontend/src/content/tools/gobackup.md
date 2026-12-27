@@ -44,8 +44,8 @@ logo: https://cli.masoko.net/uploads/gobackup/logo.png
 updated: '2026-12-14'
 repo_stars: 3101
 repo_stars_recent: 0
-repo_updated: "2026-12-08"
+repo_updated: "2026-12-27"
 repo_created: "2017-09-06"
-repo_release: "v3.1.1"
-repo_release_date: "2026-07-06"
+repo_release: "v3.1.2"
+repo_release_date: "2026-12-27"
 ---

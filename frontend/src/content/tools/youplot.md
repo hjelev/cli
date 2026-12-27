@@ -43,7 +43,7 @@ logo: https://raw.githubusercontent.com/red-data-tools/YouPlot/main/logo.svg
 updated: '2026-12-10'
 repo_stars: 4882
 repo_stars_recent: 0
-repo_updated: "2026-12-26"
+repo_updated: "2026-12-27"
 repo_created: "2020-07-28"
 repo_release: "v0.5.1"
 repo_release_date: "2026-12-26"

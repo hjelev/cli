@@ -50,8 +50,8 @@ tags:
 media: https://kewplayer.com/images/kew-terminal-music-player.gif
 logo: https://kewplayer.com/images/kew.gif
 updated: '2026-11-14'
-repo_stars: 3261
-repo_stars_recent: 17
+repo_stars: 3260
+repo_stars_recent: 16
 repo_updated: "2026-12-26"
 repo_created: "2023-05-17"
 repo_release: "v4.4.6"

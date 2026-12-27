@@ -38,7 +38,7 @@ logo: https://cli.masoko.net/uploads/basalt/logo.webp
 updated: '2026-11-02'
 repo_stars: 1438
 repo_stars_recent: 17
-repo_updated: "2026-12-26"
+repo_updated: "2026-12-27"
 repo_created: "2023-09-19"
 repo_release: "basalt/v0.14.0"
 repo_release_date: "2026-11-24"

@@ -42,9 +42,9 @@ tags:
 media: https://neovim.io/images/showcase/statuscolumn0.12.png
 logo: https://cli.masoko.net/uploads/neovim/media.png
 updated: '2026-07-11'
-repo_stars: 104582
-repo_stars_recent: 279
-repo_updated: "2026-12-26"
+repo_stars: 104600
+repo_stars_recent: 297
+repo_updated: "2026-12-27"
 repo_created: "2014-01-31"
 repo_release: "v0.13.0"
 repo_release_date: "2026-12-09"
