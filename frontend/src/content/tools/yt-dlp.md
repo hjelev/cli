@@ -56,12 +56,13 @@ tags:
   - youtube-dl
   - youtube-downloader
   - yt-dlp
-logo: https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/.github/banner.svg
-updated: '2026-11-15'
+logo: https://avatars.githubusercontent.com/u/79589310?s=200&v=4
+updated: '2026-12-28'
+comments: []
 repo_stars: 219016
 repo_stars_recent: 3820
-repo_updated: "2026-12-26"
-repo_created: "2020-10-26"
-repo_release: "2026.12.12"
-repo_release_date: "2026-12-13"
+repo_updated: '2026-12-26'
+repo_created: '2020-10-26'
+repo_release: 2026.12.12
+repo_release_date: '2026-12-13'
 ---
