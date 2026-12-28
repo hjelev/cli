@@ -28,4 +28,9 @@ tags:
   - infrastructure
   - approvals
 updated: '2026-12-04'
+repo_stars: 470
+repo_updated: "2026-12-26"
+repo_created: "2026-05-19"
+repo_release: "v0.64.0"
+repo_release_date: "2026-12-04"
 ---

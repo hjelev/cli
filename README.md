@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-471-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-472-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**471 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**472 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (45) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (15) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (35) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (20) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (19) · [Utilities & Other](#utilities--other) (13)
+[File Management](#file-management) (45) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (15) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (35) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (32) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (21) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (19) · [Utilities & Other](#utilities--other) (13)
 
 ### File Management
 
@@ -484,6 +484,7 @@
 | [dive](https://github.com/wagoodman/dive) | A tool for exploring each layer in a docker image | Go | 54.8k (+31) | [Repo](https://github.com/wagoodman/dive) |
 | [dry](http://moncho.github.io/dry/) | dry - A Docker manager for the terminal @ | Go | 3.3k (+4) | [Repo](https://github.com/moncho/dry), [Website](http://moncho.github.io/dry/) |
 | [dtop](https://dtop.dev/) | Terminal dashboard for Docker monitoring across multiple hosts with Dozzle integration. | Rust | 1.5k (+12) | [Repo](https://github.com/amir20/dtop), [Website](https://dtop.dev/) |
+| [Emisar MCP bridge](https://emisar.dev/docs/mcp-reference#command-line) | CLI and MCP bridge for policy-checked infrastructure operations. | Go | 470 | [Repo](https://github.com/AndrewDryga/emisar), [Website](https://emisar.dev/docs/mcp-reference#command-line) |
 | [ephact](https://codeberg.org/gbrennon/ephact) | Rust crate that runs supported workflows locally in Linux containers. | Rust | 2 | [Repo](https://codeberg.org/gbrennon/ephact), [Website](https://codeberg.org/gbrennon/ephact) |
 | [grafatui](https://fedexist.github.io/grafatui/) | Explore Prometheus metrics and Grafana dashboards directly from your terminal, even over SSH. 🦀 📈 | Rust | 112 (+37) | [Repo](https://github.com/fedexist/grafatui), [Website](https://fedexist.github.io/grafatui/) |
 | [k10s](http://oss.p10node.com) | Kubernetes TUI you can click. Instant search, logs/exec/port-forward, 7 themes, context-aware AI.… | Go | 313 (+2) | [Repo](https://github.com/p10node/k10s), [Website](http://oss.p10node.com) |
