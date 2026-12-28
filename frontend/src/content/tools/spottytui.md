@@ -34,4 +34,9 @@ tags:
 media: >-
   https://raw.githubusercontent.com/wintercraxker/SpottyTUI/main/assets/screenshots/current/demo.gif
 updated: '2026-11-28'
+repo_stars: 26
+repo_updated: "2026-12-12"
+repo_created: "2026-11-28"
+repo_release: "v0.15.0"
+repo_release_date: "2026-11-30"
 ---
