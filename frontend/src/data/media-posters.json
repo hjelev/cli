@@ -279,6 +279,13 @@
 		"bytes": 2394333,
 		"animated": true
 	},
+	"gonzo": {
+		"media": "https://www.controltheory.com/wp-content/uploads/2026/02/framecut_gif-1-1.gif",
+		"width": 1000,
+		"height": 661,
+		"bytes": 4948161,
+		"animated": true
+	},
 	"gopass": {
 		"media": "https://github.com/gopasspw/gopass/raw/master/docs/showcase.png",
 		"width": 1000,
