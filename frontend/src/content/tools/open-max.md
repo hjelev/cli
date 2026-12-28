@@ -26,4 +26,9 @@ tags:
   - tui
   - cli
 updated: '2026-11-22'
+repo_stars: 7
+repo_updated: "2026-12-08"
+repo_created: "2026-07-02"
+repo_release: "v2026.12.25"
+repo_release_date: "2026-12-08"
 ---
