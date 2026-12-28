@@ -47,10 +47,10 @@ tags:
 media: https://raw.githubusercontent.com/gloom-sh/gloomberb/main/docs/assets/gloom-terminal.webp
 logo: https://cli.masoko.net/uploads/gloomberb/logo.svg
 updated: '2026-12-24'
-repo_stars: 2962
-repo_stars_recent: 3
-repo_updated: "2026-12-27"
+repo_stars: 2966
+repo_stars_recent: 7
+repo_updated: "2026-12-28"
 repo_created: "2026-03-25"
-repo_release: "v0.21.8"
-repo_release_date: "2026-12-24"
+repo_release: "v0.21.9"
+repo_release_date: "2026-12-27"
 ---

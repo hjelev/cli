@@ -34,7 +34,7 @@ logo: https://cli.masoko.net/uploads/jnv/logo.svg
 updated: '2026-12-19'
 repo_stars: 6149
 repo_stars_recent: 7
-repo_updated: "2026-10-26"
+repo_updated: "2026-12-28"
 repo_created: "2024-03-18"
 repo_release: "v0.7.1"
 repo_release_date: "2026-04-01"

@@ -53,7 +53,7 @@ logo: https://raw.githubusercontent.com/zsuroy/ctty/master/images/logo.svg
 updated: '2026-10-20'
 repo_stars: 274
 repo_stars_recent: 0
-repo_updated: "2026-12-27"
+repo_updated: "2026-12-28"
 repo_created: "2026-08-13"
 repo_release: "v1.4.3"
 repo_release_date: "2026-12-03"

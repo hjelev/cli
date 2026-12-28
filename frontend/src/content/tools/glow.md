@@ -35,9 +35,9 @@ tags:
 media: https://cli.masoko.net/uploads/glow/media.webp
 logo: https://avatars.githubusercontent.com/u/57376114?s=200&v=4
 updated: '2026-07-11'
-repo_stars: 28527
-repo_stars_recent: 56
-repo_updated: "2026-12-06"
+repo_stars: 28541
+repo_stars_recent: 51
+repo_updated: "2026-12-28"
 repo_created: "2019-11-04"
 repo_release: "v3.1.0"
 repo_release_date: "2026-12-01"

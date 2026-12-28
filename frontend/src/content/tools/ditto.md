@@ -40,7 +40,7 @@ repo_stars: 131
 repo_stars_recent: 1
 repo_updated: "2026-12-27"
 repo_created: "2026-06-11"
-repo_release: "v1.4.0"
+repo_release: "v1.4.1"
 repo_release_date: "2026-12-27"
 repo_badge: true
 comments: []

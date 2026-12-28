@@ -38,6 +38,7 @@ media: https://raw.githubusercontent.com/banga/git-split-diffs/main/screenshots/
 logo: https://avatars.githubusercontent.com/u/541603?v=4
 updated: '2026-12-27'
 repo_stars: 2749
+repo_stars_recent: 0
 repo_updated: "2026-10-11"
 repo_created: "2021-04-10"
 repo_release: "v2.3.0"

@@ -30,9 +30,9 @@ media: >-
   https://raw.githubusercontent.com/andmarti1424/sc-im/main/screenshots/scim-plot-graph.gif
 logo: https://raw.githubusercontent.com/andmarti1424/sc-im/dev/logo.png
 updated: '2026-09-26'
-repo_stars: 5736
-repo_stars_recent: 7
-repo_updated: "2026-12-26"
+repo_stars: 5738
+repo_stars_recent: 9
+repo_updated: "2026-12-27"
 repo_created: "2014-10-30"
 repo_release: "v0.8.5"
 repo_release_date: "2025-05-21"

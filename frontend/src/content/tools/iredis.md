@@ -46,6 +46,7 @@ media: https://raw.githubusercontent.com/laixintao/iredis/master/docs/assets/dem
 logo: https://cli.masoko.net/uploads/iredis/logo.png
 updated: '2026-12-27'
 repo_stars: 2764
+repo_stars_recent: 0
 repo_updated: "2026-11-02"
 repo_created: "2019-01-18"
 repo_release: "v1.16.0"

@@ -54,7 +54,7 @@ tags:
 media: https://cli.masoko.net/uploads/age/media.gif
 logo: https://cli.masoko.net/uploads/age/logo.png
 updated: '2026-07-08'
-repo_stars: 25102
+repo_stars: 25123
 repo_stars_recent: 177
 repo_updated: "2026-12-01"
 repo_created: "2019-05-18"

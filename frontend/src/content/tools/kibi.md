@@ -53,8 +53,8 @@ media: https://raw.githubusercontent.com/ilai-deutel/kibi/master/assets/recordin
 logo: https://raw.githubusercontent.com/ilai-deutel/kibi/master/assets/kibi.svg
 updated: '2026-08-10'
 repo_stars: 1975
-repo_stars_recent: 6
-repo_updated: "2026-12-06"
+repo_stars_recent: 7
+repo_updated: "2026-12-27"
 repo_created: "2020-02-10"
 repo_release: "v0.3.3"
 repo_release_date: "2026-02-01"

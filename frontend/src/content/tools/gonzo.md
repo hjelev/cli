@@ -48,7 +48,8 @@ tags:
 media: https://www.controltheory.com/wp-content/uploads/2026/02/framecut_gif-1-1.gif
 logo: https://cli.masoko.net/uploads/gonzo/logo.png
 updated: '2026-12-27'
-repo_stars: 2806
+repo_stars: 2807
+repo_stars_recent: 1
 repo_updated: "2026-12-24"
 repo_created: "2025-08-18"
 repo_release: "v0.5.2"

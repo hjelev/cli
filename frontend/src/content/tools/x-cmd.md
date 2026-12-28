@@ -45,7 +45,7 @@ media: https://cli.masoko.net/uploads/x-cmd/media.png
 logo: https://www.x-cmd.com/dark-logo.svg
 updated: '2026-12-10'
 repo_stars: 4783
-repo_stars_recent: 4
+repo_stars_recent: 5
 repo_updated: "2026-12-26"
 repo_created: "2022-10-01"
 repo_release: "v0.11.0"

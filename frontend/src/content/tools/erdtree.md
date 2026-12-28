@@ -58,6 +58,7 @@ media: https://raw.githubusercontent.com/solidiquis/erdtree/master/assets/top_sh
 logo: https://avatars.githubusercontent.com/u/45523555?v=4
 updated: '2026-12-27'
 repo_stars: 2606
+repo_stars_recent: 0
 repo_updated: "2024-05-19"
 repo_created: "2022-05-05"
 repo_release: "v3.1.2"

@@ -52,7 +52,8 @@ tags:
 media: https://cli.masoko.net/uploads/kondo/media.png
 logo: https://fav.farm/%F0%9F%A7%B9
 updated: '2026-12-27'
-repo_stars: 2642
+repo_stars: 2643
+repo_stars_recent: 1
 repo_updated: "2026-04-24"
 repo_created: "2020-01-27"
 repo_release: "v0.9"

@@ -62,7 +62,7 @@ media: https://raw.githubusercontent.com/rs/curlie/master/doc/put.png
 logo: https://avatars.githubusercontent.com/u/68232?v=4
 updated: '2026-12-12'
 repo_stars: 3744
-repo_stars_recent: 5
+repo_stars_recent: 6
 repo_updated: "2026-12-17"
 repo_created: "2018-05-26"
 repo_release: "v1.8.2"

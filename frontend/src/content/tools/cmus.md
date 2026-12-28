@@ -41,7 +41,7 @@ tags:
 media: https://cmus.github.io/cmus-2.4.3-osx.png
 logo: https://avatars.githubusercontent.com/u/3125757?s=200&v=4
 updated: '2026-11-01'
-repo_stars: 6320
+repo_stars: 6321
 repo_stars_recent: 7
 repo_updated: "2026-12-14"
 repo_created: "2012-12-29"

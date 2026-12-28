@@ -59,9 +59,9 @@ tags:
   - qwen
 logo: https://ollama.com/public/ollama-nav.png
 updated: '2026-11-15'
-repo_stars: 191568
-repo_stars_recent: 1603
-repo_updated: "2026-12-27"
+repo_stars: 191682
+repo_stars_recent: 1588
+repo_updated: "2026-12-28"
 repo_created: "2023-06-26"
 repo_release: "v0.40.26"
 repo_release_date: "2026-12-24"

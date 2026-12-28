@@ -37,7 +37,7 @@ tags:
 media: https://github.com/hatoo/oha/raw/master/demo.gif
 logo: https://avatars.githubusercontent.com/u/1667746?v=4
 updated: '2026-07-09'
-repo_stars: 10836
+repo_stars: 10838
 repo_stars_recent: 0
 repo_updated: "2026-12-27"
 repo_created: "2020-03-02"

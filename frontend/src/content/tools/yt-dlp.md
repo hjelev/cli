@@ -58,8 +58,8 @@ tags:
   - yt-dlp
 logo: https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/.github/banner.svg
 updated: '2026-11-15'
-repo_stars: 218718
-repo_stars_recent: 3784
+repo_stars: 219016
+repo_stars_recent: 3820
 repo_updated: "2026-12-26"
 repo_created: "2020-10-26"
 repo_release: "2026.12.12"

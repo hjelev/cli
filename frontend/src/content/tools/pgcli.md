@@ -40,10 +40,10 @@ tags:
 media: https://github.com/dbcli/pgcli/raw/main/screenshots/pgcli.gif
 logo: https://avatars.githubusercontent.com/u/11810727?s=200&v=4
 updated: '2026-10-25'
-repo_stars: 13458
+repo_stars: 13457
 repo_stars_recent: 0
-repo_updated: "2026-12-24"
+repo_updated: "2026-12-28"
 repo_created: "2014-10-12"
-repo_release: "v4.7.1"
-repo_release_date: "2026-09-20"
+repo_release: "v4.8.1"
+repo_release_date: "2026-12-27"
 ---

@@ -36,8 +36,8 @@ tags:
 media: https://www.youtube.com/watch?v=KT4f1s6nM44
 logo: https://databrokers.dev/apple-touch-icon.png
 updated: '2026-12-23'
-repo_stars: 12196
-repo_stars_recent: 734
+repo_stars: 13405
+repo_stars_recent: 1943
 repo_updated: "2026-12-27"
 repo_created: "2026-11-26"
 comments: []

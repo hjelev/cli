@@ -45,8 +45,8 @@ tags:
 media: https://cli.masoko.net/uploads/bat/media.png
 logo: https://cli.masoko.net/uploads/bat/logo.png
 updated: '2026-07-11'
-repo_stars: 61917
-repo_stars_recent: 93
+repo_stars: 61942
+repo_stars_recent: 101
 repo_updated: "2026-12-26"
 repo_created: "2018-04-21"
 repo_release: "v0.27.0"
