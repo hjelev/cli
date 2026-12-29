@@ -54,4 +54,9 @@ tags:
 media: https://cli.masoko.net/uploads/elia/media.png
 logo: https://cli.masoko.net/uploads/elia/logo.png
 updated: '2026-12-29'
+repo_stars: 2481
+repo_updated: "2024-10-10"
+repo_created: "2023-05-04"
+repo_release: "1.10.0"
+repo_release_date: "2024-09-14"
 ---
