@@ -34,6 +34,11 @@ installation:
       Vaishnav-Sabari-Girish/taps/comchan
   - method: dnf
     command: sudo dnf copr enable vaishnavs/ComChan && sudo dnf install comchan
+  - method: zypper
+    command: >-
+      sudo zypper addrepo
+      https://download.opensuse.org/repositories/home:/vaishnavs/openSUSE_Tumbleweed/home:vaishnavs.repo
+      && sudo zypper refresh && sudo zypper install comchan
 platforms:
   - Linux
   - macOS
@@ -53,7 +58,8 @@ tags:
   - tui
 media: https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki/videos/normal.gif
 logo: https://cli.masoko.net/uploads/comchan/logo.png
-updated: '2026-12-13'
+updated: '2026-12-29'
+comments: []
 repo_stars: 182
 repo_stars_recent: 2
 repo_updated: "2026-12-29"
