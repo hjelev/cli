@@ -46,9 +46,9 @@ tags:
 media: https://raw.githubusercontent.com/jorgerojas26/lazysql/main/images/lazysql.png
 logo: https://fav.farm/%F0%9F%97%84%EF%B8%8F
 updated: '2026-12-10'
-repo_stars: 4494
-repo_stars_recent: 11
-repo_updated: "2026-12-09"
+repo_stars: 4496
+repo_stars_recent: 13
+repo_updated: "2026-12-29"
 repo_created: "2023-05-29"
 repo_release: "v0.7.0"
 repo_release_date: "2026-10-12"

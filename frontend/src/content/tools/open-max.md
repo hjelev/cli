@@ -28,10 +28,11 @@ tags:
 media: https://github.com/Max17190/open-max/raw/main/docs/assets/demo.svg
 logo: https://useopenmax.dev/favicon.svg
 updated: '2026-12-28'
-comments: []
 repo_stars: 7
-repo_updated: '2026-12-08'
-repo_created: '2026-07-02'
-repo_release: v2026.12.25
-repo_release_date: '2026-12-08'
+repo_stars_recent: 0
+repo_updated: "2026-12-08"
+repo_created: "2026-07-02"
+repo_release: "v2026.12.25"
+repo_release_date: "2026-12-08"
+comments: []
 ---

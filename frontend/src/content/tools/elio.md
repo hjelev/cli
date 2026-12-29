@@ -32,9 +32,9 @@ platforms: [Linux, macOS]
 tags: [tui, file-manager, previews, rust, cli, file-browser, image-preview, kitty-graphics, ratatui, sixel, terminal]
 logo: "https://avatars.githubusercontent.com/u/275331632?v=4"
 media: "https://elio-fm.github.io/videos/previews.webm"
-repo_stars: 959
-repo_stars_recent: 22
-repo_updated: "2026-12-27"
+repo_stars: 960
+repo_stars_recent: 23
+repo_updated: "2026-12-28"
 repo_created: "2026-03-09"
 repo_release: "v1.16.0"
 repo_release_date: "2026-12-12"

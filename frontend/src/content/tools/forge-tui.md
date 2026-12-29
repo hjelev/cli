@@ -33,9 +33,9 @@ logo: https://forge.runs-on.dev/favicon.svg
 updated: '2026-12-24'
 repo_stars: 3
 repo_stars_recent: 0
-repo_updated: "2026-12-21"
+repo_updated: "2026-12-29"
 repo_created: "2026-11-03"
-repo_release: "v0.7.2"
-repo_release_date: "2026-12-15"
+repo_release: "v0.8.1"
+repo_release_date: "2026-12-29"
 comments: []
 ---

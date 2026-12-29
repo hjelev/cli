@@ -46,8 +46,8 @@ tags:
 media: https://cli.masoko.net/uploads/dekit/media.png
 logo: https://cli.masoko.net/uploads/dekit/logo.svg
 updated: '2026-12-27'
-repo_stars: 2862
-repo_stars_recent: 0
+repo_stars: 2864
+repo_stars_recent: 2
 repo_updated: "2026-12-27"
 repo_created: "2021-08-30"
 repo_release: "v0.12.1"

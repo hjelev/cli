@@ -47,8 +47,8 @@ media: >-
   https://raw.githubusercontent.com/jonathanobino/prettygit/main/docs/screenshots/prettygit-demo.gif
 logo: https://jonathanobino.xyz/prettygit/mark.svg
 updated: '2026-12-19'
-repo_stars: 9
-repo_stars_recent: 9
+repo_stars: 10
+repo_stars_recent: 6
 repo_updated: "2026-12-28"
 repo_created: "2026-12-15"
 repo_release: "v1.3.1"

@@ -63,8 +63,8 @@ media: >-
   https://raw.githubusercontent.com/lycheeverse/lychee/master/assets/screencast.svg
 logo: https://lychee.cli.rs/favicon.svg
 updated: '2026-12-11'
-repo_stars: 4249
-repo_stars_recent: 47
+repo_stars: 4252
+repo_stars_recent: 50
 repo_updated: "2026-12-28"
 repo_created: "2020-08-04"
 repo_release: "lychee-v0.25.0"

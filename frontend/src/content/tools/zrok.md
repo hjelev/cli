@@ -46,9 +46,9 @@ logo: https://netfoundry.io/docs/img/zrok-1.0.0-rocket-purple.svg
 updated: '2026-12-10'
 repo_stars: 4876
 repo_stars_recent: 22
-repo_updated: "2026-12-23"
+repo_updated: "2026-12-28"
 repo_created: "2022-07-18"
-repo_release: "v2.0.12"
-repo_release_date: "2026-12-09"
+repo_release: "v2.0.13"
+repo_release_date: "2026-12-28"
 comments: []
 ---

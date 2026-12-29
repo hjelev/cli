@@ -62,9 +62,9 @@ tags:
 media: https://raw.githubusercontent.com/Gaurav-Gosain/tuios/main/assets/demo.avif
 logo: https://tuios.dev/brand/mark-32.svg
 updated: '2026-12-01'
-repo_stars: 7063
-repo_stars_recent: 91
-repo_updated: "2026-12-28"
+repo_stars: 7069
+repo_stars_recent: 97
+repo_updated: "2026-12-29"
 repo_created: "2025-09-06"
 repo_release: "v0.13.3"
 repo_release_date: "2026-11-16"

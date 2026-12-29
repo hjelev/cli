@@ -55,9 +55,9 @@ media: >-
   https://raw.githubusercontent.com/floatpane/matcha/master/public/assets/demo.gif
 logo: https://matcha.email/assets/logo-transparent.png
 updated: '2026-10-20'
-repo_stars: 1295
-repo_stars_recent: 27
-repo_updated: "2026-12-27"
+repo_stars: 1300
+repo_stars_recent: 32
+repo_updated: "2026-12-29"
 repo_created: "2025-07-28"
 repo_release: "v1.9.0"
 repo_release_date: "2026-12-26"
