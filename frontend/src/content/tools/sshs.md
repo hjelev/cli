@@ -2,7 +2,15 @@
 name: sshs
 category: SSH & Remote Access
 short_description: Terminal user interface for SSH
-description: It uses ~/.ssh/config to list and connect to hosts.
+description: >-
+  Terminal user interface written in Rust for browsing, searching, and
+  connecting to SSH hosts.
+
+  Reads entries directly from ~/.ssh/config (or a custom config file) and
+  launches your system ssh client.
+
+  Distributed across major package managers (Homebrew, Cargo, Nix, .deb, and
+  prebuilt binaries).
 repository_url: https://github.com/quantumsheep/sshs
 author: Nathanael Demacon
 license: MIT
@@ -29,12 +37,12 @@ tags:
   - connection-manager
 media: https://cli.masoko.net/uploads/sshs/media.gif
 logo: https://avatars.githubusercontent.com/u/7271496?v=4
-updated: '2026-10-20'
+updated: '2026-12-29'
+comments: []
 repo_stars: 1665
 repo_stars_recent: 3
-repo_updated: "2026-08-29"
-repo_created: "2022-01-31"
-repo_release: "4.8.0"
-repo_release_date: "2026-08-28"
-comments: []
+repo_updated: '2026-08-29'
+repo_created: '2022-01-31'
+repo_release: 4.8.0
+repo_release_date: '2026-08-28'
 ---
