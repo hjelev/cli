@@ -40,4 +40,9 @@ tags:
 media: https://raw.githubusercontent.com/hanshuaikang/NBping/main/docs/imgs/views.gif
 logo: https://fav.farm/%F0%9F%8F%8E
 updated: '2026-12-29'
+repo_stars: 2262
+repo_updated: "2026-08-31"
+repo_created: "2024-12-21"
+repo_release: "v0.7.1"
+repo_release_date: "2026-06-28"
 ---
