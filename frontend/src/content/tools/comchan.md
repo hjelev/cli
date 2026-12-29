@@ -37,7 +37,7 @@ installation:
   - method: zypper
     command: >-
       sudo zypper addrepo
-      https://download.opensuse.org/repositories/home:/OBS_USER/openSUSE_Tumbleweed/home:vaishnavs.repo
+      https://download.opensuse.org/repositories/home:/vaishnavs/openSUSE_Tumbleweed/home:vaishnavs.repo
       && sudo zypper refresh && sudo zypper install comchan
 platforms:
   - Linux
