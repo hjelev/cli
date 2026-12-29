@@ -41,4 +41,9 @@ tags:
 media: https://raw.githubusercontent.com/anufrievroman/calcure/main/screenshot.png
 logo: https://cli.masoko.net/uploads/calcure/logo.png
 updated: '2026-12-29'
+repo_stars: 2418
+repo_updated: "2026-12-02"
+repo_created: "2020-11-29"
+repo_release: "3.4"
+repo_release_date: "2026-08-29"
 ---
