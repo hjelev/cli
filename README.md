@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-482-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-483-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**482 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**483 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (46) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (16) · [Notes & Documents](#notes--documents) (25) · [Development Tools](#development-tools) (35) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (34) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (23) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (22) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (22) · [Utilities & Other](#utilities--other) (13)
+[File Management](#file-management) (46) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (23) · [Productivity](#productivity) (16) · [Notes & Documents](#notes--documents) (25) · [Development Tools](#development-tools) (35) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (34) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (23) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (22) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (22) · [Utilities & Other](#utilities--other) (13)
 
 ### File Management
 
@@ -161,6 +161,7 @@
 | [bpftop](https://bpftop.sh) | bpftop provides a dynamic real-time view of running eBPF programs. | C | 2.7k (+3) | [Repo](https://github.com/jfernandez/bpftop), [Website](https://bpftop.sh) |
 | [bpytop](https://github.com/aristocratos/bpytop) | Linux/OSX/FreeBSD resource monitor | Python | 10.9k | [Repo](https://github.com/aristocratos/bpytop) |
 | [btop](https://github.com/aristocratos/btop) | A monitor of resources | C++ | 35.9k (+165) | [Repo](https://github.com/aristocratos/btop) |
+| [cpufetch](https://github.com/Dr-Noob/cpufetch) | Simple yet fancy CPU architecture fetching tool | C | 2.2k | [Repo](https://github.com/Dr-Noob/cpufetch) |
 | [fastfetch](https://github.com/fastfetch-cli/fastfetch) | A maintained, feature-rich and performance oriented, neofetch like system information tool. | C | 25.8k (+129) | [Repo](https://github.com/fastfetch-cli/fastfetch) |
 | [glances](http://nicolargo.github.io/glances/) | Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows… | Python | 34.2k (+51) | [Repo](https://github.com/nicolargo/glances), [Website](http://nicolargo.github.io/glances/) |
 | [gotop](https://github.com/xxxserxxx/gotop) | A terminal based graphical activity monitor inspired by gtop and vtop | Go | 3.1k | [Repo](https://github.com/xxxserxxx/gotop) |
