@@ -1,6 +1,6 @@
 ---
 name: pspg
-category: Utilities & Other
+category: Data Processing
 short_description: >-
   Unix pager (with very rich functionality) designed for work with tables.
   Designed for PostgreSQL, but MySQL is supported too. Works well

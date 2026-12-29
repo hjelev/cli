@@ -1,6 +1,6 @@
 ---
 name: gloomberb
-category: Data Processing
+category: Productivity
 short_description: Open-source market research, in your terminal.
 description: >-
   Gloomberb is a terminal-based market-research tool that aggregates quotes,

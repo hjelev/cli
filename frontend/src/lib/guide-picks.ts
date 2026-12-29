@@ -249,6 +249,29 @@ export const GUIDE_PICKS: Record<string, Record<string, string>> = {
 		peco: 'if you want a small filter for piped text and nothing more.',
 		navi: 'if what you search for is commands.',
 	},
+	tree: {
+		lstr: 'for the closest thing to tree, plus an interactive mode.',
+		erdtree: 'if you also want to know how much space each branch takes up.',
+		eza: 'if you already use it for ls: eza --tree does the job.',
+		broot: 'if the tree is too big to read and you would rather search it.',
+	},
+	chatgpt: {
+		aichat: 'if you want one tool for chat, shell commands and scripts, with most providers supported.',
+		oterm: 'if you run models with Ollama and want a full-screen chat window.',
+		elia: 'if you want to bring your exported ChatGPT history along, though it has not been updated since 2024.',
+		tgpt: 'for quick one-off questions from the shell.',
+	},
+	'google-calendar': {
+		khal: 'if you already sync a CalDAV calendar with vdirsyncer.',
+		chroncal: 'if you want CalDAV sync built in, and a CLI you can script.',
+		calcure: 'if you want your calendar and task list on one screen.',
+	},
+	'total-commander': {
+		mc: 'for the classic that nearly every distribution packages.',
+		far2l: 'if you come from FAR Manager on Windows.',
+		vifm: 'if you want two panes with Vim keys.',
+		mcommander: 'if you like mc but want panels for git, Docker, Kubernetes or S3.',
+	},
 	// ---------- collections ----------
 	'modern-unix': {
 		ripgrep: 'and fd are the best first installs: searching is where the speed is most obvious.',
@@ -277,7 +300,14 @@ export const GUIDE_PICKS: Record<string, Record<string, string>> = {
 	'kubernetes-tuis': {
 		k9s: 'is the standard choice for working in a cluster.',
 		kdash: 'if you mostly want to watch, not change, things.',
-		cloudlens: 'if you want the k9s style for AWS and GCP.',
+		lazydocker: 'if you run plain Docker or Compose rather than a cluster.',
+		dive: 'to see what makes an image so large.',
+	},
+	'aws-cloud-tools': {
+		taws: 'to browse and manage AWS resources, including starting and stopping EC2 instances.',
+		cloudlens: 'if you use both AWS and GCP and like the k9s style.',
+		az2aws: 'if your team signs in to AWS through Microsoft Entra ID.',
+		rclone: 'to copy or sync files with S3 and dozens of other providers.',
 	},
 	'terminal-music-players': {
 		cmus: 'for a local library: small, quick and well proven.',
@@ -470,6 +500,7 @@ export const GUIDE_PICKS: Record<string, Record<string, string>> = {
 	'macos-tools': {
 		mole: 'to free disk space.',
 		zerobrew: 'to install Homebrew packages faster.',
+		macmon: 'to watch CPU, GPU and power on Apple Silicon.',
 		fastfetch: 'to see your system details at a glance.',
 	},
 	'http-debugging-load-testing': {

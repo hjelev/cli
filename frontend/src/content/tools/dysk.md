@@ -1,6 +1,6 @@
 ---
 name: dysk
-category: System Monitoring
+category: File Management
 short_description: A linux utility to get information on filesystems, like df but better
 description: >-
   dysk is a cross-platform command-line utility that reports mounted filesystem

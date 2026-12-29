@@ -1,6 +1,6 @@
 ---
 name: mango-editor
-category: Development Tools
+category: Text Editors
 short_description: >-
   Mango (mg) — fast, pure-Go terminal IDE with multi-server LSP, Magit-style
   Git, embedded PTY AI agents, Mentor Mode, floating AI Chat

@@ -10,6 +10,7 @@ import {
 	siDocker,
 	siGithub,
 	siGnubash,
+	siGooglecalendar,
 	siJson,
 	siLens,
 	siNvidia,
@@ -69,6 +70,14 @@ export const COLLECTION_ICONS: Record<string, string> = {
 		<circle cx="32" cy="32" r="8" fill="none" stroke="#fff" stroke-width="2.5" />
 		<path d="M32 32V19M32 32L42.2 23.9M32 32L44.7 34.9M32 32L37.6 43.7M32 32L26.4 43.7M32 32L19.3 34.9M32 32L21.8 23.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" />
 		<circle cx="32" cy="32" r="3" fill="#fff" />`,
+	// a cloud over a storage bucket and a server
+	'aws-cloud-tools': `
+		<path d="M19 34a9 9 0 0 1-1-17.9A14 14 0 0 1 45 15a9.5 9.5 0 0 1 1 19z" fill="${BLUE}" />
+		<path d="M22 34v7M43 34v7" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
+		<path d="M12 43h20l-3 13H15z" fill="${AMBER}" />
+		<rect x="36" y="43" width="18" height="13" rx="3" fill="${GREEN}" />
+		<circle cx="41" cy="49.5" r="2" fill="#fff" />
+		<rect x="45" y="48" width="6" height="3" rx="1.5" fill="#fff" fill-opacity="0.85" />`,
 	// a note over an equalizer
 	'terminal-music-players': `
 		<rect x="10" y="40" width="7" height="14" rx="2" fill="${GREEN}" />
@@ -605,7 +614,7 @@ export const CATEGORY_ICONS: Record<string, string> = {
 // Alternatives whose original app has a logo show that logo (from simple-icons,
 // like the language tiles); the rest get a drawing of what the classic command
 // does. Both keyed by alternative slug (see ALTERNATIVES in lib/guides.ts).
-export const ALTERNATIVE_BRANDS: Record<string, SimpleIcon> = {
+export const ALTERNATIVE_BRANDS: Record<string, Pick<SimpleIcon, 'hex' | 'path'>> = {
 	'ctrl-r': siGnubash,
 	'vim': siVim,
 	'tmux': siTmux,
@@ -623,6 +632,9 @@ export const ALTERNATIVE_BRANDS: Record<string, SimpleIcon> = {
 	'github-desktop': siGithub,
 	'slack': siWhatsapp,
 	'wetransfer': siWetransfer,
+	'google-calendar': siGooglecalendar,
+	// OpenAI logo from simple-icons 13; later versions no longer ship it.
+	'chatgpt': { hex: '412991', path: 'M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z' },
 };
 
 export const ALTERNATIVE_ICONS: Record<string, string> = {
@@ -900,4 +912,20 @@ export const ALTERNATIVE_ICONS: Record<string, string> = {
 		<rect x="37" y="26" width="5" height="10" rx="1" fill="#fff" />
 		<rect x="44" y="20" width="5" height="16" rx="1" fill="#fff" />
 		<path d="M32 42v6M32 48l-10 8M32 48l10 8" stroke="var(--fg-dim)" stroke-width="3.5" stroke-linecap="round" />`,
+	// a folder branching into files and a subfolder
+	'tree': `
+		<path d="M15 22v30h12M15 34h12" fill="none" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+		<path d="M8 11a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z" fill="${AMBER}" />
+		<rect x="31" y="29" width="8" height="10" rx="2" fill="${BLUE}" />
+		<rect x="43" y="32.5" width="13" height="3" rx="1.5" fill="var(--fg-dim)" />
+		<rect x="31" y="47" width="8" height="10" rx="2" fill="${GREEN}" />
+		<rect x="43" y="50.5" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />`,
+	// two file panels with a copy arrow and the function-key bar
+	'total-commander': `
+		<rect x="7" y="10" width="24" height="36" rx="3" fill="${BLUE}" />
+		<rect x="33" y="10" width="24" height="36" rx="3" fill="${BLUE}" />
+		<path d="M12 17h13M12 31h10M12 38h12M38 17h11M38 24h13M38 38h9" stroke="#fff" stroke-opacity="0.8" stroke-width="3" stroke-linecap="round" />
+		<rect x="10" y="21" width="18" height="6" rx="1.5" fill="${AMBER}" />
+		<path d="M25 31h14M34 26l5 5-5 5" fill="none" stroke="${GREEN}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+		<path d="M9 52h7M21 52h7M33 52h7M45 52h7" stroke="var(--fg-dim)" stroke-width="4" stroke-linecap="round" />`,
 };

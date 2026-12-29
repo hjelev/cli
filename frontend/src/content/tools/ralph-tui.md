@@ -1,6 +1,6 @@
 ---
 name: ralph-tui
-category: Development Tools
+category: AI
 short_description: >-
   Terminal UI that runs AI coding agents in an autonomous loop through task
   lists with live monitoring.

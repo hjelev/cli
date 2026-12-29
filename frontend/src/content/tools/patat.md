@@ -1,6 +1,6 @@
 ---
 name: patat
-category: Productivity
+category: Notes & Documents
 short_description: Terminal-based presentations using Pandoc
 description: >-
   patat is a terminal-based presentation engine that renders markdown,
