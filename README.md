@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-474-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-475-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**474 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**475 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (45) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (15) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (35) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (33) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (21) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (20) · [Utilities & Other](#utilities--other) (13)
+[File Management](#file-management) (45) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (22) · [Productivity](#productivity) (15) · [Notes & Documents](#notes--documents) (24) · [Development Tools](#development-tools) (36) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (33) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (22) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (21) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (20) · [Utilities & Other](#utilities--other) (13)
 
 ### File Management
 
@@ -255,6 +255,7 @@
 | [just](https://just.systems) | 🤖 Just a command runner | Rust | 37.2k (+85) | [Repo](https://github.com/casey/just), [Website](https://just.systems) |
 | [lychee](https://lychee.cli.rs) | ⚡ Fast, async, stream-based link checker written in Rust. Finds broken URLs and mail addresses… | Rust | 4.3k (+50) | [Repo](https://github.com/lycheeverse/lychee), [Website](https://lychee.cli.rs) |
 | [mise](https://mise.en.dev) | dev tools, env vars, task runner | Rust | 37.6k (+553) | [Repo](https://github.com/jdx/mise), [Website](https://mise.en.dev) |
+| [ralph-tui](https://ralph-tui.com) | Terminal UI that runs AI coding agents in an autonomous loop through task lists with live… | TypeScript | 2.5k | [Repo](https://github.com/subsy/ralph-tui), [Website](https://ralph-tui.com) |
 | [reeve](https://yetidevworks.com/reeve) | A TUI based local web development stack for macOS and Linux. | Rust | 110 (+2) | [Repo](https://github.com/yetidevworks/reeve), [Website](https://yetidevworks.com/reeve) |
 | [regex-tui](https://github.com/vitor-mariano/regex-tui) | A terminal user interface (TUI) application for testing and visualizing regular expressions in… | Go | 372 (+1) | [Repo](https://github.com/vitor-mariano/regex-tui) |
 | [scc](https://github.com/boyter/scc) | Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and… | Go | 9k (+24) | [Repo](https://github.com/boyter/scc) |
