@@ -38,10 +38,10 @@ tags:
 media: https://cli.masoko.net/uploads/mistral-vibe/media.png
 logo: https://avatars.githubusercontent.com/u/132372032?s=200&v=4
 updated: '2026-12-08'
-repo_stars: 5622
-repo_stars_recent: 23
-repo_updated: "2026-12-11"
+repo_stars: 5814
+repo_stars_recent: 188
+repo_updated: "2026-12-23"
 repo_created: "2025-12-08"
-repo_release: "v3.2.3"
-repo_release_date: "2026-12-11"
+repo_release: "v3.2.9"
+repo_release_date: "2026-12-23"
 ---

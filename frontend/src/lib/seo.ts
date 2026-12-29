@@ -24,6 +24,19 @@ export function pageTitle(base: string, currentPage = 1): string {
 	return branded.length <= TITLE_MAX ? branded : paged;
 }
 
+// Heading and <title> for a category page. Most names read well with "CLI
+// Tools" after them; these already name a kind of tool, or don't.
+const CATEGORY_HEADINGS: Record<string, string> = {
+	'Development Tools': 'CLI Development Tools',
+	'HTTP & API Clients': 'HTTP & API Clients for the Terminal',
+	'Text Editors': 'CLI & TUI Text Editors',
+	Logs: 'CLI Tools for Logs',
+	'Shell & Terminal': 'Shell & Terminal Tools',
+	'Video & Images': 'Video & Image CLI Tools',
+	'Utilities & Other': 'CLI Utilities',
+};
+export const categoryHeading = (category: string): string => CATEGORY_HEADINGS[category] ?? `${category} CLI Tools`;
+
 // Max meta description length before Google cuts it off in results.
 const DESCRIPTION_MAX = 160;
 
@@ -120,13 +133,29 @@ export function itemListLd(tools: Tool[], offset = 0): Record<string, unknown> {
 	};
 }
 
+// The site's own logo, for Google's knowledge panel and site-name/logo
+// display. Google needs at least 112×112 and a crawlable URL.
+export function organizationLd(): Record<string, unknown> {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'Organization',
+		'@id': `${SITE_ORIGIN}/#organization`,
+		name: SITE_NAME,
+		url: `${SITE_ORIGIN}/`,
+		logo: { '@type': 'ImageObject', url: `${SITE_ORIGIN}/apple-touch-icon.png`, width: 180, height: 180 },
+		sameAs: ['https://github.com/hjelev/cli'],
+	};
+}
+
 export function websiteLd(description: string): Record<string, unknown> {
 	return {
 		'@context': 'https://schema.org',
 		'@type': 'WebSite',
 		name: SITE_NAME,
+		alternateName: 'cli.masoko.net',
 		url: `${SITE_ORIGIN}/`,
 		description,
+		publisher: { '@id': `${SITE_ORIGIN}/#organization` },
 		potentialAction: {
 			'@type': 'SearchAction',
 			target: { '@type': 'EntryPoint', urlTemplate: `${SITE_ORIGIN}/?q={search_term_string}` },
@@ -137,13 +166,19 @@ export function websiteLd(description: string): Record<string, unknown> {
 
 export function softwareLd(tool: Tool): Record<string, unknown> {
 	const { data } = tool;
+	const card = `${SITE_ORIGIN}/og/tools/${tool.id}.png`;
 	return {
 		'@context': 'https://schema.org',
 		'@type': 'SoftwareApplication',
 		name: data.name,
 		description: data.short_description,
 		url: toolUrl(tool),
-		image: `${SITE_ORIGIN}/og/tools/${tool.id}.png`,
+		// The tool's own logo first, so Google can pick it as the result's
+		// thumbnail (and index it in Images); the share card is the fallback.
+		image: data.logo
+			? [{ '@type': 'ImageObject', url: data.logo, caption: `${data.name} logo` }, card]
+			: card,
+		thumbnailUrl: data.logo ?? card,
 		applicationCategory: 'DeveloperApplication',
 		applicationSubCategory: data.category,
 		operatingSystem: data.platforms.join(', '),

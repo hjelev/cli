@@ -1,9 +1,8 @@
 ---
 name: rsync
-category: File Management
+category: Backup, Sync & Transfer
 short_description: >-
-  An open source utility that provides fast incremental file transfer. It also
-  has useful features for backup and restore operations among man
+  An open source utility that provides fast incremental file transfer, with useful features for backup and restore
 description: >-
   Fast incremental syncing: Transfers only changed file data and directory trees
   to speed up local and remote file synchronization.  
@@ -55,11 +54,11 @@ tags:
   - incremental-transfer
 logo: https://cli.masoko.net/uploads/rsync/logo.png
 updated: '2026-12-10'
-repo_stars: 5419
-repo_stars_recent: 5
-repo_updated: "2026-12-11"
+repo_stars: 5453
+repo_stars_recent: 33
+repo_updated: "2026-12-28"
 repo_created: "2020-05-25"
-repo_release: "v3.5.2"
-repo_release_date: "2026-11-03"
+repo_release: "v3.5.3"
+repo_release_date: "2026-12-28"
 comments: []
 ---

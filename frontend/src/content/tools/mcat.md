@@ -1,6 +1,6 @@
 ---
 name: mcat
-category: Video & Images
+category: Notes & Documents
 short_description: Terminal image, video, PDF, and Markdown viewer
 description: >-
   mcat is a terminal-based markdown viewer and utility written in Rust designed
@@ -48,9 +48,9 @@ tags:
 media: https://github.com/Skardyy/assets-for-repos/raw/main/mcat_opt.gif
 logo: https://cli.masoko.net/uploads/mcat/logo.png
 updated: '2026-11-01'
-repo_stars: 1496
-repo_stars_recent: 12
-repo_updated: "2026-12-12"
+repo_stars: 1522
+repo_stars_recent: 23
+repo_updated: "2026-12-27"
 repo_created: "2025-04-14"
 repo_release: "v0.7.0"
 repo_release_date: "2026-12-12"

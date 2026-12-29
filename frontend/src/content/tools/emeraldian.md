@@ -35,10 +35,10 @@ tags:
 media: https://raw.githubusercontent.com/iamrohithrnair/emeraldian/main/docs/demo.gif
 logo: https://emeraldian-tui.github.io/logo.png
 updated: '2026-08-09'
-repo_stars: 598
-repo_stars_recent: 5
-repo_updated: "2026-10-30"
+repo_stars: 607
+repo_stars_recent: 9
+repo_updated: "2026-12-24"
 repo_created: "2026-07-27"
-repo_release: "v0.10.2"
-repo_release_date: "2026-10-30"
+repo_release: "v0.10.4"
+repo_release_date: "2026-12-24"
 ---

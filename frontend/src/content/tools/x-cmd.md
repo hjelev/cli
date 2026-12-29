@@ -44,10 +44,10 @@ tags:
 media: https://cli.masoko.net/uploads/x-cmd/media.png
 logo: https://www.x-cmd.com/dark-logo.svg
 updated: '2026-12-10'
-repo_stars: 4779
-repo_stars_recent: 0
-repo_updated: "2026-11-24"
+repo_stars: 4785
+repo_stars_recent: 7
+repo_updated: "2026-12-26"
 repo_created: "2022-10-01"
-repo_release: "v0.10.15"
-repo_release_date: "2026-10-31"
+repo_release: "v0.11.0"
+repo_release_date: "2026-11-24"
 ---

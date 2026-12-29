@@ -2,7 +2,7 @@ import type { CollectionEntry } from 'astro:content';
 import { CATEGORIES } from './schema';
 import { slugify } from './slug';
 import { MIN_INDEXABLE_LISTINGS } from './config';
-import { NOISE_TAGS } from './tag-noise';
+import { NOISE_TAGS, TAG_ALIASES } from './tag-noise';
 
 // Standard Levenshtein edit distance (DP table).
 function levenshtein(a: string, b: string): number {
@@ -41,6 +41,10 @@ export function getReservedSlugs(tools: CollectionEntry<'tools'>[]): Set<string>
 	return slugs;
 }
 
+// Listings may still carry a spelling that TAG_ALIASES folds into another tag
+// (e.g. "golang" → "go"); other tags keep their original text.
+const canonicalTag = (tag: string): string => TAG_ALIASES[slugify(tag)] ?? tag;
+
 // Every page that lists tags asks this for every tag, so memoize per reserved
 // set. Pages build their own Set, so key on its contents (the sets are tiny),
 // not its identity.
@@ -53,7 +57,7 @@ export function isRedundantTag(tag: string, reservedSlugs: Set<string>): boolean
 	const cached = cache.get(tag);
 	if (cached !== undefined) return cached;
 
-	const tagSlug = slugify(tag);
+	const tagSlug = slugify(canonicalTag(tag));
 	let result = NOISE_TAGS.has(tagSlug) || reservedSlugs.has(tagSlug);
 	if (!result) {
 		for (const reserved of reservedSlugs) {
@@ -68,7 +72,7 @@ export function isRedundantTag(tag: string, reservedSlugs: Set<string>): boolean
 }
 
 export function filterDisplayTags(tags: string[], reservedSlugs: Set<string>): string[] {
-	return tags.filter((tag) => !isRedundantTag(tag, reservedSlugs));
+	return [...new Set(tags.map(canonicalTag))].filter((tag) => !isRedundantTag(tag, reservedSlugs));
 }
 
 export interface TagGroup {
@@ -85,7 +89,7 @@ export function groupTagsBySlug(
 ): Map<string, TagGroup> {
 	const groups = new Map<string, TagGroup>();
 	for (const tool of tools) {
-		for (const tag of tool.data.tags) {
+		for (const tag of tool.data.tags.map(canonicalTag)) {
 			if (isRedundantTag(tag, reservedSlugs)) continue;
 			const slug = slugify(tag);
 			const group = groups.get(slug) ?? { labels: [], toolIds: new Set<string>() };

@@ -1,6 +1,6 @@
 ---
 name: httplab
-category: Development Tools
+category: HTTP & API Clients
 short_description: The interactive web server
 description: >-
   HTTPLab is an interactive HTTP server written in Go that captures incoming
@@ -49,7 +49,7 @@ media: https://raw.githubusercontent.com/qustavo/httplab/master/images/screencas
 logo: >-
   https://raw.githubusercontent.com/qustavo/httplab/master/images/httplab_logo.png
 updated: '2026-12-11'
-repo_stars: 4142
+repo_stars: 4137
 repo_stars_recent: 0
 repo_updated: "2024-02-05"
 repo_created: "2017-02-08"

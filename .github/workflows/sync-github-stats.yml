@@ -18,13 +18,14 @@ jobs:
   sync-github-stats:
     runs-on: ubuntu-latest
     steps:
+      # repo_stars_recent diffs against the repo_stars committed 14 days ago, so
+      # this needs history. Full depth on purpose: --shallow-since cuts *all*
+      # parents of a merge when one of them predates the cutoff, so merging a
+      # weeks-old PR branch would hide the rest of master's history.
       - name: Checkout
         uses: actions/checkout@v7
-
-      # repo_stars_recent diffs against the repo_stars committed 14 days ago,
-      # so pull enough history past the default depth-1 clone to reach it.
-      - name: Fetch recent history
-        run: git fetch --shallow-since="$(date -u -d '21 days ago' +%F)" origin "${{ github.ref_name }}"
+        with:
+          fetch-depth: 0
 
       - name: Setup Node
         uses: actions/setup-node@v6

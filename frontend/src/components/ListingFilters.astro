@@ -1,0 +1,96 @@
+---
+// Language filter and sort order for a category page. Without a choice the
+// page's own static, paginated list stays; with one, the matching tools from
+// the whole category are rendered into #search-results instead. The page must
+// provide #tool-grid, #search-results and (optionally) a <Pagination>.
+interface Props {
+	category: string;
+	languages: string[];
+}
+
+const { category, languages } = Astro.props;
+---
+
+<!-- Hidden until the script runs: the controls do nothing without it. -->
+<section class="filters compact" id="listing-filters" data-category={category} hidden>
+	<p class="result-count" role="status"></p>
+	<div class="filter-selects">
+		{languages.length > 1 && (
+			<select id="language-filter" aria-label="Language">
+				<option value="">All languages</option>
+				{languages.map((language) => <option value={language}>{language}</option>)}
+			</select>
+		)}
+		<select id="sort-filter" aria-label="Sort order">
+			<option value="">Verified first</option>
+			<option value="stars">Most stars</option>
+			<option value="trending">Trending (2 weeks)</option>
+			<option value="updated">Recently updated</option>
+		</select>
+	</div>
+</section>
+
+<script>
+	import { byStars, byTrending, loadTools, prefetchToolsOn, renderCard } from '../lib/listing-client';
+
+	const section = document.getElementById('listing-filters') as HTMLElement;
+	const status = section.querySelector('.result-count') as HTMLElement;
+	const languageFilter = document.getElementById('language-filter') as HTMLSelectElement | null;
+	const sortFilter = document.getElementById('sort-filter') as HTMLSelectElement;
+	const grid = document.getElementById('tool-grid') as HTMLUListElement;
+	const results = document.getElementById('search-results') as HTMLUListElement;
+	const pagination = document.querySelector<HTMLElement>('.pagination');
+	const selects = [
+		[languageFilter, 'language'],
+		[sortFilter, 'sort'],
+	] as const;
+
+	// Bumped on every call so a slow index download can't apply stale filters.
+	let run = 0;
+	async function apply() {
+		const current = ++run;
+		const language = languageFilter?.value ?? '';
+		const sort = sortFilter.value;
+
+		const params = new URLSearchParams();
+		for (const [select, key] of selects) if (select?.value) params.set(key, select.value);
+		const query = params.toString();
+		history.replaceState(null, '', `${location.pathname}${query ? `?${query}` : ''}${location.hash}`);
+
+		const filtering = language !== '' || sort !== '';
+		if (filtering) {
+			let tools;
+			try {
+				tools = await loadTools();
+			} catch {
+				if (current === run) status.textContent = 'The list couldn’t load. Check your connection and try again.';
+				return;
+			}
+			if (current !== run) return;
+			// The index is in recently-updated order, so the default only needs verified tools moved up.
+			const matches = tools.filter((tool) => tool.category === section.dataset.category && (!language || tool.language === language));
+			if (sort === '') matches.sort((a, b) => Number(b.verified) - Number(a.verified));
+			if (sort === 'stars') matches.sort(byStars);
+			if (sort === 'trending') matches.sort(byTrending);
+			results.replaceChildren(...matches.map(renderCard));
+			status.textContent = `${matches.length} matching tool${matches.length === 1 ? '' : 's'}`;
+		} else {
+			results.replaceChildren();
+			status.textContent = ''; // the page header already gives the total
+		}
+		grid.hidden = filtering;
+		if (pagination) pagination.hidden = filtering;
+		results.hidden = !filtering;
+	}
+
+	const params = new URLSearchParams(location.search);
+	for (const [select, key] of selects) {
+		if (!select) continue;
+		select.value = params.get(key) ?? '';
+		if (select.selectedIndex === -1) select.value = ''; // unknown value in the URL
+		select.addEventListener('change', apply);
+	}
+	prefetchToolsOn(selects.flatMap(([select]) => (select ? [select] : [])));
+	section.hidden = false;
+	if (selects.some(([select]) => select?.value)) apply();
+</script>

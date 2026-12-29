@@ -1,6 +1,6 @@
 ---
 name: ttymap
-category: Utilities & Other
+category: Fun & Eye Candy
 short_description: Mapscii-inspired Terminal-native scriptable globe
 description: >-
   ttymap is a terminal-native globe that renders OpenStreetMap vector tiles as
@@ -38,14 +38,14 @@ tags:
   - rataui
   - rust
   - tui
-media: >-
-  https://raw.githubusercontent.com/Kohei-Wada/ttymap/refs/heads/main/assets/ttymap-zoom-wiki.png
-logo: https://avatars.githubusercontent.com/u/64008205?v=4
-updated: '2026-12-12'
-repo_stars: 138
-repo_stars_recent: 2
-repo_updated: "2026-12-12"
+media: https://kohei-wada.github.io/ttymap/img/film-roads.mp4
+logo: https://cli.masoko.net/uploads/ttymap/logo.svg
+updated: '2026-12-23'
+repo_stars: 191
+repo_stars_recent: 47
+repo_updated: "2026-12-29"
 repo_created: "2026-04-14"
-repo_release: "v0.6.0"
-repo_release_date: "2026-12-12"
+repo_release: "v0.21.0"
+repo_release_date: "2026-12-29"
+comments: []
 ---

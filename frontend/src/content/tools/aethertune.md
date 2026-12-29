@@ -35,8 +35,8 @@ media: >-
   https://github.com/nevermore23274/AetherTune/blob/main/img/showcase.gif?raw=true
 logo: https://avatars.githubusercontent.com/u/18754037?v=4
 updated: '2026-07-11'
-repo_stars: 131
-repo_stars_recent: 0
+repo_stars: 132
+repo_stars_recent: 1
 repo_updated: "2026-12-01"
 repo_created: "2026-03-14"
 repo_release: "v0.12.1"

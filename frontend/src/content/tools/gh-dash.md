@@ -41,10 +41,10 @@ tags:
 media: https://www.gh-dash.dev/overview.webm
 logo: https://cli.masoko.net/uploads/gh-dash/logo.png
 updated: '2026-11-25'
-repo_stars: 12830
-repo_stars_recent: 53
-repo_updated: "2026-11-30"
+repo_stars: 12865
+repo_stars_recent: 33
+repo_updated: "2026-12-26"
 repo_created: "2021-10-14"
-repo_release: "v4.27.0"
-repo_release_date: "2026-11-30"
+repo_release: "v4.28.1"
+repo_release_date: "2026-12-24"
 ---

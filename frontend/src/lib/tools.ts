@@ -1,4 +1,4 @@
-import { getCollection, type CollectionEntry } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
 import { filterDisplayTags } from './tag-filter';
 import { slugify } from './slug';
 
@@ -11,15 +11,22 @@ export function sortByUpdated(tools: CollectionEntry<'tools'>[]): CollectionEntr
 	});
 }
 
-// Category/tag/language listings rank tools whose README carries our badge
-// first (the reward for linking back), then fall back to newest-first. The home
-// page, feeds and the JSON API stay purely chronological via sortByUpdated.
-export function sortForListing(tools: CollectionEntry<'tools'>[]): CollectionEntry<'tools'>[] {
-	return sortByUpdated(tools).sort((a, b) => Number(Boolean(b.data.repo_badge)) - Number(Boolean(a.data.repo_badge)));
+// Most stars gained in the last 14 days first; ties, and hosts that can't report
+// recent stars, fall back to total stars, then name.
+export function sortByTrending(tools: CollectionEntry<'tools'>[]): CollectionEntry<'tools'>[] {
+	return [...tools].sort(
+		(a, b) =>
+			(b.data.repo_stars_recent ?? -1) - (a.data.repo_stars_recent ?? -1) ||
+			(b.data.repo_stars ?? -1) - (a.data.repo_stars ?? -1) ||
+			a.data.name.localeCompare(b.data.name),
+	);
 }
 
-export async function getSortedTools(): Promise<CollectionEntry<'tools'>[]> {
-	return sortByUpdated(await getCollection('tools'));
+// Category/tag/language listings rank tools whose README carries our badge
+// first (the reward for linking back), then fall back to newest-first. The home
+// page is sorted by trending; feeds and the JSON API stay chronological.
+export function sortForListing(tools: CollectionEntry<'tools'>[]): CollectionEntry<'tools'>[] {
+	return sortByUpdated(tools).sort((a, b) => Number(Boolean(b.data.repo_badge)) - Number(Boolean(a.data.repo_badge)));
 }
 
 // Most relevant tools for the "related tools" section of a tool page: ranked

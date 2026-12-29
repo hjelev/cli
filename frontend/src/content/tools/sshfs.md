@@ -35,9 +35,9 @@ tags:
   - system-utilities
 logo: https://avatars.githubusercontent.com/u/16281578?s=200&v=4
 updated: '2026-07-12'
-repo_stars: 7782
-repo_stars_recent: 18
-repo_updated: "2026-11-28"
+repo_stars: 7804
+repo_stars_recent: 21
+repo_updated: "2026-12-29"
 repo_created: "2015-12-21"
 repo_release: "sshfs-3.7.7"
 repo_release_date: "2026-11-11"
