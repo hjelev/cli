@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import { CATEGORIES } from '../lib/schema';
 import { slugify } from '../lib/slug';
-import { CATEGORY_ICONS, FALLBACK_ICON } from '../lib/tile-icons';
+import { tileIcon } from '../lib/tile-icons';
 
 // Category sidebar shared by the home listing and the category pages. On the
 // home page the links filter in place (see pages/[...page].astro); everywhere
@@ -22,10 +22,10 @@ const categories = CATEGORIES.filter((category) => counts.has(category)).sort((a
 	<ul>
 		<li>
 			<a href="/" data-category="" aria-current={current ? undefined : 'true'}>
-				<svg viewBox="8 8 48 48" width="20" height="20" aria-hidden="true">
-					<rect x="12" y="14" width="40" height="8" rx="3" fill="var(--accent-green)" />
-					<rect x="12" y="28" width="40" height="8" rx="3" fill="var(--fg-faint)" />
-					<rect x="12" y="42" width="24" height="8" rx="3" fill="var(--accent-rust)" />
+				<svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true">
+					<rect x="10" y="12" width="44" height="9" rx="4" fill="var(--accent-green)" />
+					<rect x="10" y="27.5" width="44" height="9" rx="4" fill="var(--fg-faint)" />
+					<rect x="10" y="43" width="26" height="9" rx="4" fill="var(--accent-rust)" />
 				</svg>
 				<span>All tools</span>
 				<span class="count">{tools.length}</span>
@@ -40,11 +40,11 @@ const categories = CATEGORIES.filter((category) => counts.has(category)).sort((a
 						aria-current={category === current ? 'true' : undefined}
 					>
 						<svg
-							viewBox="6 6 52 52"
-							width="20"
-							height="20"
+							viewBox="0 0 64 64"
+							width="22"
+							height="22"
 							aria-hidden="true"
-							set:html={CATEGORY_ICONS[slugify(category)] ?? FALLBACK_ICON}
+							set:html={tileIcon('category', slugify(category))}
 						/>
 						<span>{category}</span>
 						<span class="count">{counts.get(category)}</span>

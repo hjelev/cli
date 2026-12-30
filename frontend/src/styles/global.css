@@ -48,7 +48,6 @@
 		--accent-ink: #1c0b02;
 		--amber-text: #e0a83a;
 		--pine: #132b21;
-		--tile-dark-logo: var(--fg);
 	}
 }
 
@@ -843,6 +842,16 @@ span.tool-logo {
 .tile-icon {
 	display: block;
 	flex-shrink: 0;
+}
+
+/* Commands spelled out on a tile (see type() in lib/tile-icons.ts) */
+.tile-type {
+	font-family: var(--font);
+	font-weight: 800;
+	font-variation-settings: var(--mono);
+	font-variant-ligatures: none;
+	letter-spacing: -0.03em;
+	user-select: none;
 }
 
 .tile-text {

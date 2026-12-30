@@ -1,54 +1,14 @@
 ---
-import { isNearBlack } from '../lib/languageIcons';
-import { ALTERNATIVE_BRANDS, ALTERNATIVE_ICONS, CATEGORY_ICONS, COLLECTION_ICONS, FALLBACK_ICON, TILE_FRAME } from '../lib/tile-icons';
+import { tileIcon, type TileKind } from '../lib/tile-icons';
 
-// A 64x64 illustrated tile for a collection, alternative or category (see
-// lib/tile-icons.ts). An alternative whose original app has a logo shows it.
+// The icon tile for a category, collection or alternative (see lib/tile-icons.ts).
 interface Props {
-	kind: 'collection' | 'alternative' | 'category';
+	kind: TileKind;
 	slug: string;
 	size?: number;
 }
 
 const { kind, slug, size = 64 } = Astro.props;
-const icons = { collection: COLLECTION_ICONS, alternative: ALTERNATIVE_ICONS, category: CATEGORY_ICONS }[kind];
-const brand = kind === 'alternative' ? ALTERNATIVE_BRANDS[slug] : undefined;
-// Dark logos (curl's navy, DBeaver's brown) vanish on the dark theme, so they
-// take the foreground color there via --tile-dark-logo (see global.css).
-const darkLogo = brand ? luminance(brand.hex) < 0.3 : false;
-const brandFill = brand ? (darkLogo ? `var(--tile-dark-logo, #${brand.hex})` : `#${brand.hex}`) : undefined;
-
-function luminance(hex: string): number {
-	const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16));
-	return (0.299 * r + 0.587 * g + 0.114 * b) / 255;
-}
 ---
 
-{
-	brand ? (
-		<svg class="tile-icon" viewBox="0 0 64 64" width={size} height={size} aria-hidden="true">
-			<Fragment set:html={TILE_FRAME} />
-			<svg
-				x="14"
-				y="14"
-				width="36"
-				height="36"
-				viewBox="0 0 24 24"
-				fill={brandFill}
-				stroke={isNearBlack(brand.hex) ? 'var(--fg-dim)' : 'none'}
-				stroke-width={isNearBlack(brand.hex) ? '0.5' : '0'}
-			>
-				<path d={brand.path} />
-			</svg>
-		</svg>
-	) : (
-		<svg
-			class="tile-icon"
-			viewBox="0 0 64 64"
-			width={size}
-			height={size}
-			aria-hidden="true"
-			set:html={TILE_FRAME + (icons[slug] ?? FALLBACK_ICON)}
-		/>
-	)
-}
+<svg class="tile-icon" viewBox="0 0 64 64" width={size} height={size} aria-hidden="true" set:html={tileIcon(kind, slug)} />

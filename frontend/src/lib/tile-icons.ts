@@ -1,18 +1,26 @@
-// Tile illustrations for collections and categories, drawn on a 64x64 grid
-// in the same flat, rounded style as the site logo. Neutral surfaces use
-// theme variables so a tile follows light/dark mode, while the accents are
-// fixed hues picked to read on both backgrounds. Rendered by TileIcon.astro.
+// Icon tiles for categories, collections and alternatives, on a 64x64 grid.
+// Every tile is a solid color with one bold, light shape on it, so it reads the
+// same in light and dark mode and still works at 20px in the category sidebar.
+// There are three kinds:
+//   logo()  a real product, on its brand color
+//   type()  a command: something you type or see when using it, set in mono
+//   glyph() a topic: one simple shape, colored by subject (see HUES)
+// Rendered by TileIcon.astro and CategoryNav.astro.
 
-import type { SimpleIcon } from 'simple-icons';
 import {
+	siApple,
 	siCurl,
 	siDbeaver,
 	siDocker,
+	siGit,
 	siGithub,
-	siGnubash,
+	siGitlab,
 	siGooglecalendar,
-	siJson,
+	siKubernetes,
 	siLens,
+	siLinux,
+	siMacpaw,
+	siMarkdown,
 	siNvidia,
 	siObsidian,
 	siPostman,
@@ -21,911 +29,422 @@ import {
 	siTmux,
 	siVim,
 	siWetransfer,
-	siWhatsapp,
 	siWireshark,
 } from 'simple-icons';
 
-const RUST = '#f74c00';
-const AMBER = '#e0a83a';
-const GREEN = '#3fb96b';
-const TEAL = '#25b0a5';
-const BLUE = '#4c8dff';
-const PURPLE = '#a371f7';
-const PINK = '#e9559b';
+export type TileKind = 'category' | 'collection' | 'alternative';
 
+interface Hue {
+	bg: string;
+	ink: string;
+	soft: string;
+}
+
+interface Logo {
+	hex: string;
+	path: string;
+}
+
+// `ink` draws the main shape, `soft` a supporting one, and `bg` cuts details
+// out of either.
+const HUES = {
+	// the shell itself, and every classic command
+	pine: { bg: '#1a4434', ink: '#f0f6f2', soft: '#74dba6' },
+	// files, text and documents
+	amber: { bg: '#c57a00', ink: '#ffffff', soft: '#ffdc97' },
+	// personal organization and git
+	rust: { bg: '#d4480c', ink: '#ffffff', soft: '#ffc4a3' },
+	// monitoring
+	green: { bg: '#1a8452', ink: '#ffffff', soft: '#a9ebc8' },
+	// data
+	teal: { bg: '#0c7f86', ink: '#ffffff', soft: '#9ce4e4' },
+	// networks and cloud
+	blue: { bg: '#2b69dc', ink: '#ffffff', soft: '#b4d0ff' },
+	// code and AI
+	violet: { bg: '#7450d6', ink: '#ffffff', soft: '#d2c3ff' },
+	// media and fun
+	magenta: { bg: '#c23a84', ink: '#ffffff', soft: '#ffc1de' },
+	// security
+	crimson: { bg: '#bf324b', ink: '#ffffff', soft: '#ffbfc8' },
+	// hardware and system odds and ends
+	slate: { bg: '#52665c', ink: '#ffffff', soft: '#c2d3ca' },
+} satisfies Record<string, Hue>;
+
+const DARK_INK = '#10211a';
+// Stands out against pine: a removed line, a busy meter, a selection pointer.
+const EMBER = '#ff8a57';
+
+// Shared with LanguageTile.astro.
 export const TILE_FRAME = `<rect x="1" y="1" width="62" height="62" rx="12" fill="var(--bg-deep)" stroke="var(--border)" stroke-width="2" />`;
 
-// Shown for a slug without its own drawing, so a new collection or category
-// still gets a tile.
-export const FALLBACK_ICON = `<path d="M10 20a4 4 0 0 1 4-4h10l4 5h22a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z" fill="${AMBER}" />`;
+/* ---------- building blocks ---------- */
 
-// Keyed by guide slug (see lib/guides.ts).
-export const COLLECTION_ICONS: Record<string, string> = {
-	// terminal window: traffic lights, prompt and cursor
-	'modern-unix': `
-		<rect x="8" y="12" width="48" height="40" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<line x1="8" y1="25" x2="56" y2="25" stroke="var(--border)" stroke-width="2" />
-		<circle cx="15" cy="18.5" r="2.4" fill="${RUST}" />
-		<circle cx="22" cy="18.5" r="2.4" fill="${AMBER}" />
-		<circle cx="29" cy="18.5" r="2.4" fill="${GREEN}" />
-		<polyline points="15 32 21 37 15 42" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="25" y="39" width="16" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="44" y="35" width="6" height="10" rx="1.5" fill="${RUST}" />`,
-	// commit graph: a feature branch leaving main and merging back
-	'tui-git-clients': `
-		<path d="M20 13 C36 13 44 20 44 32 C44 44 36 51 20 51" fill="none" stroke="${PURPLE}" stroke-width="4" stroke-linecap="round" />
-		<line x1="20" y1="12" x2="20" y2="52" stroke="${BLUE}" stroke-width="4" stroke-linecap="round" />
-		<circle cx="20" cy="32" r="4.5" fill="${BLUE}" stroke="var(--bg-deep)" stroke-width="2" />
-		<circle cx="20" cy="51" r="5" fill="${GREEN}" stroke="var(--bg-deep)" stroke-width="2" />
-		<circle cx="44" cy="32" r="6" fill="${PURPLE}" stroke="var(--bg-deep)" stroke-width="2" />
-		<circle cx="20" cy="13" r="5.5" fill="${RUST}" stroke="var(--bg-deep)" stroke-width="2" />`,
-	// a large and a small sparkle
-	'ai-coding-agents': `
-		<path d="M27 13 C28.6 26 31.5 30.5 46 34 C31.5 37.5 28.6 42 27 55 C25.4 42 22.5 37.5 8 34 C22.5 30.5 25.4 26 27 13Z" fill="${PURPLE}" />
-		<path d="M46 8 C46.7 13 47.8 14.6 53.5 15.5 C47.8 16.4 46.7 18 46 23 C45.3 18 44.2 16.4 38.5 15.5 C44.2 14.6 45.3 13 46 8Z" fill="${AMBER}" />
-		<circle cx="49" cy="46" r="3.5" fill="${TEAL}" />`,
-	// blue heptagon with a ship's wheel
-	'kubernetes-tuis': `
-		<polygon points="32 12 47.6 19.5 51.5 36.5 40.7 50 23.3 50 12.5 36.5 16.4 19.5" fill="${BLUE}" stroke="${BLUE}" stroke-width="4" stroke-linejoin="round" />
-		<circle cx="32" cy="32" r="8" fill="none" stroke="#fff" stroke-width="2.5" />
-		<path d="M32 32V19M32 32L42.2 23.9M32 32L44.7 34.9M32 32L37.6 43.7M32 32L26.4 43.7M32 32L19.3 34.9M32 32L21.8 23.9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" />
-		<circle cx="32" cy="32" r="3" fill="#fff" />`,
-	// a cloud over a storage bucket and a server
-	'aws-cloud-tools': `
-		<path d="M19 34a9 9 0 0 1-1-17.9A14 14 0 0 1 45 15a9.5 9.5 0 0 1 1 19z" fill="${BLUE}" />
-		<path d="M22 34v7M43 34v7" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
-		<path d="M12 43h20l-3 13H15z" fill="${AMBER}" />
-		<rect x="36" y="43" width="18" height="13" rx="3" fill="${GREEN}" />
-		<circle cx="41" cy="49.5" r="2" fill="#fff" />
-		<rect x="45" y="48" width="6" height="3" rx="1.5" fill="#fff" fill-opacity="0.85" />`,
-	// a note over an equalizer
-	'terminal-music-players': `
-		<rect x="10" y="40" width="7" height="14" rx="2" fill="${GREEN}" />
-		<rect x="19" y="30" width="7" height="24" rx="2" fill="${TEAL}" />
-		<rect x="28" y="36" width="7" height="18" rx="2" fill="${BLUE}" />
-		<rect x="37" y="26" width="7" height="28" rx="2" fill="${PURPLE}" />
-		<rect x="46" y="44" width="7" height="10" rx="2" fill="${PINK}" />
-		<line x1="18.5" y1="22" x2="18.5" y2="8" stroke="${PINK}" stroke-width="3" stroke-linecap="round" />
-		<path d="M18.5 8 C24 9.5 26.5 12.5 26 17" fill="none" stroke="${PINK}" stroke-width="3" stroke-linecap="round" />
-		<ellipse cx="14.5" cy="22.5" rx="5" ry="4" fill="${PINK}" />`,
-	// traffic chart with a spike
-	'network-monitoring': `
-		<rect x="8" y="12" width="48" height="40" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<line x1="12" y1="25" x2="52" y2="25" stroke="var(--border)" stroke-width="1.5" />
-		<line x1="12" y1="38" x2="52" y2="38" stroke="var(--border)" stroke-width="1.5" />
-		<path d="M12 40 L19 40 L25 22 L31 44 L36 30 L41 36 L52 36 L52 48 L12 48Z" fill="${TEAL}" fill-opacity="0.3" />
-		<polyline points="12 40 19 40 25 22 31 44 36 30 41 36 52 36" fill="none" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-		<circle cx="25" cy="22" r="3.5" fill="${RUST}" />`,
-	// server rack and a key
-	'ssh-tools': `
-		<rect x="8" y="12" width="36" height="15" rx="3" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="8" y="31" width="36" height="15" rx="3" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<circle cx="15" cy="19.5" r="2.2" fill="${GREEN}" />
-		<circle cx="15" cy="38.5" r="2.2" fill="${GREEN}" />
-		<rect x="21" y="18" width="16" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="21" y="37" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<circle cx="40" cy="42" r="6.5" fill="var(--bg-deep)" stroke="${AMBER}" stroke-width="4" />
-		<path d="M44.6 46.6L54 56M49.5 51.5L46.5 54.5M52.5 54.5L50 57" stroke="${AMBER}" stroke-width="4" stroke-linecap="round" />`,
-	// a page with a heading and the Markdown mark
-	'markdown-tools': `
-		<path d="M17 8h21l10 10v36a2 2 0 0 1-2 2H17a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z" fill="var(--panel)" stroke="var(--border)" stroke-width="2" stroke-linejoin="round" />
-		<path d="M38 8v10h10" fill="none" stroke="var(--border)" stroke-width="2" stroke-linejoin="round" />
-		<rect x="20" y="14" width="13" height="4" rx="2" fill="${RUST}" />
-		<rect x="20" y="23" width="22" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="20" y="29" width="17" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="10" y="37" width="30" height="17" rx="3" fill="${PURPLE}" />
-		<polyline points="15 50 15 42 19 46 23 42 23 50" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M32 42v8M28.5 46.5L32 50l3.5-3.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />`,
-	// a sun peeking out from behind a cloud, with sparkles
-	'terminal-eye-candy': `
-		<circle cx="24" cy="24" r="9" fill="${AMBER}" />
-		<path d="M24 9v4M24 35v4M9 24h4M11.4 11.4l2.8 2.8M33.8 14.2l2.8-2.8M11.4 36.6l2.8-2.8" stroke="${AMBER}" stroke-width="3" stroke-linecap="round" />
-		<path d="M22 50a8 8 0 0 1 1-15.9A11 11 0 0 1 44 33a8.5 8.5 0 0 1 2 17z" fill="var(--panel)" stroke="var(--border)" stroke-width="2" stroke-linejoin="round" />
-		<path d="M50 8 C50.6 12 51.6 13.2 55.5 14 C51.6 14.8 50.6 16 50 20 C49.4 16 48.4 14.8 44.5 14 C48.4 13.2 49.4 12 50 8Z" fill="${PINK}" />
-		<circle cx="54" cy="27" r="2.5" fill="${PURPLE}" />`,
-	// a penguin
-	'linux-desktop-tuis': `
-		<ellipse cx="32" cy="36" rx="15" ry="18" fill="#24292f" stroke="var(--fg-dim)" stroke-width="3" />
-		<circle cx="32" cy="20" r="11" fill="#24292f" stroke="var(--fg-dim)" stroke-width="3" />
-		<ellipse cx="32" cy="36" rx="15" ry="18" fill="#24292f" />
-		<circle cx="32" cy="20" r="11" fill="#24292f" />
-		<ellipse cx="32" cy="40" rx="10" ry="13" fill="#fff" />
-		<circle cx="28" cy="18" r="2.6" fill="#fff" />
-		<circle cx="36" cy="18" r="2.6" fill="#fff" />
-		<circle cx="28.5" cy="18.5" r="1.2" fill="#24292f" />
-		<circle cx="35.5" cy="18.5" r="1.2" fill="#24292f" />
-		<path d="M27.5 23.5h9L32 28z" fill="${AMBER}" stroke="${AMBER}" stroke-width="1.5" stroke-linejoin="round" />
-		<ellipse cx="24" cy="54" rx="6" ry="3" fill="${AMBER}" />
-		<ellipse cx="40" cy="54" rx="6" ry="3" fill="${AMBER}" />`,
-	// a house with a server rack inside
-	'self-hosting-homelab': `
-		<path d="M8 30L32 10l24 20" fill="none" stroke="${RUST}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M14 26v26a2 2 0 0 0 2 2h32a2 2 0 0 0 2-2V26" fill="var(--panel)" stroke="var(--border)" stroke-width="2" stroke-linejoin="round" />
-		<rect x="21" y="30" width="22" height="7" rx="2" fill="var(--bg-deep)" stroke="var(--border)" stroke-width="1.5" />
-		<rect x="21" y="40" width="22" height="7" rx="2" fill="var(--bg-deep)" stroke="var(--border)" stroke-width="1.5" />
-		<circle cx="25.5" cy="33.5" r="1.8" fill="${GREEN}" />
-		<circle cx="25.5" cy="43.5" r="1.8" fill="${GREEN}" />
-		<rect x="30" y="32.5" width="9" height="2" rx="1" fill="var(--fg-dim)" />
-		<rect x="30" y="42.5" width="6" height="2" rx="1" fill="var(--fg-dim)" />`,
-	// a calendar page with a checked day
-	'personal-organizers': `
-		<rect x="10" y="14" width="44" height="40" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M10 19a5 5 0 0 1 5-5h34a5 5 0 0 1 5 5v7H10z" fill="${RUST}" />
-		<line x1="21" y1="9" x2="21" y2="18" stroke="var(--fg-dim)" stroke-width="3.5" stroke-linecap="round" />
-		<line x1="43" y1="9" x2="43" y2="18" stroke="var(--fg-dim)" stroke-width="3.5" stroke-linecap="round" />
-		<rect x="16" y="31" width="7" height="6" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="28.5" y="31" width="7" height="6" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="41" y="31" width="7" height="6" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="16" y="42" width="7" height="6" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="28" y="41" width="8" height="8" rx="2" fill="${GREEN}" />
-		<polyline points="30 45 31.8 47 34.5 43" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />`,
-	// a pull request: two branches, an arrow and a merge target
-	'github-gitlab-cli': `
-		<line x1="18" y1="18" x2="18" y2="46" stroke="${BLUE}" stroke-width="4" stroke-linecap="round" />
-		<circle cx="18" cy="15" r="5.5" fill="var(--bg-deep)" stroke="${BLUE}" stroke-width="3.5" />
-		<circle cx="18" cy="49" r="5.5" fill="var(--bg-deep)" stroke="${BLUE}" stroke-width="3.5" />
-		<path d="M46 43V24a6 6 0 0 0-6-6H29" fill="none" stroke="${PURPLE}" stroke-width="4" stroke-linecap="round" />
-		<polyline points="34 12 28 18 34 24" fill="none" stroke="${PURPLE}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-		<circle cx="46" cy="49" r="5.5" fill="var(--bg-deep)" stroke="${GREEN}" stroke-width="3.5" />`,
-	// two-pane commander: file lists side by side, a highlighted row in each
-	'terminal-file-managers': `
-		<rect x="8" y="12" width="48" height="40" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<line x1="32" y1="12" x2="32" y2="52" stroke="var(--border)" stroke-width="2" />
-		<path d="M13 18a2 2 0 0 1 2-2h4l2 2.5h6a2 2 0 0 1 2 2V23H13z" fill="${AMBER}" />
-		<path d="M37 18a2 2 0 0 1 2-2h4l2 2.5h6a2 2 0 0 1 2 2V23H37z" fill="${AMBER}" />
-		<rect x="13" y="28" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="12" y="34" width="17" height="5" rx="1.5" fill="${BLUE}" />
-		<rect x="13" y="43" width="11" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="37" y="28" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="37" y="35" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="36" y="41" width="17" height="5" rx="1.5" fill="${GREEN}" />`,
-	// code brackets under a magnifying glass with a check mark
-	'code-analysis': `
-		<polyline points="16 18 8 28 16 38" fill="none" stroke="${BLUE}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-		<polyline points="34 18 42 28 34 38" fill="none" stroke="${BLUE}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-		<circle cx="36" cy="38" r="12" fill="var(--panel)" stroke="${AMBER}" stroke-width="4" />
-		<line x1="45" y1="47" x2="54" y2="56" stroke="${AMBER}" stroke-width="5" stroke-linecap="round" />
-		<polyline points="30 38 34.5 42.5 42 34" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />`,
-	// a gamepad with a d-pad and two buttons
-	'terminal-games': `
-		<path d="M18 20h28a12 12 0 0 1 12 12v4a10 10 0 0 1-18 6l-2-3H26l-2 3a10 10 0 0 1-18-6v-4a12 12 0 0 1 12-12z" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="16" y="28" width="4" height="12" rx="1" fill="${BLUE}" />
-		<rect x="12" y="32" width="12" height="4" rx="1" fill="${BLUE}" />
-		<circle cx="44" cy="30" r="3" fill="${RUST}" />
-		<circle cx="50" cy="36" r="3" fill="${GREEN}" />
-		<rect x="29" y="27" width="6" height="3" rx="1.5" fill="var(--fg-dim)" />`,
-	// a shield with a keyhole
-	'security-tools': `
-		<path d="M32 8l20 7v14c0 13-8.5 22-20 27C20.5 51 12 42 12 29V15z" fill="${GREEN}" />
-		<path d="M32 14l14 5v10c0 9.5-6 16.5-14 20.5C24 45.5 18 38.5 18 29V19z" fill="var(--panel)" />
-		<circle cx="32" cy="28" r="5" fill="${AMBER}" />
-		<path d="M29.5 31h5l1.5 10h-8z" fill="${AMBER}" />`,
-	// a prompt with a lightning bolt
-	'shell-power-ups': `
-		<rect x="8" y="12" width="48" height="40" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<polyline points="15 24 21 29 15 34" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="24" y="31" width="10" height="4" rx="2" fill="var(--fg-dim)" />
-		<path d="M44 16l-9 18h7l-3 14 11-20h-7l4-12z" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="1.5" stroke-linejoin="round" />`,
-	// a terminal window with a record dot and a camera shutter
-	'terminal-recording': `
-		<rect x="8" y="12" width="40" height="32" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<line x1="8" y1="22" x2="48" y2="22" stroke="var(--border)" stroke-width="2" />
-		<circle cx="14" cy="17" r="2.4" fill="${RUST}" />
-		<polyline points="14 28 19 32 14 36" fill="none" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="22" y="33" width="12" height="3.5" rx="1.75" fill="var(--fg-dim)" />
-		<circle cx="46" cy="44" r="11" fill="${RUST}" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<circle cx="46" cy="44" r="4.5" fill="var(--bg-deep)" />`,
-	// a chip with a chat bubble
-	'local-llms': `
-		<rect x="12" y="16" width="30" height="30" rx="4" fill="${PURPLE}" />
-		<path d="M18 12v4M27 12v4M36 12v4M18 46v4M27 46v4M36 46v4M8 22h4M8 31h4M8 40h4" stroke="var(--fg-dim)" stroke-width="2.5" stroke-linecap="round" />
-		<rect x="19" y="23" width="16" height="16" rx="2" fill="var(--panel)" />
-		<path d="M38 30h16a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-6l-6 5v-5h-4a4 4 0 0 1-4-4V34a4 4 0 0 1 4-4z" fill="${TEAL}" stroke="var(--bg-deep)" stroke-width="2" />
-		<circle cx="41" cy="39" r="1.8" fill="var(--bg-deep)" />
-		<circle cx="46" cy="39" r="1.8" fill="var(--bg-deep)" />
-		<circle cx="51" cy="39" r="1.8" fill="var(--bg-deep)" />`,
-	// a cloud with sync arrows above a drive
-	'backup-sync': `
-		<path d="M20 30a10 10 0 0 1 1-20 13 13 0 0 1 24 3 8.5 8.5 0 0 1-1 17z" fill="${BLUE}" />
-		<path d="M27 19a6 6 0 0 1 10 0" fill="none" stroke="var(--bg-deep)" stroke-width="2.5" stroke-linecap="round" />
-		<polyline points="37 15 37 19 33 19" fill="none" stroke="var(--bg-deep)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-		<line x1="32" y1="30" x2="32" y2="38" stroke="var(--fg-dim)" stroke-width="3" stroke-dasharray="2 3" />
-		<rect x="10" y="38" width="44" height="16" rx="4" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<circle cx="46" cy="46" r="2.5" fill="${GREEN}" />
-		<rect x="16" y="44.5" width="18" height="3" rx="1.5" fill="var(--fg-dim)" />`,
-	// stacked runtime boxes and a wrench
-	'dev-environment': `
-		<rect x="10" y="38" width="30" height="14" rx="3" fill="${GREEN}" />
-		<rect x="14" y="24" width="30" height="14" rx="3" fill="${BLUE}" stroke="var(--bg-deep)" stroke-width="2" />
-		<rect x="18" y="10" width="30" height="14" rx="3" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2" />
-		<rect x="22" y="15.5" width="10" height="3" rx="1.5" fill="var(--bg-deep)" />
-		<path d="M50 30a6 6 0 0 0-7.5 7.5L33 47l4 4 9.5-9.5A6 6 0 0 0 54 34l-3.5 3.5-3-1-1-3z" fill="var(--fg-dim)" stroke="var(--bg-deep)" stroke-width="1.5" stroke-linejoin="round" />`,
-	// three agent panes side by side with a sparkle
-	'ai-agent-tooling': `
-		<rect x="7" y="16" width="16" height="36" rx="3" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="24" y="16" width="16" height="36" rx="3" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="41" y="16" width="16" height="36" rx="3" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="10" y="22" width="10" height="3" rx="1.5" fill="${GREEN}" />
-		<rect x="27" y="22" width="10" height="3" rx="1.5" fill="${AMBER}" />
-		<rect x="44" y="22" width="10" height="3" rx="1.5" fill="${BLUE}" />
-		<rect x="10" y="29" width="7" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="27" y="29" width="7" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="44" y="29" width="7" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<path d="M48 4C48.8 9.5 50 11 56 12C50 13 48.8 14.5 48 20C47.2 14.5 46 13 40 12C46 11 47.2 9.5 48 4Z" fill="${PURPLE}" stroke="var(--bg-deep)" stroke-width="1.5" />`,
-	// curly braces around key/value pairs
-	'json-tools': `
-		<path d="M16 12h-2a3 3 0 0 0-3 3v11l-4 6 4 6v11a3 3 0 0 0 3 3h2" fill="none" stroke="${AMBER}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M48 12h2a3 3 0 0 1 3 3v11l4 6-4 6v11a3 3 0 0 1-3 3h-2" fill="none" stroke="${AMBER}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="20" y="19" width="9" height="5" rx="1.5" fill="${BLUE}" />
-		<rect x="32" y="19" width="12" height="5" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="20" y="29.5" width="9" height="5" rx="1.5" fill="${BLUE}" />
-		<rect x="32" y="29.5" width="8" height="5" rx="1.5" fill="${GREEN}" />
-		<rect x="20" y="40" width="9" height="5" rx="1.5" fill="${BLUE}" />
-		<rect x="32" y="40" width="12" height="5" rx="1.5" fill="var(--fg-dim)" />`,
-	// a spreadsheet grid with a selected cell
-	'csv-spreadsheet-tools': `
-		<rect x="8" y="10" width="48" height="44" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M8 15a5 5 0 0 1 5-5h38a5 5 0 0 1 5 5v5H8z" fill="${GREEN}" />
-		<line x1="8" y1="31" x2="56" y2="31" stroke="var(--border)" stroke-width="2" />
-		<line x1="8" y1="42" x2="56" y2="42" stroke="var(--border)" stroke-width="2" />
-		<line x1="22" y1="20" x2="22" y2="54" stroke="var(--border)" stroke-width="2" />
-		<line x1="39" y1="20" x2="39" y2="54" stroke="var(--border)" stroke-width="2" />
-		<rect x="22" y="31" width="17" height="11" fill="${GREEN}" fill-opacity="0.25" stroke="${GREEN}" stroke-width="2.5" />`,
-	// a struck-out word replaced by a new one
-	'text-wrangling': `
-		<rect x="8" y="14" width="20" height="8" rx="2" fill="${RUST}" fill-opacity="0.25" />
-		<rect x="11" y="16.5" width="14" height="3" rx="1.5" fill="${RUST}" />
-		<line x1="9" y1="18" x2="27" y2="18" stroke="${RUST}" stroke-width="2" />
-		<rect x="31" y="15.5" width="25" height="5" rx="2" fill="var(--fg-dim)" />
-		<path d="M18 26v8a4 4 0 0 0 4 4h10" fill="none" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
-		<polyline points="29 33 34 38 29 43" fill="none" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="36" y="34" width="20" height="8" rx="2" fill="${GREEN}" fill-opacity="0.25" />
-		<rect x="39" y="36.5" width="14" height="3" rx="1.5" fill="${GREEN}" />
-		<rect x="8" y="48" width="32" height="4" rx="2" fill="var(--fg-dim)" fill-opacity="0.6" />`,
-	// a globe under a magnifying glass
-	'dns-network-diagnostics': `
-		<circle cx="27" cy="27" r="18" fill="${BLUE}" />
-		<ellipse cx="27" cy="27" rx="7" ry="18" fill="none" stroke="var(--bg-deep)" stroke-width="2" />
-		<line x1="9" y1="27" x2="45" y2="27" stroke="var(--bg-deep)" stroke-width="2" />
-		<path d="M12 18h30M12 36h30" stroke="var(--bg-deep)" stroke-width="2" />
-		<circle cx="42" cy="42" r="9" fill="var(--panel)" stroke="${AMBER}" stroke-width="4" />
-		<line x1="48.5" y1="48.5" x2="56" y2="56" stroke="${AMBER}" stroke-width="5" stroke-linecap="round" />`,
-	// four dashboard panels: gauge, bars, sparkline and stat
-	'terminal-dashboards': `
-		<rect x="8" y="8" width="22" height="22" rx="4" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="34" y="8" width="22" height="22" rx="4" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="8" y="34" width="22" height="22" rx="4" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="34" y="34" width="22" height="22" rx="4" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M13 24a6 6 0 0 1 12 0" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" />
-		<rect x="38" y="20" width="4" height="6" rx="1" fill="${AMBER}" />
-		<rect x="43" y="15" width="4" height="11" rx="1" fill="${AMBER}" />
-		<rect x="48" y="12" width="4" height="14" rx="1" fill="${RUST}" />
-		<polyline points="12 50 16 44 20 47 24 40 27 43" fill="none" stroke="${BLUE}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="38" y="40" width="14" height="5" rx="1.5" fill="${PURPLE}" />
-		<rect x="38" y="48" width="9" height="3" rx="1.5" fill="var(--fg-dim)" />`,
-	// an open book with a pen
-	'reading-writing': `
-		<path d="M32 18c-6-5-15-6-24-4v34c9-2 18-1 24 4z" fill="${AMBER}" />
-		<path d="M32 18c6-5 15-6 24-4v34c-9-2-18-1-24 4z" fill="#b9831f" />
-		<path d="M14 22c5-1 9-.5 13 1.5M14 29c5-1 9-.5 13 1.5M14 36c5-1 9-.5 13 1.5" fill="none" stroke="var(--bg-deep)" stroke-width="2" stroke-linecap="round" stroke-opacity="0.5" />
-		<path d="M50 6l6 6-17 17-8 2 2-8z" fill="${BLUE}" stroke="var(--bg-deep)" stroke-width="2" stroke-linejoin="round" />`,
-	// a honeycomb cell around the kernel
-	'ebpf-tools': `
-		<path d="M32 6l22 12.5v25L32 56 10 43.5v-25z" fill="${AMBER}" />
-		<path d="M32 17l12.5 7v14L32 45l-12.5-7V24z" fill="var(--bg-deep)" />
-		<rect x="26" y="25" width="12" height="12" rx="2" fill="${BLUE}" />
-		<path d="M29 25v-3M35 25v-3M29 40v-3M35 40v-3M26 28h-3M26 34h-3M41 28h-3M41 34h-3" stroke="${BLUE}" stroke-width="2" stroke-linecap="round" />`,
-	// a sparkling pink gem
-	'charm-tools': `
-		<path d="M18 14h28l10 12-24 28L8 26z" fill="${PINK}" />
-		<path d="M8 26h48M24 14l-4 12 12 28 12-28-4-12" fill="none" stroke="var(--bg-deep)" stroke-width="2" stroke-linejoin="round" stroke-opacity="0.6" />
-		<path d="M54 4C54.6 8 55.5 9 59.5 9.5C55.5 10 54.6 11 54 15C53.4 11 52.5 10 48.5 9.5C52.5 9 53.4 8 54 4Z" fill="${AMBER}" />`,
-	// a terminal window with a smile
-	'beginner-friendly': `
-		<rect x="8" y="12" width="48" height="40" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<line x1="8" y1="21" x2="56" y2="21" stroke="var(--border)" stroke-width="2" />
-		<circle cx="14" cy="16.5" r="2" fill="${RUST}" />
-		<circle cx="20" cy="16.5" r="2" fill="${AMBER}" />
-		<circle cx="26" cy="16.5" r="2" fill="${GREEN}" />
-		<circle cx="25" cy="31" r="3" fill="${GREEN}" />
-		<circle cx="39" cy="31" r="3" fill="${GREEN}" />
-		<path d="M22 39c5 6 15 6 20 0" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" />`,
-	// a branch that forks and merges back
-	'git-workflow': `
-		<line x1="16" y1="10" x2="16" y2="54" stroke="var(--fg-dim)" stroke-width="4" stroke-linecap="round" />
-		<path d="M16 20c0 8 24 6 24 14v0c0 8-24 6-24 14" fill="none" stroke="${RUST}" stroke-width="4" stroke-linecap="round" />
-		<circle cx="16" cy="14" r="5" fill="${GREEN}" stroke="var(--bg-deep)" stroke-width="2" />
-		<circle cx="40" cy="34" r="5" fill="${RUST}" stroke="var(--bg-deep)" stroke-width="2" />
-		<circle cx="16" cy="50" r="5" fill="${BLUE}" stroke="var(--bg-deep)" stroke-width="2" />
-		<path d="M47 22l4 4 7-8" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />`,
-	// a video player with a download arrow
-	'streaming-downloading': `
-		<rect x="6" y="10" width="40" height="30" rx="5" fill="${PURPLE}" />
-		<path d="M21 18v14a1 1 0 0 0 1.5.85l11-7a1 1 0 0 0 0-1.7l-11-7A1 1 0 0 0 21 18z" fill="#fff" />
-		<circle cx="45" cy="44" r="13" fill="${GREEN}" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<path d="M45 37v12M39.5 44.5L45 50l5.5-5.5" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />`,
-	// a microchip with pins
-	'hardware-embedded': `
-		<rect x="16" y="16" width="32" height="32" rx="4" fill="${TEAL}" />
-		<rect x="24" y="24" width="16" height="16" rx="2" fill="var(--bg-deep)" fill-opacity="0.35" />
-		<path d="M24 16V8M32 16V8M40 16V8M24 56v-8M32 56v-8M40 56v-8M16 24H8M16 32H8M16 40H8M56 24h-8M56 32h-8M56 40h-8" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
-		<circle cx="22" cy="22" r="2" fill="#fff" />`,
-	// request and response arrows with a lightning bolt for load
-	'http-debugging-load-testing': `
-		<rect x="6" y="10" width="40" height="34" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M12 21h24M30 16l6 5-6 5" fill="none" stroke="${BLUE}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M40 33H16M22 28l-6 5 6 5" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M48 26l-11 18h9l-3 14 13-20h-9l4-12z" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2.5" stroke-linejoin="round" />`,
-	// a magnifier over a grid of hex bytes
-	'reverse-engineering': `
-		<rect x="6" y="8" width="40" height="40" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="12" y="15" width="8" height="4" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="23" y="15" width="8" height="4" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="34" y="15" width="6" height="4" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="12" y="24" width="8" height="4" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="23" y="24" width="8" height="4" rx="1.5" fill="${RUST}" />
-		<rect x="12" y="33" width="8" height="4" rx="1.5" fill="var(--fg-dim)" />
-		<line x1="46" y1="46" x2="57" y2="57" stroke="${PURPLE}" stroke-width="7" stroke-linecap="round" />
-		<circle cx="38" cy="38" r="12" fill="var(--bg-deep)" fill-opacity="0.6" stroke="${PURPLE}" stroke-width="5" />
-		<rect x="33" y="36" width="10" height="4" rx="1.5" fill="${RUST}" />`,
-	// a rising price chart with a coin
-	'money-markets': `
-		<rect x="6" y="8" width="44" height="40" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M12 40l9-10 7 6 9-13 8 5" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M45 22v-7h-7" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-		<circle cx="46" cy="46" r="12" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<circle cx="46" cy="46" r="8" fill="none" stroke="#b9831f" stroke-width="2" />
-		<path d="M46 39.5v13M49.5 42.5c-1-1.6-7-1.8-7 .8s7 1.6 7 4.2-6 2.6-7 .8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />`,
-	// a package box with a download badge
-	'install-update-software': `
-		<path d="M8 24l20-10 20 10v22L28 56 8 46z" fill="#b9831f" />
-		<path d="M8 24l20 10 20-10" fill="none" stroke="var(--bg-deep)" stroke-width="2.5" stroke-linejoin="round" />
-		<path d="M28 34v22L8 46V24z" fill="${AMBER}" />
-		<path d="M18 19l20 10" stroke="var(--bg-deep)" stroke-width="2.5" stroke-opacity="0.5" />
-		<circle cx="47" cy="17" r="11" fill="${GREEN}" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<path d="M47 11v11M42.5 17.5L47 22l4.5-4.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />`,
-	// a laptop with a sparkle
-	'macos-tools': `
-		<rect x="12" y="14" width="40" height="27" rx="3" fill="var(--panel)" stroke="var(--border)" stroke-width="2.5" />
-		<path d="M6 45h52l-3 6H9z" fill="var(--fg-dim)" />
-		<rect x="17" y="20" width="16" height="3" rx="1.5" fill="${BLUE}" />
-		<rect x="17" y="26" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<path d="M42 23C42.7 28 43.8 29.4 49 30.2C43.8 31 42.7 32.4 42 37.5C41.3 32.4 40.2 31 35 30.2C40.2 29.4 41.3 28 42 23Z" fill="${AMBER}" />`,
+// The faint edge keeps near-black tiles (GitHub, Apple) visible in dark mode.
+const tile = (bg: string, art: string) =>
+	`<rect width="64" height="64" rx="14" fill="${bg}" /><rect x="0.5" y="0.5" width="63" height="63" rx="13.5" fill="none" stroke="#fff" stroke-opacity="0.12" />${art}`;
+
+const glyph = (hue: keyof typeof HUES, draw: (hue: Hue) => string) => tile(HUES[hue].bg, draw(HUES[hue]));
+
+const stroke = (color: string, d: string, width = 5.5) =>
+	`<path d="${d}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" />`;
+
+const fill = (color: string, d: string) => `<path d="${d}" fill="${color}" />`;
+
+const dot = (color: string, cx: number, cy: number, r: number) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${color}" />`;
+
+const box = (color: string, x: number, y: number, width: number, height: number, rx: number) =>
+	`<rect x="${x}" y="${y}" width="${width}" height="${height}" rx="${rx}" fill="${color}" />`;
+
+const mark = (color: string, { path }: Logo, x: number, y: number, size: number) =>
+	`<path d="${path}" fill="${color}" transform="translate(${x} ${y}) scale(${size / 24})" />`;
+
+// Four-pointed sparkle, the usual sign for generative AI.
+const sparkle = (color: string, cx: number, cy: number, r: number) => {
+	const c = r * 0.18;
+	const e = r * 0.36;
+	return fill(
+		color,
+		`M${cx} ${cy - r}C${cx + c} ${cy - e} ${cx + e} ${cy - c} ${cx + r} ${cy}C${cx + e} ${cy + c} ${cx + c} ${cy + e} ${cx} ${cy + r}C${cx - c} ${cy + e} ${cx - e} ${cy + c} ${cx - r} ${cy}C${cx - e} ${cy - c} ${cx - c} ${cy - e} ${cx} ${cy - r}Z`,
+	);
 };
 
-// Keyed by slugified category name (see CATEGORIES in lib/schema.ts).
-export const CATEGORY_ICONS: Record<string, string> = {
-	// folder with a page sticking out
-	'file-management': `
-		<path d="M8 18a4 4 0 0 1 4-4h11l4 5h21a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#b9831f" />
-		<rect x="16" y="17" width="32" height="22" rx="2" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="20" y="22" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<path d="M8 29a3 3 0 0 1 3-3h42a3 3 0 0 1 3 3l-2 18a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z" fill="${AMBER}" />`,
-	// a cloud with upload and download arrows
-	'backup-sync-transfer': `
-		<path d="M18 44a10 10 0 0 1-1-19.9A14 14 0 0 1 44 20a11 11 0 0 1 3 24z" fill="${BLUE}" />
-		<path d="M25 49V33M19.5 38.5L25 33l5.5 5.5" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M39 31v16M33.5 41.5L39 47l5.5-5.5" fill="none" stroke="${GREEN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />`,
-	// split terminal panes, tmux style
-	'shell-terminal': `
-		<rect x="8" y="10" width="48" height="44" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<line x1="32" y1="10" x2="32" y2="54" stroke="var(--border)" stroke-width="2" />
-		<line x1="32" y1="32" x2="56" y2="32" stroke="var(--border)" stroke-width="2" />
-		<polyline points="13 17 17.5 21 13 25" fill="none" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="20" y="19" width="6" height="4" rx="1" fill="${RUST}" />
-		<rect x="13" y="30" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="13" y="36" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="13" y="42" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="37" y="17" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="37" y="23" width="9" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="37" y="39" width="12" height="3" rx="1.5" fill="${BLUE}" />
-		<rect x="37" y="45" width="8" height="3" rx="1.5" fill="${BLUE}" />`,
-	// magnifier over a highlighted match
-	'search': `
-		<line x1="38" y1="38" x2="52" y2="52" stroke="${BLUE}" stroke-width="7" stroke-linecap="round" />
-		<circle cx="27" cy="27" r="15" fill="var(--panel)" stroke="${BLUE}" stroke-width="5" />
-		<rect x="18" y="20" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="17" y="25.5" width="20" height="6" rx="2" fill="${AMBER}" />
-		<rect x="18" y="34" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />`,
-	// gauge with a load bar underneath
-	'system-monitoring': `
-		<path d="M13 38 A19 19 0 0 1 22.5 21.5" fill="none" stroke="${GREEN}" stroke-width="6" />
-		<path d="M22.5 21.5 A19 19 0 0 1 41.5 21.5" fill="none" stroke="${AMBER}" stroke-width="6" />
-		<path d="M41.5 21.5 A19 19 0 0 1 51 38" fill="none" stroke="${RUST}" stroke-width="6" />
-		<line x1="32" y1="38" x2="41.6" y2="26.5" stroke="var(--fg)" stroke-width="3.5" stroke-linecap="round" />
-		<circle cx="32" cy="38" r="4" fill="var(--fg)" />
-		<rect x="13" y="47" width="38" height="5" rx="2.5" fill="var(--border)" />
-		<rect x="13" y="47" width="24" height="5" rx="2.5" fill="${GREEN}" />`,
-	// checklist
-	'productivity': `
-		<rect x="11" y="12" width="11" height="11" rx="3" fill="${GREEN}" />
-		<polyline points="13.8 17.5 16 19.7 19.5 15.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="27" y="15.5" width="24" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="11" y="27" width="11" height="11" rx="3" fill="${GREEN}" />
-		<polyline points="13.8 32.5 16 34.7 19.5 30.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="27" y="30.5" width="18" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="12" y="43" width="9" height="9" rx="2.5" fill="none" stroke="${AMBER}" stroke-width="2.5" />
-		<rect x="27" y="45.5" width="22" height="4" rx="2" fill="var(--fg)" />`,
-	// spiral notebook and a pencil
-	'notes-documents': `
-		<rect x="15" y="9" width="32" height="46" rx="3" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="11" y="15" width="8" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="11" y="25" width="8" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="11" y="35" width="8" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="11" y="45" width="8" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="23" y="15" width="14" height="4" rx="2" fill="${RUST}" />
-		<rect x="23" y="24" width="18" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="23" y="30" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<g transform="rotate(-45 45 43)">
-			<rect x="35" y="39.5" width="18" height="7" rx="1" fill="${AMBER}" />
-			<rect x="52" y="39.5" width="5" height="7" rx="1.5" fill="${PINK}" />
-			<polygon points="35 39.5 35 46.5 29.5 43" fill="var(--fg-dim)" />
-		</g>`,
-	// </> brackets
-	'development-tools': `
-		<polyline points="21 19 9 32 21 45" fill="none" stroke="${BLUE}" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
-		<polyline points="43 19 55 32 43 45" fill="none" stroke="${PURPLE}" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
-		<line x1="36.5" y1="14" x2="27.5" y2="50" stroke="${AMBER}" stroke-width="5.5" stroke-linecap="round" />`,
+// Bitmap art: one string per row, '#' for a filled cell.
+const pixels = (color: string, rows: string[], x: number, y: number, cell: number) =>
+	fill(
+		color,
+		rows
+			.flatMap((row, i) =>
+				[...row.matchAll(/#+/g)].map((run) => `M${x + run.index * cell} ${y + i * cell}h${run[0].length * cell}v${cell}h-${run[0].length * cell}z`),
+			)
+			.join(''),
+	);
+
+function whiteContrast(hex: string): number {
+	const [r, g, b] = [0, 2, 4].map((i) => {
+		const c = parseInt(hex.slice(i, i + 2), 16) / 255;
+		return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+	});
+	return 1.05 / (0.2126 * r + 0.7152 * g + 0.0722 * b + 0.05);
+}
+
+// White logo on the brand color, or dark on the bright ones (Spotify, Linux).
+const logo = (icon: Logo, { bg = icon.hex, size = 38 } = {}) =>
+	tile(`#${bg}`, mark(whiteContrast(bg) < 2.2 ? DARK_INK : '#fff', icon, 32 - size / 2, 32 - size / 2, size));
+
+const escapeXml = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+// Mono text sized to fill the tile. Letters and digits take the ink color and
+// punctuation the soft one, like a syntax highlighter would. Pass two lines to
+// stack them.
+const type = (text: string | [string, string], hue: keyof typeof HUES = 'pine') => {
+	const { bg, ink, soft } = HUES[hue];
+	const lines = Array.isArray(text) ? text : [text];
+	const size = Math.min(lines.length > 1 ? 27 : 35, 82 / Math.max(...lines.map((line) => line.length)));
+	const step = size * 0.92;
+	const first = 32 + size * 0.35 - ((lines.length - 1) * step) / 2;
+	return tile(
+		bg,
+		lines
+			.map((line, i) => {
+				const spans = line.replace(/[a-z0-9]+|[^a-z0-9]+/gi, (run) => `<tspan fill="${/[a-z0-9]/i.test(run) ? ink : soft}">${escapeXml(run)}</tspan>`);
+				return `<text class="tile-type" x="32" y="${(first + i * step).toFixed(2)}" text-anchor="middle" font-size="${size.toFixed(2)}">${spans}</text>`;
+			})
+			.join(''),
+	);
+};
+
+/* ---------- logos simple-icons no longer ships ---------- */
+
+// Paths from simple-icons 11 (OpenAI: 13); later versions no longer include them.
+const EXCEL: Logo = { hex: '217346', path: 'M23 1.5q.41 0 .7.3.3.29.3.7v19q0 .41-.3.7-.29.3-.7.3H7q-.41 0-.7-.3-.3-.29-.3-.7V18H1q-.41 0-.7-.3-.3-.29-.3-.7V7q0-.41.3-.7Q.58 6 1 6h5V2.5q0-.41.3-.7.29-.3.7-.3zM6 13.28l1.42 2.66h2.14l-2.38-3.87 2.34-3.8H7.46l-1.3 2.4-.05.08-.04.09-.64-1.28-.66-1.29H2.59l2.27 3.82-2.48 3.85h2.16zM14.25 21v-3H7.5v3zm0-4.5v-3.75H12v3.75zm0-5.25V7.5H12v3.75zm0-5.25V3H7.5v3zm8.25 15v-3h-6.75v3zm0-4.5v-3.75h-6.75v3.75zm0-5.25V7.5h-6.75v3.75zm0-5.25V3h-6.75v3Z' };
+const WORD: Logo = { hex: '2B579A', path: 'M23.004 1.5q.41 0 .703.293t.293.703v19.008q0 .41-.293.703t-.703.293H6.996q-.41 0-.703-.293T6 21.504V18H.996q-.41 0-.703-.293T0 17.004V6.996q0-.41.293-.703T.996 6H6V2.496q0-.41.293-.703t.703-.293zM6.035 11.203l1.442 4.735h1.64l1.57-7.876H9.036l-.937 4.653-1.325-4.5H5.38l-1.406 4.523-.938-4.675H1.312l1.57 7.874h1.641zM22.5 21v-3h-15v3zm0-4.5v-3.75H12v3.75zm0-5.25V7.5H12v3.75zm0-5.25V3h-15v3Z' };
+const POWERPOINT: Logo = { hex: 'B7472A', path: 'M13.5 1.5q1.453 0 2.795.375 1.342.375 2.508 1.06 1.166.686 2.12 1.641.956.955 1.641 2.121.686 1.166 1.061 2.508Q24 10.547 24 12q0 1.453-.375 2.795-.375 1.342-1.06 2.508-.686 1.166-1.641 2.12-.955.956-2.121 1.641-1.166.686-2.508 1.061-1.342.375-2.795.375-1.29 0-2.52-.305-1.23-.304-2.337-.884-1.108-.58-2.063-1.418-.955-.838-1.693-1.893H.997q-.411 0-.704-.293T0 17.004V6.996q0-.41.293-.703T.996 6h3.89q.739-1.055 1.694-1.893.955-.837 2.063-1.418 1.107-.58 2.337-.884Q12.21 1.5 13.5 1.5zm.75 1.535v8.215h8.215q-.14-1.64-.826-3.076-.686-1.436-1.782-2.531-1.095-1.096-2.537-1.782-1.441-.685-3.07-.826zm-5.262 7.57q0-.68-.228-1.166-.229-.486-.627-.79-.399-.305-.938-.446-.539-.14-1.172-.14H2.848v7.863h1.84v-2.742H5.93q.574 0 1.119-.17t.978-.493q.434-.322.698-.802.263-.48.263-1.114zM13.5 21q1.172 0 2.262-.287t2.056-.82q.967-.534 1.776-1.278.808-.744 1.418-1.664.61-.92.984-1.986.375-1.067.469-2.227h-9.703V3.035q-1.735.14-3.27.908T6.797 6h4.207q.41 0 .703.293t.293.703v10.008q0 .41-.293.703t-.703.293H6.797q.644.715 1.412 1.271.768.557 1.623.944.855.387 1.781.586Q12.54 21 13.5 21zM5.812 9.598q.575 0 .915.228.34.229.34.838 0 .27-.124.44-.123.17-.31.275-.188.105-.422.146-.234.041-.445.041H4.687V9.598Z' };
+const VSCODE: Logo = { hex: '007ACC', path: 'M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448v10.896z' };
+const WINDOWS: Logo = { hex: '0078D4', path: 'M0 0h11.377v11.372H0zM12.623 0H24v11.372H12.623zM0 12.623h11.377V24H0zM12.623 12.623H24V24H12.623z' };
+const SLACK: Logo = { hex: '4A154B', path: 'M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z' };
+const AWS: Logo = { hex: '232F3E', path: 'M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.063.056.127.056.183 0 .08-.048.16-.152.24l-.503.335a.383.383 0 0 1-.208.072c-.08 0-.16-.04-.239-.112a2.47 2.47 0 0 1-.287-.375 6.18 6.18 0 0 1-.248-.471c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.272 0 .551.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.03-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.295.072-.583.16-.862.272a2.287 2.287 0 0 1-.28.104.488.488 0 0 1-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 0 1 .224-.167c.279-.144.614-.264 1.005-.36a4.84 4.84 0 0 1 1.246-.151c.95 0 1.644.216 2.091.647.439.43.662 1.085.662 1.963v2.586zm-3.24 1.214c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 0 0-.735-.136 6.02 6.02 0 0 0-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.41.862c-.144 0-.24-.024-.304-.08-.064-.048-.12-.16-.168-.311L7.586 5.55a1.398 1.398 0 0 1-.072-.32c0-.128.064-.2.191-.2h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 0 1 .32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.151.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 0 1 .311-.08h.743c.127 0 .2.065.2.2 0 .04-.009.08-.017.128a1.137 1.137 0 0 1-.056.2l-1.923 6.17c-.048.16-.104.263-.168.311a.51.51 0 0 1-.303.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.264-.15.32-.065.056-.177.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 0 1-.048-.224v-.407c0-.167.064-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.271.12.566.215.878.279.319.064.63.096.95.096.502 0 .894-.088 1.165-.264a.86.86 0 0 0 .415-.758.777.777 0 0 0-.215-.559c-.144-.151-.416-.287-.807-.415l-1.157-.36c-.583-.183-1.014-.454-1.277-.813a1.902 1.902 0 0 1-.4-1.158c0-.335.073-.63.216-.886.144-.255.335-.479.575-.654.24-.184.51-.32.83-.415.32-.096.655-.136 1.006-.136.175 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 0 1 .24.2.43.43 0 0 1 .071.263v.375c0 .168-.064.256-.184.256a.83.83 0 0 1-.303-.096 3.652 3.652 0 0 0-1.532-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.71 0 .224.08.416.24.567.159.152.454.304.877.44l1.134.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.734.167-1.142.167zM21.698 16.207c-2.626 1.94-6.442 2.969-9.722 2.969-4.598 0-8.74-1.7-11.87-4.526-.247-.223-.024-.527.272-.351 3.384 1.963 7.559 3.153 11.877 3.153 2.914 0 6.114-.607 9.06-1.852.439-.2.814.287.383.607zM22.792 14.961c-.336-.43-2.22-.207-3.074-.103-.255.032-.295-.192-.063-.36 1.5-1.053 3.967-.75 4.254-.399.287.36-.08 2.826-1.485 4.007-.215.184-.423.088-.327-.151.32-.79 1.03-2.57.695-2.994z' };
+const OPENAI: Logo = { hex: '412991', path: 'M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z' };
+
+/* ---------- shapes used by more than one tile ---------- */
+
+const CLOUD = 'M20.5 46a11.5 11.5 0 0 1-1.7-22.9A14.8 14.8 0 0 1 47 21.8 12.2 12.2 0 0 1 45.4 46z';
+const SHIELD = 'M32 9l19 7v14.5C51 42 43.5 50.5 32 55 20.5 50.5 13 42 13 30.5V16z';
+
+/* ---------- categories, keyed by slugified name (CATEGORIES in lib/schema.ts) ---------- */
+
+const CATEGORY_TILES: Record<string, string> = {
+	// robot head
+	'ai': glyph('violet', ({ bg, ink, soft }) =>
+		stroke(soft, 'M32 21v-7', 4.5) +
+		dot(soft, 32, 12.5, 4) +
+		box(soft, 7.5, 30, 6, 12, 3) +
+		box(soft, 50.5, 30, 6, 12, 3) +
+		box(ink, 15.5, 20, 33, 31, 10) +
+		box(bg, 23, 30, 6, 10, 3) +
+		box(bg, 35, 30, 6, 10, 3)),
+	// two arrows chasing each other
+	'backup-sync-transfer': glyph('blue', ({ ink, soft }) =>
+		stroke(ink, 'M14 31a18 18 0 0 1 31.5-11.5L50 24M50 13v11H39') + stroke(soft, 'M50 33a18 18 0 0 1-31.5 11.5L14 40M14 51V40h11')),
+	// rows going into a funnel
+	'data-processing': glyph('teal', ({ ink, soft }) =>
+		box(soft, 11, 11, 42, 7.5, 3.75) +
+		fill(ink, 'M14 23.5h36a2 2 0 0 1 1.5 3.3L38.5 41v8.4a2 2 0 0 1-1.1 1.8l-7.5 3.7a2 2 0 0 1-2.9-1.8V41L12.5 26.8a2 2 0 0 1 1.5-3.3z')),
+	// stacked disks
+	'databases-sql': glyph('teal', ({ ink, soft }) =>
+		`<ellipse cx="32" cy="18" rx="17" ry="7" fill="${soft}" />` +
+		[24, 37.5].map((y) => fill(ink, `M15 ${y}c3.4 2.9 9.8 4.5 17 4.5s13.6-1.6 17-4.5v7.5c0 3.6-7.6 6.5-17 6.5s-17-2.9-17-6.5z`)).join('')),
+	// </>
+	'development-tools': glyph('violet', ({ ink, soft }) => stroke(soft, 'M36.5 15l-9 34') + stroke(ink, 'M20.5 20.5L10 32l10.5 11.5M43.5 20.5L54 32 43.5 43.5', 6)),
+	// a cloud running three containers
+	'devops-cloud': glyph('blue', ({ ink, soft }) =>
+		`<g transform="translate(0 -6)">${fill(ink, CLOUD)}</g>` + [14.5, 27, 39.5].map((x) => box(soft, x, 44, 10, 10, 2.5)).join('')),
+	// envelope with an unread badge
+	'email-chat-feeds': glyph('rust', ({ bg, ink, soft }) =>
+		box(ink, 9, 17, 44, 32, 5.5) + stroke(bg, 'M12 22.5l19 14 19-14', 4.5) + dot(bg, 51, 17.5, 10.5) + dot(soft, 51, 17.5, 7)),
+	// folder
+	'file-management': glyph('amber', ({ ink, soft }) =>
+		fill(soft, 'M10 17.5a4.5 4.5 0 0 1 4.5-4.5h10.6a4.5 4.5 0 0 1 3.2 1.3l3.7 3.7h17.5a4.5 4.5 0 0 1 4.5 4.5V30H10z') + box(ink, 10, 24, 44, 27, 4.5)),
+	// space invader
+	'fun-eye-candy': glyph('magenta', ({ ink }) =>
+		pixels(ink, ['..#.....#..', '...#...#...', '..#######..', '.##.###.##.', '###########', '#.#######.#', '#.#.....#.#', '...##.##...'], 10, 16, 4)),
+	'git': logo(siGit, { size: 44 }),
 	// request out, response back
-	'http-api-clients': `
-		<circle cx="12" cy="22" r="4.5" fill="${AMBER}" />
-		<line x1="19" y1="22" x2="48" y2="22" stroke="${GREEN}" stroke-width="5" stroke-linecap="round" />
-		<polyline points="41 15 49 22 41 29" fill="none" stroke="${GREEN}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-		<circle cx="52" cy="42" r="4.5" fill="${PURPLE}" />
-		<line x1="45" y1="42" x2="16" y2="42" stroke="${BLUE}" stroke-width="5" stroke-linecap="round" />
-		<polyline points="23 35 15 42 23 49" fill="none" stroke="${BLUE}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />`,
-	// tilted square with a branch, after the git mark
-	'git': `
-		<rect x="16" y="16" width="32" height="32" rx="6" transform="rotate(45 32 32)" fill="${RUST}" />
-		<line x1="27" y1="23" x2="27" y2="41" stroke="#fff" stroke-width="3.5" stroke-linecap="round" />
-		<line x1="27" y1="26" x2="39" y2="33" stroke="#fff" stroke-width="3.5" stroke-linecap="round" />
-		<circle cx="27" cy="23" r="3.5" fill="#fff" />
-		<circle cx="27" cy="41" r="3.5" fill="#fff" />
-		<circle cx="39" cy="33" r="3.5" fill="#fff" />`,
-	// hub-and-spoke topology
-	'networking': `
-		<path d="M32 32L14 16M32 32L50 16M32 32L14 48M32 32L50 48" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
-		<circle cx="14" cy="16" r="6" fill="${GREEN}" />
-		<circle cx="50" cy="16" r="6" fill="${AMBER}" />
-		<circle cx="14" cy="48" r="6" fill="${PURPLE}" />
-		<circle cx="50" cy="48" r="6" fill="${TEAL}" />
-		<circle cx="32" cy="32" r="8.5" fill="${BLUE}" stroke="var(--bg-deep)" stroke-width="2.5" />`,
-	// envelope and a chat bubble
-	// a terminal prompt with a padlock
-	'ssh-remote-access': `
-		<rect x="7" y="12" width="38" height="30" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<polyline points="13 22 18 26 13 30" fill="none" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="21" y="28" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<path d="M41 36v-4a6 6 0 0 1 12 0v4" fill="none" stroke="var(--fg-dim)" stroke-width="3.5" stroke-linecap="round" />
-		<rect x="36" y="35" width="22" height="18" rx="3" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<circle cx="47" cy="42.5" r="2.5" fill="var(--bg-deep)" />
-		<rect x="46" y="44" width="2" height="5" rx="1" fill="var(--bg-deep)" />`,
-	'email-chat-feeds': `
-		<rect x="7" y="13" width="40" height="29" rx="4" fill="${BLUE}" />
-		<polyline points="10 17 27 30 44 17" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M38 33h16a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-7l-5 4.5V51h-4a4 4 0 0 1-4-4V37a4 4 0 0 1 4-4z" fill="${GREEN}" stroke="var(--bg-deep)" stroke-width="2.5" stroke-linejoin="round" />
-		<circle cx="40" cy="42" r="1.8" fill="#fff" />
-		<circle cx="46" cy="42" r="1.8" fill="#fff" />
-		<circle cx="52" cy="42" r="1.8" fill="#fff" />`,
-	// editor buffer: gutter, highlighted code, cursor and a mode line
-	'text-editors': `
-		<rect x="8" y="10" width="48" height="44" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<line x1="18" y1="10" x2="18" y2="46" stroke="var(--border)" stroke-width="2" />
-		<line x1="8" y1="46" x2="56" y2="46" stroke="var(--border)" stroke-width="2" />
-		<rect x="11" y="16" width="4" height="3" rx="1" fill="var(--fg-dim)" />
-		<rect x="11" y="24" width="4" height="3" rx="1" fill="var(--fg-dim)" />
-		<rect x="11" y="32" width="4" height="3" rx="1" fill="var(--fg-dim)" />
-		<rect x="11" y="40" width="4" height="3" rx="1" fill="var(--fg-dim)" />
-		<rect x="22" y="16" width="10" height="3" rx="1.5" fill="${PURPLE}" />
-		<rect x="35" y="16" width="14" height="3" rx="1.5" fill="${BLUE}" />
-		<rect x="26" y="24" width="20" height="3" rx="1.5" fill="${AMBER}" />
-		<rect x="26" y="32" width="12" height="3" rx="1.5" fill="${GREEN}" />
-		<rect x="22" y="40" width="8" height="3" rx="1.5" fill="${PURPLE}" />
-		<rect x="33" y="38" width="3" height="7" rx="1" fill="${RUST}" />
-		<rect x="12" y="48.5" width="12" height="3" rx="1.5" fill="${AMBER}" />`,
-	// headphones around an equalizer
-	'music-audio': `
-		<path d="M14 38v-5a18 18 0 0 1 36 0v5" fill="none" stroke="${PINK}" stroke-width="5" stroke-linecap="round" />
-		<rect x="9" y="34" width="11" height="18" rx="4.5" fill="${PINK}" />
-		<rect x="44" y="34" width="11" height="18" rx="4.5" fill="${PINK}" />
-		<rect x="25" y="40" width="3.5" height="10" rx="1.75" fill="${TEAL}" />
-		<rect x="30.25" y="34" width="3.5" height="16" rx="1.75" fill="${BLUE}" />
-		<rect x="35.5" y="42" width="3.5" height="8" rx="1.75" fill="${PURPLE}" />`,
-	// video player with a scrubber
-	'video-images': `
-		<rect x="8" y="11" width="48" height="33" rx="5" fill="${PURPLE}" />
-		<path d="M27.5 20.5v14a1 1 0 0 0 1.5.85l11.5-7a1 1 0 0 0 0-1.7l-11.5-7a1 1 0 0 0-1.5.85z" fill="#fff" />
-		<rect x="8" y="50" width="48" height="4" rx="2" fill="var(--border)" />
-		<rect x="8" y="50" width="28" height="4" rx="2" fill="${RUST}" />
-		<circle cx="36" cy="52" r="4" fill="var(--fg)" />`,
+	'http-api-clients': glyph('blue', ({ ink, soft }) => stroke(ink, 'M12 22.5h38M41.5 13l9.5 9.5-9.5 9.5') + stroke(soft, 'M52 41.5H14M22.5 32L13 41.5l9.5 9.5')),
+	// timestamps and messages
+	'logs': glyph('green', ({ ink, soft }) =>
+		[[14, 29], [24.5, 19], [35, 29], [45.5, 12]].map(([y, width]) => box(soft, 10, y, 9, 6, 3) + box(ink, 24, y, width, 6, 3)).join('')),
+	// beamed notes
+	'music-audio': glyph('magenta', ({ ink, soft }) =>
+		stroke(ink, 'M24.5 45V18.5l24-5.5v27') +
+		fill(ink, 'M24.5 16.5l24-5.5v9l-24 5.5z') +
+		`<ellipse cx="18.5" cy="46" rx="8.5" ry="7" fill="${soft}" /><ellipse cx="42.5" cy="41" rx="8.5" ry="7" fill="${soft}" />`),
+	// hosts on a network
+	'networking': glyph('blue', ({ ink, soft }) =>
+		stroke(soft, 'M32 24v17M17 41v-5a4 4 0 0 1 4-4h22a4 4 0 0 1 4 4v5', 4.5) + box(ink, 23, 10, 18, 15, 4) + box(ink, 8.5, 39, 18, 15, 4) + box(ink, 37.5, 39, 18, 15, 4)),
+	// page with a folded corner
+	'notes-documents': glyph('amber', ({ bg, ink, soft }) =>
+		fill(ink, 'M19.5 10H36l13 13v26.5a4.5 4.5 0 0 1-4.5 4.5h-25a4.5 4.5 0 0 1-4.5-4.5v-35a4.5 4.5 0 0 1 4.5-4.5z') +
+		fill(soft, 'M36 10l13 13h-9a4 4 0 0 1-4-4z') +
+		stroke(bg, 'M23.5 33h17M23.5 43h10', 4.5)),
+	// a finished task on top of the next one
+	'productivity': glyph('rust', ({ bg, ink, soft }) =>
+		box(soft, 21, 10, 33, 33, 8) + box(bg, 7, 17, 40, 40, 11) + box(ink, 10, 20, 34, 34, 8) + stroke(bg, 'M19 37.5l5.5 5.5L35 31.5', 5.5)),
+	// magnifier
+	'search': glyph('amber', ({ ink, soft }) =>
+		stroke(ink, 'M39.5 39.5L51 51', 7.5) + `<circle cx="28" cy="28" r="15" fill="none" stroke="${ink}" stroke-width="6" />` + stroke(soft, 'M20.5 28a7.5 7.5 0 0 1 7.5-7.5', 4.5)),
 	// shield with a check
-	'security': `
-		<path d="M32 8l20 7v15c0 13-9 21-20 26-11-5-20-13-20-26V15z" fill="${GREEN}" stroke="${GREEN}" stroke-width="2" stroke-linejoin="round" />
-		<polyline points="23 32 29.5 38.5 42 26" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />`,
-	// cloud feeding three containers
-	'devops-cloud': `
-		<path d="M19 40h27a8.5 8.5 0 0 0 1-16.95A14 14 0 0 0 20.5 21 9.5 9.5 0 0 0 19 40z" fill="${BLUE}" />
-		<path d="M18 40v5M32 40v5M46 40v5" stroke="var(--fg-dim)" stroke-width="2.5" stroke-linecap="round" />
-		<rect x="12" y="45" width="12" height="9" rx="2" fill="${AMBER}" />
-		<rect x="26" y="45" width="12" height="9" rx="2" fill="${GREEN}" />
-		<rect x="40" y="45" width="12" height="9" rx="2" fill="${RUST}" />`,
-	// database cylinder
-	// a table with a JSON brace badge
-	'data-processing': `
-		<rect x="8" y="12" width="40" height="34" rx="4" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M8 16a4 4 0 0 1 4-4h32a4 4 0 0 1 4 4v5H8z" fill="${TEAL}" />
-		<line x1="8" y1="31" x2="48" y2="31" stroke="var(--border)" stroke-width="2" />
-		<line x1="21" y1="21" x2="21" y2="46" stroke="var(--border)" stroke-width="2" />
-		<line x1="34" y1="21" x2="34" y2="46" stroke="var(--border)" stroke-width="2" />
-		<rect x="32" y="34" width="24" height="20" rx="4" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<path d="M41 38c-2 0-2.5 1-2.5 3s-.5 3-2.5 3c2 0 2.5 1 2.5 3s.5 3 2.5 3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M47 38c2 0 2.5 1 2.5 3s.5 3 2.5 3c-2 0-2.5 1-2.5 3s-.5 3-2.5 3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />`,
-	// database cylinder
-	'databases-sql': `
-		<path d="M15 16v32c0 3.3 7.6 6 17 6s17-2.7 17-6V16z" fill="${TEAL}" />
-		<path d="M15 27c0 3.3 7.6 6 17 6s17-2.7 17-6M15 38c0 3.3 7.6 6 17 6s17-2.7 17-6" fill="none" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<ellipse cx="32" cy="16" rx="17" ry="6" fill="${TEAL}" />
-		<ellipse cx="32" cy="16" rx="17" ry="6" fill="#fff" fill-opacity="0.35" />
-		<circle cx="42" cy="30" r="1.8" fill="#fff" />
-		<circle cx="42" cy="41" r="1.8" fill="#fff" />`,
-	// log lines with timestamps and levels, the error row highlighted
-	'logs': `
-		<rect x="8" y="10" width="48" height="44" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="11" y="38" width="42" height="10" rx="2" fill="${RUST}" fill-opacity="0.18" />
-		<rect x="13" y="17" width="8" height="3" rx="1.5" fill="var(--fg-dim)" fill-opacity="0.6" />
-		<rect x="24" y="16.5" width="6" height="4" rx="1.5" fill="${GREEN}" />
-		<rect x="33" y="17" width="18" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="13" y="25" width="8" height="3" rx="1.5" fill="var(--fg-dim)" fill-opacity="0.6" />
-		<rect x="24" y="24.5" width="6" height="4" rx="1.5" fill="${GREEN}" />
-		<rect x="33" y="25" width="13" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="13" y="33" width="8" height="3" rx="1.5" fill="var(--fg-dim)" fill-opacity="0.6" />
-		<rect x="24" y="32.5" width="6" height="4" rx="1.5" fill="${AMBER}" />
-		<rect x="33" y="33" width="16" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="13" y="41.5" width="8" height="3" rx="1.5" fill="var(--fg-dim)" fill-opacity="0.6" />
-		<rect x="24" y="41" width="6" height="4" rx="1.5" fill="${RUST}" />
-		<rect x="33" y="41.5" width="11" height="3" rx="1.5" fill="var(--fg)" />`,
-	// gamepad
-	'fun-eye-candy': `
-		<path d="M20 19h24a12 12 0 0 1 11.6 9l3 12a7 7 0 0 1-12 6.2l-5-6.2H22.4l-5 6.2a7 7 0 0 1-12-6.2l3-12A12 12 0 0 1 20 19z" fill="${PURPLE}" />
-		<rect x="17" y="25" width="4" height="12" rx="1" fill="#fff" />
-		<rect x="13" y="29" width="12" height="4" rx="1" fill="#fff" />
-		<circle cx="44" cy="26.5" r="2.8" fill="${AMBER}" />
-		<circle cx="49.5" cy="31.5" r="2.8" fill="${GREEN}" />
-		<circle cx="38.5" cy="31.5" r="2.8" fill="${TEAL}" />
-		<circle cx="44" cy="36.5" r="2.8" fill="${RUST}" />`,
-	// friendly robot head
-	'ai': `
-		<line x1="32" y1="20" x2="32" y2="13" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
-		<circle cx="32" cy="11" r="3.5" fill="${AMBER}" />
-		<rect x="8" y="30" width="6" height="12" rx="2.5" fill="${BLUE}" />
-		<rect x="50" y="30" width="6" height="12" rx="2.5" fill="${BLUE}" />
-		<rect x="13" y="20" width="38" height="31" rx="9" fill="${PURPLE}" />
-		<rect x="20" y="29" width="8" height="9" rx="3" fill="#fff" />
-		<rect x="36" y="29" width="8" height="9" rx="3" fill="#fff" />
-		<rect x="25" y="42" width="14" height="3.5" rx="1.75" fill="#fff" fill-opacity="0.85" />`,
+	'security': glyph('crimson', ({ bg, ink, soft }) =>
+		fill(ink, SHIELD) + fill(soft, 'M32 9l19 7v14.5C51 42 43.5 50.5 32 55z') + stroke(bg, 'M23 32l6.5 6.5L41.5 26', 5.5)),
+	// prompt and cursor
+	'shell-terminal': glyph('pine', ({ ink, soft }) => stroke(ink, 'M14 18.5L28.5 32 14 45.5', 7) + stroke(soft, 'M34.5 46H50', 7)),
+	// key
+	'ssh-remote-access': glyph('pine', ({ ink, soft }) =>
+		`<g transform="rotate(-45 32 32)">${stroke(ink, 'M31 32h24M54 32v9M44 32v7.5', 6)}<circle cx="19.5" cy="32" r="10.5" fill="none" stroke="${soft}" stroke-width="6.5" /></g>`),
+	// load gauge
+	'system-monitoring': glyph('green', ({ ink, soft }) =>
+		stroke(soft, 'M14.5 46a20.5 20.5 0 1 1 35 0', 6) + stroke(ink, 'M32 36l9-10.5', 5.5) + dot(ink, 32, 36, 6)),
+	// I-beam between two words
+	'text-editors': glyph('amber', ({ ink, soft }) =>
+		stroke(soft, 'M10.5 32h9.5M44 32h9.5', 6.5) + stroke(ink, 'M25 11.5c4 0 7 1.8 7 5.5v30c0 3.7-3 5.5-7 5.5M39 11.5c-4 0-7 1.8-7 5.5M39 52.5c-4 0-7-1.8-7-5.5', 5)),
 	// toolbox
-	'utilities-other': `
-		<path d="M24 24v-6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6" fill="none" stroke="var(--fg-dim)" stroke-width="4" stroke-linecap="round" />
-		<rect x="8" y="24" width="48" height="28" rx="4" fill="${RUST}" />
-		<line x1="8" y1="34" x2="56" y2="34" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<rect x="28" y="30" width="8" height="8" rx="1.5" fill="${AMBER}" />`,
+	'utilities-other': glyph('slate', ({ bg, ink, soft }) =>
+		stroke(soft, 'M23 23v-5a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v5', 5) + box(ink, 9, 21, 46, 31, 5.5) + stroke(bg, 'M9 35.5h46', 4) + box(bg, 24, 28, 16, 15, 4) + box(soft, 27.5, 31.5, 9, 8, 2)),
+	// player
+	'video-images': glyph('magenta', ({ bg, ink }) =>
+		box(ink, 9, 14, 46, 36, 7.5) + fill(bg, 'M26 23.6v16.8a1.8 1.8 0 0 0 2.8 1.5l13-8.4a1.8 1.8 0 0 0 0-3l-13-8.4a1.8 1.8 0 0 0-2.8 1.5z')),
 };
 
-// Alternatives whose original app has a logo show that logo (from simple-icons,
-// like the language tiles); the rest get a drawing of what the classic command
-// does. Both keyed by alternative slug (see ALTERNATIVES in lib/guides.ts).
-export const ALTERNATIVE_BRANDS: Record<string, Pick<SimpleIcon, 'hex' | 'path'>> = {
-	'ctrl-r': siGnubash,
-	'vim': siVim,
-	'tmux': siTmux,
-	'postman': siPostman,
-	'docker-desktop': siDocker,
-	'spotify': siSpotify,
-	'obsidian': siObsidian,
-	'wireshark': siWireshark,
-	'thunderbird': siThunderbird,
-	'curl': siCurl,
-	'dbeaver': siDbeaver,
-	'lens': siLens,
-	'jq': siJson,
-	'nvidia-smi': siNvidia,
-	'github-desktop': siGithub,
-	'slack': siWhatsapp,
-	'wetransfer': siWetransfer,
-	'google-calendar': siGooglecalendar,
-	// OpenAI logo from simple-icons 13; later versions no longer ship it.
-	'chatgpt': { hex: '412991', path: 'M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z' },
+/* ---------- collections, keyed by guide slug (COLLECTIONS in lib/guides.ts) ---------- */
+
+const COLLECTION_TILES: Record<string, string> = {
+	'modern-unix': type('$_'),
+	'tui-git-clients': logo(siGit, { size: 44 }),
+	// a sparkle inside angle brackets
+	'ai-coding-agents': glyph('violet', ({ ink, soft }) => stroke(soft, 'M18 21L8.5 32 18 43M46 21l9.5 11L46 43', 5) + sparkle(ink, 32, 32, 14.5)),
+	// agents in orbit around one task
+	'ai-agent-tooling': glyph('violet', ({ bg, ink, soft }) =>
+		`<circle cx="32" cy="33.5" r="19.5" fill="none" stroke="${soft}" stroke-width="4.5" />` +
+		[[32, 14], [15.1, 43.2], [48.9, 43.2]].map(([x, y]) => dot(bg, x, y, 9.5) + dot(ink, x, y, 6.5)).join('') +
+		sparkle(ink, 32, 33.5, 11.5)),
+	'kubernetes-tuis': logo(siKubernetes, { size: 42 }),
+	'aws-cloud-tools': logo(AWS, { size: 42 }),
+	// headphones
+	'terminal-music-players': glyph('magenta', ({ ink, soft }) => stroke(soft, 'M14 38v-4a18 18 0 0 1 36 0v4') + box(ink, 9, 34, 13, 19, 5.5) + box(ink, 42, 34, 13, 19, 5.5)),
+	// {:}
+	'json-tools': glyph('teal', ({ ink, soft }) =>
+		stroke(ink, 'M23.5 12.5h-2a6 6 0 0 0-6 6v7c0 4-1.5 6.5-5 6.5 3.5 0 5 2.5 5 6.5v7a6 6 0 0 0 6 6h2M40.5 12.5h2a6 6 0 0 1 6 6v7c0 4 1.5 6.5 5 6.5-3.5 0-5 2.5-5 6.5v7a6 6 0 0 1-6 6h-2') + dot(soft, 32, 25.5, 4) + dot(soft, 32, 38.5, 4)),
+	// a sheet with one cell selected
+	'csv-spreadsheet-tools': glyph('teal', ({ bg, ink, soft }) =>
+		box(ink, 9.5, 12, 45, 40, 5.5) + stroke(bg, 'M9.5 25.5h45M9.5 38.5h45M24.5 12v40M39.5 12v40', 3.5) + box(soft, 26.25, 27.25, 11.5, 9.5, 0)),
+	// traffic spike
+	'network-monitoring': glyph('blue', ({ ink }) => stroke(ink, 'M9 34h8.5l6.5-18 11.5 32 7-20 3.5 6H55')),
+	// a padlock with a prompt on it
+	'ssh-tools': glyph('pine', ({ bg, ink, soft }) =>
+		stroke(soft, 'M21.5 28v-5.5a10.5 10.5 0 0 1 21 0V28') + box(ink, 11, 26, 42, 28, 6.5) + stroke(bg, 'M19.5 33.5L26.5 40l-7 6.5M32.5 46.5h11', 4.5)),
+	'markdown-tools': logo(siMarkdown, { bg: HUES.amber.bg.slice(1), size: 44 }),
+	// digital rain
+	'terminal-eye-candy': glyph('pine', ({ ink, soft }) =>
+		[[4, 1], [2, 0], [6, 2], [3, 1], [5, 0], [1, 0]]
+			.map(([head, top], col) =>
+				Array.from({ length: head - top }, (_, i) => `<g opacity="${(0.3 + (0.6 * (i + 1)) / (head - top)).toFixed(2)}">${box(soft, 8.5 + col * 8, 5 + (top + i) * 8, 6.5, 6.5, 1.5)}</g>`).join('') +
+				box(ink, 8.5 + col * 8, 5 + head * 8, 6.5, 6.5, 1.5))
+			.join('')),
+	'linux-desktop-tuis': logo(siLinux, { size: 44 }),
+	// a house with a server rack in it
+	'self-hosting-homelab': glyph('blue', ({ bg, ink, soft }) =>
+		fill(ink, 'M29.7 10.3a3.5 3.5 0 0 1 4.6 0L54.5 28a2.9 2.9 0 0 1-1.9 5H50v16a4.5 4.5 0 0 1-4.5 4.5h-27A4.5 4.5 0 0 1 14 49V33h-2.6a2.9 2.9 0 0 1-1.9-5z') +
+		box(bg, 21, 28, 22, 8.5, 2.5) + box(bg, 21, 40, 22, 8.5, 2.5) + dot(soft, 26, 32.25, 2.2) + dot(soft, 26, 44.25, 2.2)),
+	// calendar with a checked day
+	'personal-organizers': glyph('rust', ({ bg, ink, soft }) =>
+		box(ink, 10, 15, 44, 38, 6.5) + stroke(bg, 'M10 27h44', 4) + stroke(bg, 'M21.5 11v8M42.5 11v8', 10) + stroke(soft, 'M21.5 11v8M42.5 11v8', 5) + stroke(bg, 'M24.5 39.5l5.5 5.5 10-10.5', 5)),
+	// both logos, on GitHub's black
+	'github-gitlab-cli': tile('#181717', mark('#fff', siGithub, 7.5, 7.5, 28) + mark(`#${siGitlab.hex}`, siGitlab, 30, 30, 27)),
+	'terminal-text-editors': type(':wq'),
+	// two panels
+	'terminal-file-managers': glyph('amber', ({ bg, ink, soft }) =>
+		box(ink, 8.5, 12, 22, 40, 5) + box(soft, 33.5, 12, 22, 40, 5) + box(bg, 12.5, 26.5, 14, 9, 2.5) + stroke(bg, 'M15 20h9M15 43.5h9M40 20h9M40 31h9M40 43.5h5', 4)),
+	// a magnifier over < >
+	'code-analysis': glyph('violet', ({ ink, soft }) =>
+		stroke(ink, 'M43 43l9.5 9.5', 7.5) + `<circle cx="29" cy="29" r="18.5" fill="none" stroke="${ink}" stroke-width="5.5" />` + stroke(soft, 'M25 22.5L18.5 29l6.5 6.5M33 22.5l6.5 6.5-6.5 6.5', 4.5)),
+	'windows-cli-tools': logo(WINDOWS, { size: 34 }),
+	// gamepad
+	'terminal-games': glyph('magenta', ({ bg, ink }) =>
+		fill(ink, 'M21 18h22a11.5 11.5 0 0 1 11.2 8.8l2.6 11.7a7 7 0 0 1-12.3 5.9L40 39H24l-4.5 5.4a7 7 0 0 1-12.3-5.9l2.6-11.7A11.5 11.5 0 0 1 21 18z') +
+		stroke(bg, 'M21.5 23.5v10M16.5 28.5h10', 4.5) + dot(bg, 40, 31.5, 3) + dot(bg, 46, 25.5, 3)),
+	// shield with a keyhole
+	'security-tools': glyph('crimson', ({ bg, ink }) => fill(ink, SHIELD) + dot(bg, 32, 27, 6.5) + fill(bg, 'M29 30h6l2.5 12.5h-11z')),
+	// a prompt with a lightning bolt
+	'shell-power-ups': glyph('pine', ({ ink, soft }) => stroke(ink, 'M12 19.5L25 32 12 44.5', 6.5) + fill(soft, 'M44.5 10.5L30 34.5h9.5L36 53.5l16-25h-10z')),
+	// viewfinder with a record light
+	'terminal-recording': glyph('crimson', ({ ink, soft }) =>
+		stroke(soft, 'M11 22v-5a6 6 0 0 1 6-6h5M42 11h5a6 6 0 0 1 6 6v5M53 42v5a6 6 0 0 1-6 6h-5M22 53h-5a6 6 0 0 1-6-6v-5', 5) + dot(ink, 32, 32, 11)),
+	// a chat bubble with a sparkle
+	'local-llms': glyph('violet', ({ bg, ink }) =>
+		fill(ink, 'M15.5 11h33a6.5 6.5 0 0 1 6.5 6.5v21a6.5 6.5 0 0 1-6.5 6.5H34l-9.3 8.6a1.6 1.6 0 0 1-2.7-1.2V45h-6.5A6.5 6.5 0 0 1 9 38.5v-21a6.5 6.5 0 0 1 6.5-6.5z') + sparkle(bg, 32, 28, 13)),
+	// upload to a cloud
+	'backup-sync': glyph('blue', ({ bg, ink }) => fill(ink, CLOUD) + stroke(bg, 'M32 41V28.5M25.5 34l6.5-6.5 6.5 6.5', 5)),
+	// stacked layers
+	'dev-environment': glyph('violet', ({ ink, soft }) =>
+		stroke(soft, 'M11 41.5L32 52l21-10.5M11 32l21 10.5L53 32', 4.5) + `<path d="M32 12l20 10-20 10-20-10z" fill="${ink}" stroke="${ink}" stroke-width="4" stroke-linejoin="round" />`),
+	// .*
+	'text-wrangling': glyph('amber', ({ ink, soft }) => box(soft, 11, 39, 12, 12, 3) + stroke(ink, 'M40 16v26M28.7 22.5l22.6 13M51.3 22.5l-22.6 13', 6.5)),
+	// globe
+	'dns-network-diagnostics': glyph('blue', ({ ink, soft }) =>
+		`<ellipse cx="32" cy="32" rx="9.5" ry="20" fill="none" stroke="${soft}" stroke-width="4.5" />` + stroke(soft, 'M13 32h38', 4.5) + `<circle cx="32" cy="32" r="20" fill="none" stroke="${ink}" stroke-width="5.5" />`),
+	// panels
+	'terminal-dashboards': glyph('green', ({ ink, soft }) => box(ink, 10, 10, 20, 25, 4.5) + box(soft, 34, 10, 20, 15, 4.5) + box(soft, 10, 39, 20, 15, 4.5) + box(ink, 34, 29, 20, 25, 4.5)),
+	// open book
+	'reading-writing': glyph('amber', ({ ink, soft }) =>
+		fill(ink, 'M30 19.5C25.5 15.5 19 13.5 11 13.5a2.5 2.5 0 0 0-2.5 2.5v28a2.5 2.5 0 0 0 2.5 2.5c8 0 14.5 1.5 19 5.5z') +
+		fill(soft, 'M34 19.5c4.5-4 11-6 19-6a2.5 2.5 0 0 1 2.5 2.5v28a2.5 2.5 0 0 1-2.5 2.5c-8 0-14.5 1.5-19 5.5z')),
+	// a bee, after the eBPF mascot
+	'ebpf-tools': glyph('amber', ({ bg, ink, soft }) =>
+		`<ellipse cx="17" cy="28" rx="10.5" ry="7" transform="rotate(25 17 28)" fill="${soft}" /><ellipse cx="47" cy="28" rx="10.5" ry="7" transform="rotate(-25 47 28)" fill="${soft}" />` +
+		`<ellipse cx="32" cy="38" rx="14" ry="19" fill="${bg}" /><ellipse cx="32" cy="38.5" rx="11" ry="16" fill="${ink}" />` +
+		stroke(bg, 'M20 35.5h24M20 44h24', 4) + dot(ink, 32, 19, 7) + stroke(ink, 'M28.5 13l-3-4M35.5 13l3-4', 3.5)),
+	// a sparkling heart
+	'charm-tools': glyph('magenta', ({ bg, ink }) =>
+		fill(ink, 'M32 53.5c-1 0-2-.4-2.8-1.1C18 42.8 10 35.5 10 25.5A12.5 12.5 0 0 1 32 18a12.5 12.5 0 0 1 22 7.5c0 10-8 17.3-19.2 26.9-.8.7-1.8 1.1-2.8 1.1z') + sparkle(bg, 32, 32, 11.5)),
+	'beginner-friendly': type(':)'),
+	// a branch leaving main
+	'git-workflow': glyph('rust', ({ ink, soft }) =>
+		stroke(soft, 'M20 39c0-10 24-4 24-18', 5) + dot(soft, 44, 18, 7) + stroke(ink, 'M20 15v34', 5) + dot(ink, 20, 15, 7) + dot(ink, 20, 49, 7)),
+	// clapperboard
+	'streaming-downloading': glyph('magenta', ({ bg, ink, soft }) =>
+		box(ink, 9.5, 28.5, 45, 24.5, 5) + `<g transform="rotate(-9 10 25)">${box(soft, 9.5, 14, 45, 11, 3.5)}${stroke(bg, 'M26 12l-6 15M42 12l-6 15', 3.5)}</g>` +
+		fill(bg, 'M27.5 34.8v11.4a1.5 1.5 0 0 0 2.3 1.3l9-5.7a1.5 1.5 0 0 0 0-2.6l-9-5.7a1.5 1.5 0 0 0-2.3 1.3z')),
+	// microchip
+	'hardware-embedded': glyph('slate', ({ bg, ink, soft }) =>
+		stroke(soft, 'M25 10v44M39 10v44M10 25h44M10 39h44', 5) + box(ink, 16, 16, 32, 32, 6) + box(bg, 25.5, 25.5, 13, 13, 3)),
+	'macos-tools': logo(siApple, { bg: '1d1d1f' }),
+	// a stopwatch with a lightning bolt
+	'http-debugging-load-testing': glyph('blue', ({ bg, ink, soft }) =>
+		stroke(soft, 'M26 10.5h12M32 11v7', 5) + dot(ink, 32, 35.5, 18.5) + fill(bg, 'M35 22.5L22.5 38H30l-1.5 11L41.5 33H34z')),
+	'reverse-engineering': type(['01', '10'], 'crimson'),
+	// candlesticks
+	'money-markets': glyph('teal', ({ ink, soft }) =>
+		stroke(soft, 'M16 25v28', 3.5) + box(soft, 11, 31, 10, 16, 3) + stroke(ink, 'M32 17v29M48 10v28', 3.5) + box(ink, 27, 23, 10, 17, 3) + box(ink, 43, 15, 10, 17, 3)),
+	// an arrow into a tray
+	'install-update-software': glyph('slate', ({ ink, soft }) => stroke(soft, 'M12 41v5.5a6 6 0 0 0 6 6h28a6 6 0 0 0 6-6V41') + stroke(ink, 'M32 11.5v26M21.5 28L32 38.5 42.5 28', 6)),
 };
 
-export const ALTERNATIVE_ICONS: Record<string, string> = {
-	// an icon view: folders and files in a grid
-	'ls': `
-		<path d="M12 14a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2z" fill="${AMBER}" />
-		<rect x="14" y="31" width="16" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<path d="M36 12a2 2 0 0 1 2-2h8l6 6v10a2 2 0 0 1-2 2H38a2 2 0 0 1-2-2z" fill="${BLUE}" />
-		<rect x="36" y="31" width="16" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<path d="M14 36a2 2 0 0 1 2-2h8l6 6v10a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2z" fill="${GREEN}" />
-		<rect x="14" y="55" width="16" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<path d="M34 38a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H36a2 2 0 0 1-2-2z" fill="${PURPLE}" />
-		<rect x="36" y="55" width="16" height="3" rx="1.5" fill="var(--fg-dim)" />`,
-	// highlighted matches and a lightning bolt for speed
-	'grep': `
-		<rect x="10" y="14" width="26" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="10" y="23" width="10" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="22" y="22" width="14" height="6" rx="2" fill="${AMBER}" />
-		<rect x="10" y="33" width="24" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="10" y="42" width="6" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="18" y="41" width="14" height="6" rx="2" fill="${AMBER}" />
-		<rect x="34" y="42" width="6" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="10" y="51" width="18" height="4" rx="2" fill="var(--fg-dim)" fill-opacity="0.6" />
-		<path d="M50 10L40 32h8l-4 22 12-28h-8z" fill="${RUST}" stroke="var(--bg-deep)" stroke-width="2" stroke-linejoin="round" />`,
-	// htop-style CPU meters over a load graph
-	'top': `
-		<rect x="10" y="11" width="44" height="5" rx="2.5" fill="var(--border)" />
-		<rect x="10" y="11" width="34" height="5" rx="2.5" fill="${GREEN}" />
-		<rect x="10" y="20" width="44" height="5" rx="2.5" fill="var(--border)" />
-		<rect x="10" y="20" width="22" height="5" rx="2.5" fill="${AMBER}" />
-		<rect x="10" y="29" width="44" height="5" rx="2.5" fill="var(--border)" />
-		<rect x="10" y="29" width="40" height="5" rx="2.5" fill="${RUST}" />
-		<path d="M10 52L17 46L23 49L30 40L36 44L43 36L49 41L54 38V54H10z" fill="${BLUE}" fill-opacity="0.25" />
-		<polyline points="10 52 17 46 23 49 30 40 36 44 43 36 49 41 54 38" fill="none" stroke="${BLUE}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />`,
-	// a treemap of directory sizes
-	'du': `
-		<rect x="9" y="9" width="26" height="46" rx="3" fill="${RUST}" />
-		<rect x="13" y="13" width="12" height="3" rx="1.5" fill="#fff" fill-opacity="0.85" />
-		<rect x="37" y="9" width="18" height="22" rx="3" fill="${AMBER}" />
-		<rect x="37" y="33" width="18" height="12" rx="3" fill="${BLUE}" />
-		<rect x="37" y="47" width="8" height="8" rx="2" fill="${GREEN}" />
-		<rect x="47" y="47" width="8" height="8" rx="2" fill="${PURPLE}" />`,
-	// a dotted jump from one folder straight to another
-	'cd': `
-		<path d="M8 40a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z" fill="var(--fg-dim)" />
-		<path d="M36 40a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H38a2 2 0 0 1-2-2z" fill="${AMBER}" />
-		<path d="M18 33C20 9 44 9 46 28" fill="none" stroke="${GREEN}" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 7" />
-		<polyline points="41 26 46 32 51 26" fill="none" stroke="${GREEN}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />`,
-	// side-by-side panes with removed and added lines
-	'diff': `
-		<rect x="8" y="10" width="22" height="44" rx="4" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="34" y="10" width="22" height="44" rx="4" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="12" y="15" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="11" y="21" width="16" height="7" rx="2" fill="${RUST}" fill-opacity="0.25" />
-		<rect x="13" y="23" width="11" height="3" rx="1.5" fill="${RUST}" />
-		<rect x="12" y="31" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="11" y="37" width="16" height="7" rx="2" fill="${RUST}" fill-opacity="0.25" />
-		<rect x="13" y="39" width="8" height="3" rx="1.5" fill="${RUST}" />
-		<rect x="12" y="47" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="38" y="15" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="37" y="21" width="16" height="7" rx="2" fill="${GREEN}" fill-opacity="0.25" />
-		<rect x="39" y="23" width="12" height="3" rx="1.5" fill="${GREEN}" />
-		<rect x="38" y="31" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="37" y="37" width="16" height="7" rx="2" fill="${GREEN}" fill-opacity="0.25" />
-		<rect x="39" y="39" width="10" height="3" rx="1.5" fill="${GREEN}" />
-		<rect x="38" y="47" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />`,
-	// signal rings travelling from one host to another
-	'ping': `
-		<path d="M14 38A12 12 0 0 1 26 50" fill="none" stroke="${GREEN}" stroke-width="4" stroke-linecap="round" />
-		<path d="M14 28A22 22 0 0 1 36 50" fill="none" stroke="${TEAL}" stroke-width="4" stroke-linecap="round" stroke-opacity="0.8" />
-		<path d="M14 18A32 32 0 0 1 46 50" fill="none" stroke="${BLUE}" stroke-width="4" stroke-linecap="round" stroke-opacity="0.6" />
-		<circle cx="14" cy="50" r="5" fill="${GREEN}" />
-		<circle cx="50" cy="14" r="5" fill="${RUST}" />`,
-	// a plain buffer with the ^X shortcut bar
-	'nano': `
-		<rect x="8" y="10" width="48" height="44" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M8 16a6 6 0 0 1 6-6h36a6 6 0 0 1 6 6v2H8z" fill="var(--fg-dim)" />
-		<rect x="13" y="23" width="26" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="13" y="29" width="18" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="13" y="35" width="22" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="37" y="33" width="3" height="7" rx="1" fill="${RUST}" />
-		<rect x="12" y="43" width="9" height="7" rx="1.5" fill="var(--fg)" />
-		<polyline points="14.5 48 16.5 45.5 18.5 48" fill="none" stroke="var(--bg-deep)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="23" y="45.5" width="8" height="2.5" rx="1.25" fill="var(--fg-dim)" />
-		<rect x="34" y="43" width="9" height="7" rx="1.5" fill="var(--fg)" />
-		<polyline points="36.5 48 38.5 45.5 40.5 48" fill="none" stroke="var(--bg-deep)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="45" y="45.5" width="7" height="2.5" rx="1.25" fill="var(--fg-dim)" />`,
-	// a spreadsheet with a formula bar and a selected cell
-	'excel': `
-		<rect x="8" y="10" width="48" height="44" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M8 15a5 5 0 0 1 5-5h38a5 5 0 0 1 5 5v5H8z" fill="${GREEN}" />
-		<rect x="12" y="13.5" width="7" height="3" rx="1.5" fill="#fff" />
-		<rect x="22" y="13.5" width="22" height="3" rx="1.5" fill="#fff" fill-opacity="0.6" />
-		<path d="M20 20v34M32 20v34M44 20v34M8 28.5h48M8 37h48M8 45.5h48" stroke="var(--border)" stroke-width="1.5" />
-		<rect x="23" y="31.5" width="6" height="2.5" rx="1.25" fill="var(--fg-dim)" />
-		<rect x="35" y="31.5" width="6" height="2.5" rx="1.25" fill="var(--fg-dim)" />
-		<rect x="23" y="40" width="6" height="2.5" rx="1.25" fill="var(--fg-dim)" />
-		<rect x="32" y="37" width="12" height="8.5" fill="${GREEN}" fill-opacity="0.15" stroke="${GREEN}" stroke-width="2.5" />
-		<rect x="42.5" y="44" width="3.5" height="3.5" fill="${GREEN}" />`,
-	// a logo, system info lines and the color palette row
-	'neofetch': `
-		<rect x="9" y="12" width="20" height="20" rx="5" fill="${BLUE}" />
-		<polyline points="13.5 18 17.5 22 13.5 26" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="19" y="24.5" width="6" height="2.5" rx="1" fill="#fff" />
-		<rect x="33" y="12" width="8" height="3" rx="1.5" fill="${BLUE}" />
-		<rect x="43" y="12" width="11" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="33" y="18" width="6" height="3" rx="1.5" fill="${BLUE}" />
-		<rect x="41" y="18" width="13" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="33" y="24" width="9" height="3" rx="1.5" fill="${BLUE}" />
-		<rect x="44" y="24" width="8" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="33" y="30" width="7" height="3" rx="1.5" fill="${BLUE}" />
-		<rect x="42" y="30" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="9" y="41" width="5.6" height="10" rx="1.5" fill="${RUST}" />
-		<rect x="15.6" y="41" width="5.6" height="10" rx="1.5" fill="${AMBER}" />
-		<rect x="22.2" y="41" width="5.6" height="10" rx="1.5" fill="${GREEN}" />
-		<rect x="28.8" y="41" width="5.6" height="10" rx="1.5" fill="${TEAL}" />
-		<rect x="35.4" y="41" width="5.6" height="10" rx="1.5" fill="${BLUE}" />
-		<rect x="42" y="41" width="5.6" height="10" rx="1.5" fill="${PURPLE}" />
-		<rect x="48.6" y="41" width="5.6" height="10" rx="1.5" fill="${PINK}" />`,
-	// an IDE: activity bar, file tree, code, terminal and status bar
-	'vscode': `
-		<rect x="8" y="10" width="48" height="44" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M16 10v38M28 10v38M28 40h28" stroke="var(--border)" stroke-width="2" />
-		<rect x="10" y="15" width="4" height="4" rx="1" fill="${BLUE}" />
-		<rect x="10" y="23" width="4" height="4" rx="1" fill="var(--fg-dim)" />
-		<rect x="10" y="31" width="4" height="4" rx="1" fill="var(--fg-dim)" />
-		<rect x="19" y="15" width="7" height="2.5" rx="1.25" fill="${AMBER}" />
-		<rect x="21" y="20" width="5" height="2.5" rx="1.25" fill="var(--fg-dim)" />
-		<rect x="21" y="25" width="5" height="2.5" rx="1.25" fill="var(--fg-dim)" />
-		<rect x="19" y="30" width="7" height="2.5" rx="1.25" fill="${AMBER}" />
-		<rect x="31" y="15" width="12" height="2.5" rx="1.25" fill="${PURPLE}" />
-		<rect x="34" y="21" width="16" height="2.5" rx="1.25" fill="${BLUE}" />
-		<rect x="34" y="27" width="10" height="2.5" rx="1.25" fill="${AMBER}" />
-		<rect x="31" y="33" width="6" height="2.5" rx="1.25" fill="${PURPLE}" />
-		<polyline points="31 42.5 33.5 44.5 31 46.5" fill="none" stroke="${GREEN}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="36" y="43.5" width="8" height="2" rx="1" fill="var(--fg-dim)" />
-		<path d="M8 48h48a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6z" fill="${BLUE}" />`,
-	// a log with a fresh line arriving and a follow arrow
-	'tail': `
-		<rect x="8" y="10" width="34" height="44" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M12 16h6M12 22h6M12 28h6M12 34h6M12 40h6M12 47h6" stroke="var(--fg-dim)" stroke-opacity="0.6" stroke-width="2.5" stroke-linecap="round" />
-		<path d="M22 16h14M22 22h10M22 28h13M22 34h8M22 40h12" stroke="var(--fg-dim)" stroke-width="2.5" stroke-linecap="round" />
-		<rect x="10.5" y="44" width="29" height="6" rx="2" fill="${GREEN}" fill-opacity="0.2" />
-		<line x1="22" y1="47" x2="34" y2="47" stroke="${GREEN}" stroke-width="2.5" stroke-linecap="round" />
-		<line x1="50" y1="13" x2="50" y2="43" stroke="${AMBER}" stroke-width="4" stroke-linecap="round" />
-		<polyline points="44 38 50 44 56 38" fill="none" stroke="${AMBER}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="44" y="49" width="12" height="4" rx="2" fill="${AMBER}" />`,
-	// a page of highlighted code being printed to the screen
-	'cat': `
-		<rect x="10" y="10" width="44" height="44" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M16 18h4M16 25h4M16 32h4M16 39h4M16 46h4" stroke="var(--fg-dim)" stroke-opacity="0.6" stroke-width="2.5" stroke-linecap="round" />
-		<path d="M25 18h8" stroke="${PURPLE}" stroke-width="3" stroke-linecap="round" />
-		<path d="M36 18h12" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
-		<path d="M29 25h10" stroke="${BLUE}" stroke-width="3" stroke-linecap="round" />
-		<path d="M29 32h6" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
-		<path d="M38 32h8" stroke="${AMBER}" stroke-width="3" stroke-linecap="round" />
-		<path d="M29 39h14" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" />
-		<path d="M25 46h10" stroke="${RUST}" stroke-width="3" stroke-linecap="round" />`,
-	// a grid of hex bytes with one selected
-	'hexdump': `
-		<rect x="8" y="12" width="48" height="40" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<path d="M14 21h6M14 31h6M14 41h6" stroke="var(--fg-dim)" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round" />
-		<path d="M25 21h5M34 21h5M43 21h5M25 31h5M43 31h5M25 41h5M34 41h5M43 41h5" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
-		<rect x="32" y="27" width="9" height="8" rx="2" fill="${AMBER}" />
-		<path d="M25 21h5" stroke="${BLUE}" stroke-width="3" stroke-linecap="round" />
-		<path d="M43 41h5" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" />`,
-	// a checklist of recipes with a play button
-	'make': `
-		<rect x="10" y="10" width="34" height="44" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<polyline points="15 20 18 23 23 17" fill="none" stroke="${GREEN}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="26" y="18.5" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<polyline points="15 31 18 34 23 28" fill="none" stroke="${GREEN}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="26" y="29.5" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<circle cx="19" cy="42" r="3" fill="none" stroke="var(--fg-dim)" stroke-width="2" />
-		<rect x="26" y="40.5" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<circle cx="46" cy="44" r="11" fill="${RUST}" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<path d="M43 38.5v11l9-5.5z" fill="var(--bg-deep)" />`,
-	// a radar sweep with discovered hosts
-	'nmap': `
-		<circle cx="32" cy="32" r="22" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<circle cx="32" cy="32" r="14" fill="none" stroke="var(--border)" stroke-width="2" />
-		<circle cx="32" cy="32" r="6" fill="none" stroke="var(--border)" stroke-width="2" />
-		<path d="M32 32L32 10A22 22 0 0 1 51 21z" fill="${GREEN}" fill-opacity="0.35" />
-		<line x1="32" y1="32" x2="51" y2="21" stroke="${GREEN}" stroke-width="3" stroke-linecap="round" />
-		<circle cx="42" cy="17" r="3" fill="${AMBER}" />
-		<circle cx="20" cy="40" r="3" fill="${BLUE}" />
-		<circle cx="44" cy="42" r="3" fill="${RUST}" />`,
-	// a cheatsheet card with a lightbulb
-	'man': `
-		<rect x="10" y="10" width="36" height="44" rx="5" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="16" y="17" width="16" height="4" rx="2" fill="${BLUE}" />
-		<polyline points="16 28 19 30.5 16 33" fill="none" stroke="${GREEN}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="22" y="29" width="16" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<polyline points="16 38 19 40.5 16 43" fill="none" stroke="${GREEN}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="22" y="39" width="12" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<circle cx="47" cy="40" r="9" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2.5" />
-		<rect x="43.5" y="48" width="7" height="6" rx="1.5" fill="var(--fg-dim)" stroke="var(--bg-deep)" stroke-width="1.5" />`,
-	// a magnifying glass over a folder
-	'find': `
-		<path d="M8 18a4 4 0 0 1 4-4h10l4 5h20a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="${AMBER}" />
-		<circle cx="38" cy="38" r="10" fill="var(--panel)" stroke="${BLUE}" stroke-width="4" />
-		<line x1="45" y1="45" x2="55" y2="55" stroke="${BLUE}" stroke-width="5" stroke-linecap="round" />
-		<rect x="33" y="36.5" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />`,
-	// s/old/new/: a struck-out line and its replacement
-	'sed': `
-		<rect x="8" y="12" width="48" height="40" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<rect x="14" y="19" width="22" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="13" y="27" width="26" height="8" rx="2" fill="${RUST}" fill-opacity="0.25" />
-		<rect x="15" y="29.5" width="22" height="3" rx="1.5" fill="${RUST}" />
-		<line x1="13" y1="31" x2="39" y2="31" stroke="${RUST}" stroke-width="2" />
-		<rect x="13" y="38" width="32" height="8" rx="2" fill="${GREEN}" fill-opacity="0.25" />
-		<rect x="15" y="40.5" width="28" height="3" rx="1.5" fill="${GREEN}" />`,
-	// a domain resolving to an address
-	'dig': `
-		<rect x="6" y="12" width="30" height="12" rx="3" fill="${BLUE}" />
-		<rect x="10" y="16.5" width="20" height="3" rx="1.5" fill="#fff" fill-opacity="0.85" />
-		<path d="M21 24v8a4 4 0 0 0 4 4h12" fill="none" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" />
-		<polyline points="34 31 39 36 34 41" fill="none" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-		<rect x="28" y="40" width="30" height="12" rx="3" fill="${GREEN}" />
-		<rect x="32" y="44.5" width="6" height="3" rx="1.5" fill="#fff" fill-opacity="0.85" />
-		<rect x="40" y="44.5" width="6" height="3" rx="1.5" fill="#fff" fill-opacity="0.85" />
-		<rect x="48" y="44.5" width="6" height="3" rx="1.5" fill="#fff" fill-opacity="0.85" />`,
-	// a socket list with a status light per connection
-	'netstat': `
-		<rect x="8" y="10" width="48" height="44" rx="6" fill="var(--panel)" stroke="var(--border)" stroke-width="2" />
-		<circle cx="16" cy="20" r="3" fill="${GREEN}" />
-		<rect x="22" y="18.5" width="14" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="40" y="18.5" width="10" height="3" rx="1.5" fill="${BLUE}" />
-		<circle cx="16" cy="30" r="3" fill="${GREEN}" />
-		<rect x="22" y="28.5" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="40" y="28.5" width="10" height="3" rx="1.5" fill="${BLUE}" />
-		<circle cx="16" cy="40" r="3" fill="${AMBER}" />
-		<rect x="22" y="38.5" width="16" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="40" y="38.5" width="10" height="3" rx="1.5" fill="${BLUE}" />
-		<circle cx="16" cy="48" r="2.5" fill="${RUST}" />
-		<rect x="22" y="46.5" width="12" height="3" rx="1.5" fill="var(--fg-dim)" fill-opacity="0.6" />`,
-	// upload and download arrows over traffic bars
-	'iftop': `
-		<rect x="10" y="40" width="6" height="14" rx="2" fill="${BLUE}" />
-		<rect x="19" y="32" width="6" height="22" rx="2" fill="${BLUE}" />
-		<rect x="28" y="44" width="6" height="10" rx="2" fill="${BLUE}" />
-		<rect x="37" y="28" width="6" height="26" rx="2" fill="${TEAL}" />
-		<rect x="46" y="36" width="6" height="18" rx="2" fill="${TEAL}" />
-		<path d="M20 24V8M13 14l7-7 7 7" fill="none" stroke="${GREEN}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M44 8v16M37 18l7 7 7-7" fill="none" stroke="${AMBER}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />`,
-	// a list narrowing through a funnel to one match
-	'fzf': `
-		<rect x="10" y="8" width="20" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="34" y="8" width="20" height="4" rx="2" fill="var(--fg-dim)" />
-		<rect x="16" y="15" width="32" height="4" rx="2" fill="var(--fg-dim)" fill-opacity="0.6" />
-		<path d="M8 24h48L38 40v10l-12 6V40z" fill="${TEAL}" />
-		<rect x="40" y="46" width="18" height="8" rx="2" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2" />`,
-	// a disk being swept clean with sparkles
-	'cleanmymac': `
-		<rect x="8" y="30" width="40" height="22" rx="4" fill="var(--fg-dim)" />
-		<rect x="12" y="44" width="18" height="3" rx="1.5" fill="var(--bg-deep)" />
-		<circle cx="41" cy="45" r="2.5" fill="${GREEN}" />
-		<path d="M54 6L36 28" stroke="#b9831f" stroke-width="4" stroke-linecap="round" />
-		<path d="M30 24l10 8-4 6-12-6z" fill="${AMBER}" stroke="var(--bg-deep)" stroke-width="2" stroke-linejoin="round" />
-		<path d="M14 10C14.6 14 15.5 15 19.5 15.5C15.5 16 14.6 17 14 21C13.4 17 12.5 16 8.5 15.5C12.5 15 13.4 14 14 10Z" fill="${BLUE}" />
-		<path d="M54 34C54.5 37 55.2 37.7 58 38C55.2 38.3 54.5 39 54 42C53.5 39 52.8 38.3 50 38C52.8 37.7 53.5 37 54 34Z" fill="${BLUE}" />`,
-	// a word-processor page with a cursor
-	'word': `
-		<path d="M14 8h26l12 12v34a3 3 0 0 1-3 3H14a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3z" fill="${BLUE}" />
-		<path d="M40 8v9a3 3 0 0 0 3 3h9" fill="#fff" fill-opacity="0.4" />
-		<rect x="17" y="27" width="28" height="3" rx="1.5" fill="#fff" fill-opacity="0.9" />
-		<rect x="17" y="34" width="24" height="3" rx="1.5" fill="#fff" fill-opacity="0.9" />
-		<rect x="17" y="41" width="18" height="3" rx="1.5" fill="#fff" fill-opacity="0.9" />
-		<rect x="37" y="39" width="2.5" height="7" rx="1" fill="${AMBER}" />`,
-	// a slide with a chart on an easel
-	'powerpoint': `
-		<rect x="6" y="8" width="52" height="34" rx="4" fill="${RUST}" />
-		<rect x="11" y="14" width="20" height="4" rx="2" fill="#fff" fill-opacity="0.9" />
-		<rect x="11" y="22" width="14" height="3" rx="1.5" fill="#fff" fill-opacity="0.7" />
-		<rect x="37" y="26" width="5" height="10" rx="1" fill="#fff" />
-		<rect x="44" y="20" width="5" height="16" rx="1" fill="#fff" />
-		<path d="M32 42v6M32 48l-10 8M32 48l10 8" stroke="var(--fg-dim)" stroke-width="3.5" stroke-linecap="round" />`,
-	// a folder branching into files and a subfolder
-	'tree': `
-		<path d="M15 22v30h12M15 34h12" fill="none" stroke="var(--fg-dim)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M8 11a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z" fill="${AMBER}" />
-		<rect x="31" y="29" width="8" height="10" rx="2" fill="${BLUE}" />
-		<rect x="43" y="32.5" width="13" height="3" rx="1.5" fill="var(--fg-dim)" />
-		<rect x="31" y="47" width="8" height="10" rx="2" fill="${GREEN}" />
-		<rect x="43" y="50.5" width="10" height="3" rx="1.5" fill="var(--fg-dim)" />`,
-	// two file panels with a copy arrow and the function-key bar
-	'total-commander': `
-		<rect x="7" y="10" width="24" height="36" rx="3" fill="${BLUE}" />
-		<rect x="33" y="10" width="24" height="36" rx="3" fill="${BLUE}" />
-		<path d="M12 17h13M12 31h10M12 38h12M38 17h11M38 24h13M38 38h9" stroke="#fff" stroke-opacity="0.8" stroke-width="3" stroke-linecap="round" />
-		<rect x="10" y="21" width="18" height="6" rx="1.5" fill="${AMBER}" />
-		<path d="M25 31h14M34 26l5 5-5 5" fill="none" stroke="${GREEN}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-		<path d="M9 52h7M21 52h7M33 52h7M45 52h7" stroke="var(--fg-dim)" stroke-width="4" stroke-linecap="round" />`,
+/* ---------- alternatives, keyed by slug (ALTERNATIVES in lib/guides.ts) ---------- */
+
+const ALTERNATIVE_TILES: Record<string, string> = {
+	'ls': type('-la'),
+	// ├── and └──
+	'tree': glyph('pine', ({ ink, soft }) => stroke(soft, 'M16 26v24h10M16 36h10', 4.5) + stroke(ink, 'M14 15h26M36 36h15M36 50h10', 6.5)),
+	// g/re/p
+	'grep': type('/re/'),
+	// an htop meter
+	'top': glyph('pine', ({ ink, soft }) =>
+		stroke(soft, 'M17 17h-6v30h6M47 17h6v30h-6', 4.5) + stroke(ink, 'M21.5 25v14M29 25v14', 4.5) + stroke(EMBER, 'M36.5 25v14', 4.5)),
+	// df's Use% column
+	'du': type('98%'),
+	'cd': type('../'),
+	// an added and a removed line
+	'diff': glyph('pine', ({ soft }) => stroke(soft, 'M32 11v20M22 21h20', 6.5) + stroke(EMBER, 'M22 46.5h20', 6.5)),
+	'ctrl-r': type('^R'),
+	'ping': type(['12', 'ms']),
+	'nano': type('^X'),
+	'vim': logo(siVim, { size: 42 }),
+	'tmux': logo(siTmux, { size: 34 }),
+	'postman': logo(siPostman, { size: 42 }),
+	'docker-desktop': logo(siDocker, { size: 42 }),
+	'excel': logo(EXCEL),
+	'spotify': logo(siSpotify, { size: 42 }),
+	'obsidian': logo(siObsidian),
+	// the color blocks it prints last
+	'neofetch': glyph('pine', () =>
+		['#0a110f', '#e5484d', '#3fb96b', '#e0a83a', '#4c8dff', '#c56bd6', '#25b0a5', '#f0f6f2']
+			.map((color, i) => box(color, 9 + (i % 4) * 11.85, 20.5 + Math.floor(i / 4) * 11.85, 10.45, 10.45, 2)).join('')),
+	'wireshark': logo(siWireshark),
+	'vscode': logo(VSCODE),
+	'thunderbird': logo(siThunderbird, { size: 42 }),
+	'tail': type('-f'),
+	'curl': logo(siCurl, { size: 42 }),
+	// ^.^
+	'cat': glyph('pine', ({ ink, soft }) => stroke(ink, 'M11.5 32l8-10 8 10M36.5 32l8-10 8 10', 6) + dot(soft, 32, 42, 4)),
+	'hexdump': type('0x'),
+	// a pattern rule
+	'make': type('%.o'),
+	// all ports
+	'nmap': type('-p-'),
+	// the manual section in LS(1)
+	'man': type('(1)'),
+	'dbeaver': logo(siDbeaver, { size: 42 }),
+	'lens': logo(siLens, { size: 36 }),
+	'jq': type('.[]'),
+	'find': type('*.*'),
+	'sed': type('s//g'),
+	// a DNS record type
+	'dig': type('MX'),
+	'netstat': type(':80'),
+	// upload and download
+	'iftop': glyph('pine', ({ ink, soft }) => stroke(ink, 'M21 50V15M11 25l10-10 10 10', 6) + stroke(soft, 'M43 14v35M33 39l10 10 10-10', 6)),
+	'nvidia-smi': logo(siNvidia, { size: 42 }),
+	'cleanmymac': logo(siMacpaw),
+	'github-desktop': logo(siGithub),
+	'slack': logo(SLACK, { size: 34 }),
+	'word': logo(WORD),
+	'powerpoint': logo(POWERPOINT),
+	'wetransfer': logo(siWetransfer, { size: 42 }),
+	// the selected row in a picker
+	'fzf': glyph('pine', ({ ink, soft }) => stroke(soft, 'M29 17h15M29 47h19', 6) + stroke(EMBER, 'M12 24l8.5 8-8.5 8', 5.5) + stroke(ink, 'M30 32h22', 7)),
+	'chatgpt': logo(OPENAI),
+	'google-calendar': logo(siGooglecalendar),
+	// the copy key
+	'total-commander': type('F5'),
 };
+
+const TILES: Record<TileKind, Record<string, string>> = {
+	category: CATEGORY_TILES,
+	collection: COLLECTION_TILES,
+	alternative: ALTERNATIVE_TILES,
+};
+
+// Inner SVG for a 64x64 viewBox. A slug without its own tile still gets one: a
+// new alternative shows its command, anything else the shell prompt.
+export function tileIcon(kind: TileKind, slug: string): string {
+	return TILES[kind][slug] ?? (kind === 'alternative' ? type(slug.slice(0, 4)) : CATEGORY_TILES['shell-terminal']);
+}
