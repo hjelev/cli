@@ -37,8 +37,8 @@ tags:
 media: https://gif.ski/demo.gif
 logo: https://gif.ski/favicon.ico
 updated: '2026-12-08'
-repo_stars: 5752
-repo_stars_recent: 13
+repo_stars: 5757
+repo_stars_recent: 15
 repo_updated: "2026-06-17"
 repo_created: "2017-11-01"
 repo_release: "1.34.0"

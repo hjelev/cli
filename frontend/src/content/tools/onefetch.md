@@ -45,7 +45,7 @@ media: https://github.com/o2sh/onefetch/raw/main/assets/screenshot-2.png
 logo: https://github.com/o2sh/onefetch/raw/main/assets/onefetch.svg
 updated: '2026-08-18'
 repo_stars: 12128
-repo_stars_recent: 23
+repo_stars_recent: 19
 repo_updated: "2026-12-28"
 repo_created: "2018-09-14"
 repo_release: "3.6.0"

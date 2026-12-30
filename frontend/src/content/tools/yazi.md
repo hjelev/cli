@@ -61,9 +61,9 @@ tags:
 media: https://yazi-rs.github.io/videos/scrollable-preview.mp4
 logo: https://yazi-rs.github.io/webp/logo.webp
 updated: '2026-07-09'
-repo_stars: 44375
-repo_stars_recent: 260
-repo_updated: "2026-12-27"
+repo_stars: 44392
+repo_stars_recent: 296
+repo_updated: "2026-12-29"
 repo_created: "2023-07-08"
 repo_release: "v26.9.1"
 repo_release_date: "2026-09-01"

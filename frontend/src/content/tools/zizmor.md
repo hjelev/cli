@@ -46,10 +46,10 @@ tags:
 media: https://zizmor.sh/assets/zizmor-demo.gif
 logo: https://docs.zizmor.sh/assets/rainbow.svg
 updated: '2026-11-15'
-repo_stars: 7398
-repo_stars_recent: 95
-repo_updated: "2026-12-28"
+repo_stars: 7405
+repo_stars_recent: 80
+repo_updated: "2026-12-29"
 repo_created: "2024-08-19"
-repo_release: "v1.33.1"
-repo_release_date: "2026-11-22"
+repo_release: "v1.34.0"
+repo_release_date: "2026-12-29"
 ---

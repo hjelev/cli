@@ -42,8 +42,8 @@ tags:
 media: https://cli.masoko.net/uploads/oryx/media.png
 logo: https://raw.githubusercontent.com/pythops/oryx/main/assets/logo.svg
 updated: '2026-12-27'
-repo_stars: 2631
-repo_stars_recent: 0
+repo_stars: 2632
+repo_stars_recent: 1
 repo_updated: "2026-10-18"
 repo_created: "2024-09-01"
 repo_release: "v0.8.0"

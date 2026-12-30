@@ -39,6 +39,7 @@ media: https://raw.githubusercontent.com/subsy/ralph-tui/main/docs/images/ralph-
 logo: https://ralph-tui.com/favicon.svg
 updated: '2026-12-29'
 repo_stars: 2482
+repo_stars_recent: 0
 repo_updated: "2026-12-27"
 repo_created: "2026-01-11"
 repo_release: "v0.12.0"

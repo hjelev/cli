@@ -94,8 +94,8 @@ logo: https://raw.githubusercontent.com/bercly0b/rtg/main/docs/assets/logo/rtg-l
 updated: '2026-12-24'
 repo_stars: 37
 repo_stars_recent: 5
-repo_updated: "2026-12-29"
+repo_updated: "2026-12-30"
 repo_created: "2026-02-16"
-repo_release: "v0.4.0"
-repo_release_date: "2026-12-26"
+repo_release: "v0.5.0"
+repo_release_date: "2026-12-30"
 ---

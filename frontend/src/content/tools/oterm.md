@@ -48,6 +48,7 @@ media: https://raw.githubusercontent.com/ggozad/oterm/refs/heads/main/docs/img/s
 logo: https://ggozad.github.io/oterm/img/favicon.svg
 updated: '2026-12-29'
 repo_stars: 2454
+repo_stars_recent: 0
 repo_updated: "2026-12-20"
 repo_created: "2023-10-10"
 repo_release: "0.26.1"

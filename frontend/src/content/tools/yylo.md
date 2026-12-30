@@ -41,8 +41,8 @@ media: >-
   https://raw.githubusercontent.com/yylo-dev/yylo/main/assets/yylo-tui-live-session.png
 logo: https://avatars.githubusercontent.com/yylo-dev?s=200&v=4
 updated: '2026-09-26'
-repo_stars: 69
-repo_stars_recent: 0
+repo_stars: 70
+repo_stars_recent: 1
 repo_updated: "2026-12-28"
 repo_created: "2026-01-06"
 repo_release: "v0.4.3"

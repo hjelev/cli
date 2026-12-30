@@ -60,8 +60,9 @@ logo: >-
 updated: '2026-12-14'
 repo_stars: 3272
 repo_stars_recent: 13
-repo_updated: "2026-12-19"
+repo_updated: "2026-12-30"
 repo_created: "2021-03-30"
-repo_release: "v0.55.3"
-repo_release_date: "2026-12-04"
+repo_release: "v0.57.0"
+repo_release_date: "2026-12-30"
+repo_badge: true
 ---

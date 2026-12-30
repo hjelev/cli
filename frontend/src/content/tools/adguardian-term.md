@@ -50,6 +50,7 @@ media: https://adguardian.as93.net/images/screen-record.gif
 logo: https://adguardian.as93.net/favicon.png
 updated: '2026-12-29'
 repo_stars: 1706
+repo_stars_recent: 0
 repo_updated: "2026-11-13"
 repo_created: "2023-05-25"
 repo_release: "1.8.0"

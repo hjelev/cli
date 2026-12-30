@@ -36,7 +36,7 @@ tags:
 media: https://cli.masoko.net/uploads/pls/media.png
 logo: https://github.com/pls-rs/.github/raw/main/profile/readme_assets/logo.png
 updated: '2026-11-02'
-repo_stars: 978
+repo_stars: 979
 repo_stars_recent: 4
 repo_updated: "2026-12-26"
 repo_created: "2022-02-01"

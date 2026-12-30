@@ -46,6 +46,7 @@ media: https://raw.githubusercontent.com/huseyinbabal/taws/master/assets/screens
 logo: https://raw.githubusercontent.com/huseyinbabal/taws/master/assets/taws-logo.png
 updated: '2026-12-29'
 repo_stars: 2273
+repo_stars_recent: 0
 repo_updated: "2026-11-29"
 repo_created: "2026-01-04"
 repo_release: "v1.3.0-rc.8"
