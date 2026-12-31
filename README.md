@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-485-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-486-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**485 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**486 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (46) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (30) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (23) · [Productivity](#productivity) (16) · [Notes & Documents](#notes--documents) (25) · [Development Tools](#development-tools) (36) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (34) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (23) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (22) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (22) · [Utilities & Other](#utilities--other) (14)
+[File Management](#file-management) (46) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (31) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (23) · [Productivity](#productivity) (16) · [Notes & Documents](#notes--documents) (25) · [Development Tools](#development-tools) (36) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (34) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (23) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (22) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (22) · [Utilities & Other](#utilities--other) (14)
 
 ### File Management
 
@@ -127,6 +127,7 @@
 | [pueue](https://github.com/Nukesor/pueue) | 🌠 Manage your shell commands. Topics | Rust | 6.5k (+36) | [Repo](https://github.com/Nukesor/pueue) |
 | [suvadu](https://suvadu.sh) | Shell history replacement with AI agent tracking and MCP server. Built in Rust, 100% local. | Rust | 135 | [Repo](https://github.com/AppachiTech/suvadu), [Website](https://suvadu.sh) |
 | [tealdeer](https://docs.tealdeer.org) | A very fast implementation of tldr in Rust. | Rust | 6.8k (+28) | [Repo](https://github.com/tealdeer-rs/tealdeer), [Website](https://docs.tealdeer.org) |
+| [TerminalStyles](https://fcreme.github.io/TerminalStyles/) | Preview and switch between 20 terminal themes instantly. Customize your shell on Windows, macOS and… | PowerShell | 30 | [Repo](https://github.com/fcreme/TerminalStyles), [Website](https://fcreme.github.io/TerminalStyles/) |
 | [tldr](https://tldr.sh) | Collaborative cheatsheets for console commands 📚. | Markdown | 64.6k (+113) | [Repo](https://github.com/tldr-pages/tldr), [Website](https://tldr.sh) |
 | [tmux](https://tmux.us) | tmux is a terminal multiplexer: it enables a number of terminals to be created, accessed, and… | C | 51.1k (+177) | [Repo](https://github.com/tmux/tmux), [Website](https://tmux.us) |
 | [tuios](https://tuios.dev) | A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions… | Go | 7.1k (+93) | [Repo](https://github.com/Gaurav-Gosain/tuios), [Website](https://tuios.dev) |
