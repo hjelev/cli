@@ -47,10 +47,10 @@ tags:
 media: https://postalmail.dev/media/tour.webm
 logo: https://cli.masoko.net/uploads/postal/logo.png
 updated: '2026-12-28'
-repo_stars: 31
-repo_stars_recent: 22
-repo_updated: "2026-12-29"
+repo_stars: 36
+repo_stars_recent: 27
+repo_updated: "2026-12-30"
 repo_created: "2026-11-17"
-repo_release: "v0.28.0"
-repo_release_date: "2026-12-29"
+repo_release: "v0.28.1"
+repo_release_date: "2026-12-30"
 ---

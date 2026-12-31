@@ -32,7 +32,7 @@ tags:
 media: https://github.com/ynqa/jnv/raw/main/tapes/demo.gif
 logo: https://cli.masoko.net/uploads/jnv/logo.svg
 updated: '2026-12-19'
-repo_stars: 6150
+repo_stars: 6151
 repo_stars_recent: 7
 repo_updated: "2026-12-28"
 repo_created: "2024-03-18"

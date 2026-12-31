@@ -57,8 +57,8 @@ tags:
 media: https://raw.githubusercontent.com/casey/just/master/etc/screenshot.png
 logo: https://cli.masoko.net/uploads/just/logo.png
 updated: '2026-11-18'
-repo_stars: 37249
-repo_stars_recent: 141
+repo_stars: 37258
+repo_stars_recent: 135
 repo_updated: "2026-12-30"
 repo_created: "2016-06-17"
 repo_release: "1.60.0"

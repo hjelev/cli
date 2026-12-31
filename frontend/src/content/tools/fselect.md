@@ -61,7 +61,7 @@ media: https://cli.masoko.net/uploads/fselect/media.png
 logo: https://fselect.rocks/favicon.svg
 updated: '2026-12-10'
 repo_stars: 4497
-repo_stars_recent: 12
+repo_stars_recent: 11
 repo_updated: "2026-12-10"
 repo_created: "2018-01-26"
 repo_release: "0.10.5"

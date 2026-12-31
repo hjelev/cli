@@ -53,7 +53,7 @@ tags:
 media: https://github.com/Lifailon/lazyjournal/raw/main/img/demo.png
 logo: https://cli.masoko.net/uploads/lazyjournal/logo.png
 updated: '2026-12-19'
-repo_stars: 1472
+repo_stars: 1473
 repo_stars_recent: 9
 repo_updated: "2026-12-25"
 repo_created: "2024-11-12"

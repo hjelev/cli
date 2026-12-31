@@ -50,8 +50,8 @@ tags:
 media: https://raw.githubusercontent.com/karlstav/cava/master/example_files/cava.gif
 logo: https://cli.masoko.net/uploads/cava/logo.png
 updated: '2026-12-10'
-repo_stars: 6620
-repo_stars_recent: 26
+repo_stars: 6623
+repo_stars_recent: 29
 repo_updated: "2026-12-29"
 repo_created: "2014-03-16"
 repo_release: "1.0.0"

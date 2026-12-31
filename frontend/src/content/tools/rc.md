@@ -34,8 +34,8 @@ media: https://raw.githubusercontent.com/hbbio/rc/main/assets/rc.png
 logo: https://avatars.githubusercontent.com/u/808274?v=4
 updated: '2026-12-14'
 repo_stars: 36
-repo_stars_recent: 2
-repo_updated: "2026-12-26"
+repo_stars_recent: 1
+repo_updated: "2026-12-31"
 repo_created: "2026-02-24"
 repo_release: "v0.4.1"
 repo_release_date: "2026-12-26"

@@ -55,8 +55,8 @@ media: https://raw.githubusercontent.com/bee-san/RustScan/master/pictures/fast.g
 logo: >-
   https://raw.githubusercontent.com/bee-san/RustScan/master/pictures/rustscan.png
 updated: '2026-11-18'
-repo_stars: 21050
-repo_stars_recent: 101
+repo_stars: 21055
+repo_stars_recent: 97
 repo_updated: "2026-12-28"
 repo_created: "2020-07-11"
 repo_release: "4.0.1"

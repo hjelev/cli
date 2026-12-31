@@ -36,7 +36,7 @@ logo: https://sb.masoko.net/images/favicon.png
 updated: '2026-12-08'
 repo_stars: 4
 repo_stars_recent: 0
-repo_updated: "2026-12-28"
+repo_updated: "2026-12-30"
 repo_created: "2026-04-15"
 repo_release: "v0.15.0"
 repo_release_date: "2026-12-28"

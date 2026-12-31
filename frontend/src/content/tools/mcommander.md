@@ -37,8 +37,8 @@ tags:
 media: https://raw.githubusercontent.com/wiki/blue-panels/mcommander/assets/git-panel.gif
 logo: https://avatars.githubusercontent.com/u/312675749?v=4
 updated: '2026-11-23'
-repo_stars: 156
-repo_stars_recent: 0
+repo_stars: 157
+repo_stars_recent: 1
 repo_updated: "2026-12-25"
 repo_created: "2011-08-07"
 repo_release: "v6.2.0"

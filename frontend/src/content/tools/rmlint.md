@@ -49,8 +49,8 @@ tags:
 media: https://asciinema.org/a/8leoh1nqxz7t5o3jkedkh4421
 logo: https://rmlint.readthedocs.io/en/master/_static/logo-dark.png
 updated: '2026-12-27'
-repo_stars: 2508
-repo_stars_recent: 2
+repo_stars: 2511
+repo_stars_recent: 5
 repo_updated: "2026-11-12"
 repo_created: "2010-09-27"
 repo_release: "v2.11.0"

@@ -35,9 +35,9 @@ tags:
 media: https://raw.githubusercontent.com/nklmilojevic/sofka/main/docs/demo.gif
 logo: https://sofka.rs/assets/favicon.svg
 updated: '2026-09-05'
-repo_stars: 2097
-repo_stars_recent: 52
-repo_updated: "2026-12-30"
+repo_stars: 2098
+repo_stars_recent: 32
+repo_updated: "2026-12-31"
 repo_created: "2026-07-01"
 repo_release: "v0.44.1"
 repo_release_date: "2026-12-09"

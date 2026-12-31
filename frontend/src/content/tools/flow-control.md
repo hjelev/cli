@@ -42,8 +42,8 @@ tags:
 media: https://flow-control.dev/devlog/2026/2026-02-13_flow-0.7.0_teaser.mp4
 logo: https://flow-control.dev/img/flow-control.png
 updated: '2026-12-29'
-repo_stars: 2606
-repo_stars_recent: 22
+repo_stars: 2607
+repo_stars_recent: 20
 repo_updated: "2026-12-19"
 repo_created: "2024-02-25"
 repo_release: "v0.7.2"

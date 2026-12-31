@@ -38,7 +38,7 @@ tags:
 media: https://cli.masoko.net/uploads/sshs/media.gif
 logo: https://avatars.githubusercontent.com/u/7271496?v=4
 updated: '2026-12-29'
-repo_stars: 1666
+repo_stars: 1665
 repo_stars_recent: 4
 repo_updated: "2026-08-29"
 repo_created: "2022-01-31"

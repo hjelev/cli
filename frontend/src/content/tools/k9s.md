@@ -46,9 +46,9 @@ tags:
 media: https://raw.githubusercontent.com/derailed/k9s/master/assets/screen_po.png
 logo: https://github.com/derailed/k9s/raw/master/assets/k9s.png
 updated: '2026-07-11'
-repo_stars: 35402
-repo_stars_recent: 167
-repo_updated: "2026-12-26"
+repo_stars: 35408
+repo_stars_recent: 159
+repo_updated: "2026-12-30"
 repo_created: "2019-01-25"
 repo_release: "v0.60.0"
 repo_release_date: "2026-12-06"

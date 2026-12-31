@@ -58,7 +58,7 @@ logo: https://cli.masoko.net/uploads/musikcube/logo.png
 updated: '2026-11-01'
 repo_stars: 4879
 repo_stars_recent: 6
-repo_updated: "2026-12-30"
+repo_updated: "2026-12-31"
 repo_created: "2015-03-18"
 repo_release: "3.0.5"
 repo_release_date: "2025-09-21"

@@ -47,7 +47,7 @@ media: https://raw.githubusercontent.com/Canop/bacon/main/doc/screenshot.png
 logo: https://raw.githubusercontent.com/Canop/bacon/main/img/logo-text.png
 updated: '2026-12-13'
 repo_stars: 3495
-repo_stars_recent: 9
+repo_stars_recent: 8
 repo_updated: "2026-12-29"
 repo_created: "2020-10-29"
 repo_release: "v3.27.0"

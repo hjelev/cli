@@ -51,7 +51,7 @@ tags:
 media: https://alexpasmantier.github.io/television/img/tv-0.15.png
 logo: https://alexpasmantier.github.io/television/img/tv-icon-80.png
 updated: '2026-12-08'
-repo_stars: 6491
+repo_stars: 6492
 repo_stars_recent: 19
 repo_updated: "2026-12-29"
 repo_created: "2024-09-15"
