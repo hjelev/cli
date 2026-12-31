@@ -41,4 +41,9 @@ tags:
 media: https://raw.githubusercontent.com/matheuswhite/scope-rs/refs/heads/main/videos/000_hero/video.gif
 logo: https://github.com/matheuswhite/scope-rs/blob/main/imgs/scope-logo.png
 updated: '2026-12-31'
+repo_stars: 85
+repo_updated: "2026-12-08"
+repo_created: "2023-02-15"
+repo_release: "v0.7.1"
+repo_release_date: "2026-12-08"
 ---
