@@ -31,4 +31,9 @@ tags:
 media: https://raw.githubusercontent.com/nschloe/tiptop/gh-pages/screenshot.png
 logo: https://raw.githubusercontent.com/nschloe/tiptop/gh-pages/tiptop.svg
 updated: '2027-01-01'
+repo_stars: 2138
+repo_updated: "2025-09-04"
+repo_created: "2021-09-24"
+repo_release: "v0.2.8"
+repo_release_date: "2022-09-03"
 ---
