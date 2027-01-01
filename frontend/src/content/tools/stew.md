@@ -40,4 +40,9 @@ tags:
 media: https://raw.githubusercontent.com/marwanhawari/stew/main/assets/demo.gif
 logo: https://github.com/marwanhawari/stew/raw/main/assets/stew.png
 updated: '2027-01-01'
+repo_stars: 364
+repo_updated: "2025-05-06"
+repo_created: "2022-01-30"
+repo_release: "v0.6.0"
+repo_release_date: "2025-04-25"
 ---
