@@ -11,7 +11,7 @@
     </tr>
   </table>
 
-[![Tools](https://img.shields.io/badge/tools-486-f74c00)](https://cli.masoko.net)
+[![Tools](https://img.shields.io/badge/tools-487-f74c00)](https://cli.masoko.net)
 [![Website](https://img.shields.io/badge/website-cli.masoko.net-14151a)](https://cli.masoko.net)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
@@ -34,9 +34,9 @@
 
 <!-- TOOLS:START -->
 
-**486 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
+**487 tools** across **24 categories** — browse with screenshots, GitHub stats and comments at [cli.masoko.net](https://cli.masoko.net).
 
-[File Management](#file-management) (46) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (31) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (23) · [Productivity](#productivity) (16) · [Notes & Documents](#notes--documents) (25) · [Development Tools](#development-tools) (36) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (34) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (23) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (22) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (22) · [Utilities & Other](#utilities--other) (14)
+[File Management](#file-management) (46) · [Backup, Sync & Transfer](#backup-sync--transfer) (7) · [Shell & Terminal](#shell--terminal) (31) · [Search](#search) (11) · [System Monitoring](#system-monitoring) (23) · [Productivity](#productivity) (16) · [Notes & Documents](#notes--documents) (25) · [Development Tools](#development-tools) (36) · [HTTP & API Clients](#http--api-clients) (13) · [Git](#git) (27) · [Networking](#networking) (34) · [SSH & Remote Access](#ssh--remote-access) (8) · [Email, Chat & Feeds](#email-chat--feeds) (19) · [Text Editors](#text-editors) (23) · [Music & Audio](#music--audio) (21) · [Video & Images](#video--images) (6) · [Security](#security) (12) · [DevOps & Cloud](#devops--cloud) (23) · [Data Processing](#data-processing) (26) · [Databases & SQL](#databases--sql) (15) · [Logs](#logs) (10) · [Fun & Eye Candy](#fun--eye-candy) (19) · [AI](#ai) (22) · [Utilities & Other](#utilities--other) (14)
 
 ### File Management
 
@@ -496,6 +496,7 @@
 | [Emisar MCP bridge](https://emisar.dev/docs/mcp-reference#command-line) | CLI and MCP bridge for policy-checked infrastructure operations. | Go | 471 (+1) | [Repo](https://github.com/AndrewDryga/emisar), [Website](https://emisar.dev/docs/mcp-reference#command-line) |
 | [ephact](https://codeberg.org/gbrennon/ephact) | Rust crate that runs supported workflows locally in Linux containers. | Rust | 2 | [Repo](https://codeberg.org/gbrennon/ephact), [Website](https://codeberg.org/gbrennon/ephact) |
 | [grafatui](https://fedexist.github.io/grafatui/) | Explore Prometheus metrics and Grafana dashboards directly from your terminal, even over SSH. 🦀 📈 | Rust | 119 (+36) | [Repo](https://github.com/fedexist/grafatui), [Website](https://fedexist.github.io/grafatui/) |
+| [isd](https://kainctl.github.io/isd/) | isd (interactive systemd) – a better way to work with systemd units | Python | 2.2k | [Repo](https://github.com/kainctl/isd), [Website](https://kainctl.github.io/isd/) |
 | [k10s](http://oss.p10node.com) | Kubernetes TUI you can click. Instant search, logs/exec/port-forward, 7 themes, context-aware AI.… | Go | 313 (+3) | [Repo](https://github.com/p10node/k10s), [Website](http://oss.p10node.com) |
 | [k9s](https://k9scli.io) | 🐶 Kubernetes CLI To Manage Your Clusters In Style! | Go | 35.4k (+163) | [Repo](https://github.com/derailed/k9s), [Website](https://k9scli.io) |
 | [kdash](https://kdash-rs.github.io) | A simple and fast dashboard for Kubernetes | Rust | 2.6k (+7) | [Repo](https://github.com/kdash-rs/kdash), [Website](https://kdash-rs.github.io) |
