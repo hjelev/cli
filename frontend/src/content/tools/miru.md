@@ -43,6 +43,11 @@ installation:
       echo "@testing https://dl-cdn.alpinelinux.org/alpine/edge/testing" | sudo
       tee -a /etc/apk/repositories && sudo apk update && sudo apk add
       miru@testing
+  - method: zypper
+    command: >-
+      sudo zypper addrepo
+      https://download.opensuse.org/repositories/home:/vaishnavs/openSUSE_Tumbleweed/home:vaishnavs.repo
+      && sudo zypper refresh && sudo zypper install miru
 platforms:
   - Linux
 tags:
@@ -50,15 +55,15 @@ tags:
   - daemon
   - zoom
   - wayland
-media: >-
-  https://codeberg.org/Vaishnav-Sabari-Girish/miru/raw/commit/8f4052f72beac56d7609d01fd7445ea9af406739/miru_img.png
+media: https://codeberg.org/Vaishnav-Sabari-Girish/miru/raw/commit/8f4052f72beac56d7609d01fd7445ea9af406739/miru_img.png
 logo: https://cli.masoko.net/uploads/miru/logo.svg
-updated: '2026-10-22'
+updated: '2027-01-01'
+comments: []
 repo_stars: 16
 repo_stars_recent: 0
-repo_updated: "2026-12-25"
-repo_created: "2026-08-07"
-repo_release: "v0.17.0"
-repo_release_date: "2026-12-20"
+repo_updated: '2026-12-25'
+repo_created: '2026-08-07'
+repo_release: v0.17.0
+repo_release_date: '2026-12-20'
 repo_badge: true
 ---
