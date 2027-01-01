@@ -401,8 +401,8 @@
 	"lyrtui": {
 		"media": "https://github.com/hjelev/lyrtui/raw/main/screenshots/lyrtui.gif",
 		"width": 1000,
-		"height": 500,
-		"bytes": 3106711,
+		"height": 678,
+		"bytes": 1367783,
 		"animated": true
 	},
 	"matcha": {
