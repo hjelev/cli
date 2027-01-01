@@ -1846,13 +1846,9 @@ dd {
 		scroll-padding-top: 1rem;
 	}
 
-	/* brand and Submit, then a full-width search, then the sections */
+	/* brand, then a full-width search, then the sections */
 	.site-actions {
 		display: contents;
-	}
-
-	.site-actions .btn {
-		margin-left: auto;
 	}
 
 	.site-search {
@@ -1868,7 +1864,6 @@ dd {
 
 	/* GitHub stays in the footer; tags stay on the tool page */
 	.site-header .icon-link,
-	.btn-more,
 	.logo-wall,
 	.search-key,
 	.tool-card .tags {
