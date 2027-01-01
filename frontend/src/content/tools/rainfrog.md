@@ -52,7 +52,7 @@ tags:
 media: https://raw.githubusercontent.com/achristmascarl/rainfrog/main/vhs/demo.gif
 logo: https://fav.farm/%F0%9F%90%B8
 updated: '2026-12-08'
-repo_stars: 5457
+repo_stars: 5458
 repo_stars_recent: 17
 repo_updated: "2026-12-01"
 repo_created: "2024-05-15"

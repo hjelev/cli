@@ -56,7 +56,7 @@ logo: >-
   https://raw.githubusercontent.com/topgrade-rs/topgrade/main/doc/topgrade_transparent.png
 updated: '2026-12-10'
 repo_stars: 4974
-repo_stars_recent: 50
+repo_stars_recent: 48
 repo_updated: "2026-12-31"
 repo_created: "2022-10-11"
 repo_release: "v18.0.0"

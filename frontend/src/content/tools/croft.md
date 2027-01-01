@@ -36,6 +36,10 @@ tags:
 media: https://cli.masoko.net/uploads/croft/media.png
 logo: https://codeberg.org/vitali87/croft/media/branch/main/assets/logo-tight.png
 updated: '2027-01-01'
+repo_stars: 68
+repo_stars_recent: 0
+repo_updated: "2026-07-28"
+repo_created: "2026-05-08"
 comments:
   - user: hjelev
     body: >-
@@ -45,8 +49,4 @@ comments:
   - user: vitali87
     body: how far can this be pushed?
     date: '2026-07-21T12:55:35.394Z'
-repo_stars: 68
-repo_stars_recent: 0
-repo_updated: '2026-07-28'
-repo_created: '2026-05-08'
 ---

@@ -50,7 +50,7 @@ logo: https://cli.masoko.net/uploads/gonzo/logo.png
 updated: '2026-12-27'
 repo_stars: 2810
 repo_stars_recent: 4
-repo_updated: "2026-12-28"
+repo_updated: "2026-12-31"
 repo_created: "2025-08-18"
 repo_release: "v0.5.2"
 repo_release_date: "2026-12-19"

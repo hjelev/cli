@@ -37,8 +37,8 @@ tags:
 media: https://raw.githubusercontent.com/ifd3f/caligula/main/images/caligula.png
 logo: https://avatars.githubusercontent.com/u/7308591?v=4
 updated: '2026-12-27'
-repo_stars: 2518
-repo_stars_recent: 11
+repo_stars: 2519
+repo_stars_recent: 12
 repo_updated: "2026-12-17"
 repo_created: "2023-03-01"
 repo_release: "v0.5.0"

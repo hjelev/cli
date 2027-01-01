@@ -51,8 +51,8 @@ tags:
 media: https://cli.masoko.net/uploads/euporie/media.png
 logo: https://cli.masoko.net/uploads/euporie/logo.svg
 updated: '2026-12-27'
-repo_stars: 2736
-repo_stars_recent: 1
+repo_stars: 2735
+repo_stars_recent: 0
 repo_updated: "2026-11-30"
 repo_created: "2021-05-08"
 repo_release: "v2.10.4"

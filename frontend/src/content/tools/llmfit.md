@@ -49,9 +49,9 @@ tags:
 media: https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/demo.gif
 logo: https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/icon.svg
 updated: '2026-11-18'
-repo_stars: 42220
-repo_stars_recent: 812
-repo_updated: "2026-12-31"
+repo_stars: 42260
+repo_stars_recent: 753
+repo_updated: "2027-01-01"
 repo_created: "2026-02-15"
 repo_release: "v1.1.28"
 repo_release_date: "2026-12-27"

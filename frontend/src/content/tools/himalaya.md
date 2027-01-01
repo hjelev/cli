@@ -56,8 +56,8 @@ tags:
 media: https://cli.masoko.net/uploads/himalaya/media.png
 logo: https://github.com/pimalaya/himalaya/raw/master/logo.svg
 updated: '2026-12-23'
-repo_stars: 7991
-repo_stars_recent: 121
+repo_stars: 8069
+repo_stars_recent: 189
 repo_updated: "2026-12-26"
 repo_created: "2020-12-23"
 repo_release: "v3.0.0"

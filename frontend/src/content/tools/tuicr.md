@@ -47,10 +47,10 @@ tags:
 media: https://raw.githubusercontent.com/agavra/tuicr/main/public/tuicr-demo.gif
 logo: https://tuicr.dev/favicon.svg
 updated: '2026-12-12'
-repo_stars: 3858
-repo_stars_recent: 62
-repo_updated: "2026-12-31"
+repo_stars: 3859
+repo_stars_recent: 60
+repo_updated: "2027-01-01"
 repo_created: "2026-01-08"
-repo_release: "v0.31.0"
-repo_release_date: "2026-12-12"
+repo_release: "v0.32.0"
+repo_release_date: "2027-01-01"
 ---

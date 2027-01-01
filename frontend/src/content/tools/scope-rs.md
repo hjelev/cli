@@ -41,10 +41,11 @@ tags:
 media: https://raw.githubusercontent.com/matheuswhite/scope-rs/refs/heads/main/videos/000_hero/video.gif
 logo: https://cli.masoko.net/uploads/scope-rs/logo.png
 updated: '2026-12-31'
-comments: []
 repo_stars: 85
-repo_updated: '2026-12-08'
-repo_created: '2023-02-15'
-repo_release: v0.7.1
-repo_release_date: '2026-12-08'
+repo_stars_recent: 0
+repo_updated: "2026-12-08"
+repo_created: "2023-02-15"
+repo_release: "v0.7.1"
+repo_release_date: "2026-12-08"
+comments: []
 ---

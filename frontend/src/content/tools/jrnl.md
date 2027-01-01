@@ -56,9 +56,9 @@ media: >-
   https://raw.githubusercontent.com/jrnl-org/jrnl/main/docs_theme/assets/readme-header.png
 logo: https://jrnl.sh/en/stable/img/jrnl_white.svg
 updated: '2026-12-01'
-repo_stars: 7392
-repo_stars_recent: 12
-repo_updated: "2026-12-26"
+repo_stars: 7393
+repo_stars_recent: 11
+repo_updated: "2027-01-01"
 repo_created: "2012-03-29"
 repo_release: "v4.6"
 repo_release_date: "2026-08-07"

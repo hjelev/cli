@@ -60,7 +60,7 @@ logo: https://cli.masoko.net/uploads/tgpt/logo.png
 updated: '2026-12-13'
 repo_stars: 3319
 repo_stars_recent: 6
-repo_updated: "2026-12-28"
+repo_updated: "2026-12-31"
 repo_created: "2023-04-17"
 repo_release: "v2.17.0"
 repo_release_date: "2026-12-06"

@@ -58,8 +58,8 @@ tags:
   - yt-dlp
 logo: https://avatars.githubusercontent.com/u/79589310?s=200&v=4
 updated: '2026-12-28'
-repo_stars: 219769
-repo_stars_recent: 3627
+repo_stars: 219994
+repo_stars_recent: 3606
 repo_updated: "2026-12-26"
 repo_created: "2020-10-26"
 repo_release: "2026.12.12"

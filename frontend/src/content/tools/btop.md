@@ -49,9 +49,9 @@ tags:
 media: https://github.com/aristocratos/btop/raw/main/Img/normal.png
 logo: https://github.com/aristocratos/btop/raw/main/Img/logo.png
 updated: '2026-07-08'
-repo_stars: 35918
-repo_stars_recent: 156
-repo_updated: "2026-12-30"
+repo_stars: 35923
+repo_stars_recent: 155
+repo_updated: "2027-01-01"
 repo_created: "2021-05-06"
 repo_release: "v1.4.8"
 repo_release_date: "2026-10-25"

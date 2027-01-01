@@ -41,8 +41,8 @@ logo: https://raw.githubusercontent.com/MarkVarga/mango-editor/main/docs/assets/
 updated: '2026-12-29'
 repo_stars: 13
 repo_stars_recent: 2
-repo_updated: "2026-12-29"
+repo_updated: "2026-12-31"
 repo_created: "2026-12-04"
-repo_release: "v0.14.0"
-repo_release_date: "2026-12-29"
+repo_release: "v0.14.3"
+repo_release_date: "2026-12-31"
 ---

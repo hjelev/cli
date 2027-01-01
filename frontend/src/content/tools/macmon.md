@@ -54,8 +54,8 @@ tags:
 media: https://raw.githubusercontent.com/vladkens/macmon/assets/macmon-v0.9.png
 logo: https://fav.farm/%F0%9F%8C%A1%EF%B8%8F
 updated: '2026-12-29'
-repo_stars: 2305
-repo_stars_recent: 5
+repo_stars: 2308
+repo_stars_recent: 8
 repo_updated: "2026-12-25"
 repo_created: "2024-06-16"
 repo_release: "v0.13.0"
