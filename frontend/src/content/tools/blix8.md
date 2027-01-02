@@ -38,4 +38,10 @@ tags:
 media: https://raw.githubusercontent.com/AngelJumbo/blix8/main/docs/games.gif
 logo: https://avatars.githubusercontent.com/u/31261193?v=4
 updated: '2027-01-02'
+repo_stars: 3
+repo_stars_recent: 3
+repo_updated: "2027-01-02"
+repo_created: "2027-01-01"
+repo_release: "v0.0.3"
+repo_release_date: "2027-01-02"
 ---
