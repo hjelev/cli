@@ -80,7 +80,7 @@
 | [rc](https://github.com/hbbio/rc) | inspired by midnight commander, built with rust | Rust | 36 (+1) | [Repo](https://github.com/hbbio/rc) |
 | [RecoverPy](https://github.com/PabloLec/RecoverPy) | Interactively find and recover deleted or :point_right: overwritten :point_left: files from your… | Python | 1.8k (+2) | [Repo](https://github.com/PabloLec/RecoverPy) |
 | [rmlint](http://rmlint.rtfd.org) | Extremely fast tool to remove duplicates and other lint from your filesystem | C | 2.5k (+6) | [Repo](https://github.com/sahib/rmlint), [Website](http://rmlint.rtfd.org) |
-| [sb](https://sb.masoko.net) | A terminal-based file manager built for speed and efficiency. | Rust | 4 | [Repo](https://github.com/hjelev/sb), [Website](https://sb.masoko.net) |
+| [sb](https://sb.masoko.net) | A terminal-based file manager, with batteries included, built for speed and efficiency. | Rust | 4 | [Repo](https://github.com/hjelev/sb), [Website](https://sb.masoko.net) |
 | [superfile](https://superfile.dev) | Pretty fancy and modern terminal file manager | Go | 24.3k (+66) | [Repo](https://github.com/yorukot/superfile), [Website](https://superfile.dev) |
 | [tfm](https://clarkarch.github.io/tfm-tui/) | 🖱️ Modern mouse-first terminal file manager | TypeScript | 377 (+3) | [Repo](https://github.com/clarkarch/tfm-tui), [Website](https://clarkarch.github.io/tfm-tui/) |
 | [vifm](https://vifm.info) | Vifm is a file manager with curses interface, which provides Vim-like environment for managing… | C | 3.3k (+5) | [Repo](https://github.com/vifm/vifm), [Website](https://vifm.info) |
