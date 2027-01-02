@@ -51,7 +51,7 @@ logo: >-
   https://raw.githubusercontent.com/pythops/bluetui/master/assets/bluetui-logo-anim.svg
 updated: '2026-12-14'
 repo_stars: 3106
-repo_stars_recent: 11
+repo_stars_recent: 10
 repo_updated: "2026-11-23"
 repo_created: "2024-02-21"
 repo_release: "v0.8.3"

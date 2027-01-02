@@ -31,8 +31,8 @@ media: >-
 logo: https://raw.githubusercontent.com/andmarti1424/sc-im/dev/logo.png
 updated: '2026-09-26'
 repo_stars: 5737
-repo_stars_recent: 5
-repo_updated: "2026-12-31"
+repo_stars_recent: 4
+repo_updated: "2027-01-02"
 repo_created: "2014-10-30"
 repo_release: "v0.8.6"
 repo_release_date: "2026-12-29"

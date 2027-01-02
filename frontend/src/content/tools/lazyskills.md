@@ -55,8 +55,8 @@ tags:
 media: https://github.com/alvinunreal/lazyskills/raw/main/assets/demo.gif
 logo: https://lazyskills.sh/logo.svg
 updated: '2026-07-04'
-repo_stars: 347
-repo_stars_recent: 4
+repo_stars: 346
+repo_stars_recent: 3
 repo_updated: "2026-12-26"
 repo_created: "2026-06-19"
 repo_release: "v1.2.1"

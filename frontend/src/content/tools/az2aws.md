@@ -33,7 +33,7 @@ logo: https://cli.masoko.net/uploads/az2aws/logo.svg
 updated: '2026-12-24'
 repo_stars: 12
 repo_stars_recent: 0
-repo_updated: "2026-12-29"
+repo_updated: "2027-01-01"
 repo_created: "2025-11-06"
 repo_release: "v2.2.5"
 repo_release_date: "2026-12-28"

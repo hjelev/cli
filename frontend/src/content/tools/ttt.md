@@ -49,8 +49,8 @@ tags:
 media: https://github.com/eugenioenko/ttt/raw/main/docs-web/public/demo/demo.gif
 logo: https://cli.masoko.net/uploads/ttt/logo.svg
 updated: '2026-12-19'
-repo_stars: 1514
-repo_stars_recent: 134
+repo_stars: 1517
+repo_stars_recent: 125
 repo_updated: "2026-12-31"
 repo_created: "2026-01-16"
 repo_release: "v2.1.0"

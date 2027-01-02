@@ -52,9 +52,9 @@ tags:
 media: https://github.com/ankitpokhrel/jira-cli/raw/main/.github/assets/demo.gif
 logo: https://fav.farm/%F0%9F%94%A5
 updated: '2026-12-08'
-repo_stars: 6126
-repo_stars_recent: 9
-repo_updated: "2026-12-31"
+repo_stars: 6125
+repo_stars_recent: 6
+repo_updated: "2027-01-01"
 repo_created: "2020-11-22"
 repo_release: "v1.8.0"
 repo_release_date: "2026-12-31"

@@ -61,8 +61,8 @@ tags:
 media: https://raw.githubusercontent.com/Dr-Noob/cpufetch/master/pictures/examples.gif
 logo: https://avatars.githubusercontent.com/u/22979883?v=4
 updated: '2026-12-29'
-repo_stars: 2174
-repo_stars_recent: 1
+repo_stars: 2175
+repo_stars_recent: 2
 repo_updated: "2025-11-01"
 repo_created: "2018-03-23"
 repo_release: "v1.07"

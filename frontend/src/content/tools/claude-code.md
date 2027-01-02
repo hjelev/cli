@@ -40,9 +40,9 @@ tags:
 media: https://github.com/anthropics/claude-code/raw/main/demo.gif
 logo: https://cli.masoko.net/uploads/claude-code/logo.png
 updated: '2026-11-02'
-repo_stars: 161165
-repo_stars_recent: 1604
-repo_updated: "2026-12-31"
+repo_stars: 161239
+repo_stars_recent: 1563
+repo_updated: "2027-01-02"
 repo_created: "2025-02-22"
 repo_release: "v2.1.358"
 repo_release_date: "2026-12-24"

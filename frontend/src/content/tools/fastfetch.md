@@ -48,7 +48,7 @@ media: >-
   https://raw.githubusercontent.com/fastfetch-cli/fastfetch/dev/screenshots/example1.png
 logo: https://avatars.githubusercontent.com/u/136235211?s=200&v=4
 updated: '2026-10-28'
-repo_stars: 25791
+repo_stars: 25801
 repo_stars_recent: 125
 repo_updated: "2027-01-01"
 repo_created: "2021-02-18"

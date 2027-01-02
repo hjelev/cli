@@ -42,6 +42,7 @@ tags:
 logo: https://raw.githubusercontent.com/kainctl/isd/main/share/icons/hicolor/512x512/apps/isd.png
 updated: '2027-01-01'
 repo_stars: 2171
+repo_stars_recent: 0
 repo_updated: "2026-10-31"
 repo_created: "2025-01-16"
 repo_release: "v0.6.3"

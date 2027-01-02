@@ -59,7 +59,7 @@ logo: https://weechat.org/media/images/weechat_logo_large.png
 updated: '2026-12-13'
 repo_stars: 3435
 repo_stars_recent: 7
-repo_updated: "2026-12-31"
+repo_updated: "2027-01-02"
 repo_created: "2014-03-03"
 repo_release: "v4.10.7"
 repo_release_date: "2026-12-31"

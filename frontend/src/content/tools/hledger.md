@@ -64,9 +64,9 @@ tags:
 media: https://hledger.org/images/coins2-248.png
 logo: https://hledger.org/images/coins2-248.png
 updated: '2026-12-10'
-repo_stars: 4887
-repo_stars_recent: 23
-repo_updated: "2026-12-31"
+repo_stars: 4891
+repo_stars_recent: 27
+repo_updated: "2027-01-02"
 repo_created: "2013-04-08"
 repo_release: "2.0.4"
 repo_release_date: "2026-12-31"

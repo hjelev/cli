@@ -61,8 +61,8 @@ logo: https://sq.io/favicon.ico
 updated: '2026-12-27'
 repo_stars: 2595
 repo_stars_recent: 2
-repo_updated: "2027-01-01"
+repo_updated: "2027-01-02"
 repo_created: "2016-02-16"
-repo_release: "v0.61.0"
-repo_release_date: "2026-12-30"
+repo_release: "v0.63.0"
+repo_release_date: "2027-01-02"
 ---

@@ -43,8 +43,8 @@ tags:
 media: https://cli.masoko.net/uploads/delta/media.png
 logo: https://cli.masoko.net/uploads/delta/logo.png
 updated: '2026-07-18'
-repo_stars: 33189
-repo_stars_recent: 103
+repo_stars: 33196
+repo_stars_recent: 104
 repo_updated: "2026-12-31"
 repo_created: "2019-06-24"
 repo_release: "0.26.3"

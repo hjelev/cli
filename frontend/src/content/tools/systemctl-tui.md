@@ -42,7 +42,8 @@ tags:
 media: https://cli.masoko.net/uploads/systemctl-tui/media.png
 logo: https://avatars.githubusercontent.com/u/26268125?v=4
 updated: '2027-01-01'
-repo_stars: 2147
+repo_stars: 2148
+repo_stars_recent: 1
 repo_updated: "2026-12-16"
 repo_created: "2023-08-16"
 repo_release: "v0.9.2"

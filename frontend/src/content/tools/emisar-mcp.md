@@ -30,8 +30,8 @@ tags:
   - approvals
 logo: https://cli.masoko.net/uploads/emisar-mcp/logo.svg
 updated: '2026-12-28'
-repo_stars: 471
-repo_stars_recent: 1
+repo_stars: 470
+repo_stars_recent: 0
 repo_updated: "2027-01-01"
 repo_created: "2026-05-19"
 repo_release: "v0.64.0"

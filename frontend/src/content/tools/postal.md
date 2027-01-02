@@ -49,7 +49,7 @@ logo: https://cli.masoko.net/uploads/postal/logo.png
 updated: '2026-12-28'
 repo_stars: 48
 repo_stars_recent: 39
-repo_updated: "2026-12-31"
+repo_updated: "2027-01-01"
 repo_created: "2026-11-17"
 repo_release: "v0.29.0"
 repo_release_date: "2026-12-31"

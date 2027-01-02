@@ -56,8 +56,8 @@ tags:
 media: https://cli.masoko.net/uploads/almari/media.png
 logo: https://cli.masoko.net/uploads/almari/logo.svg
 updated: '2026-12-31'
-repo_stars: 16
-repo_stars_recent: 16
+repo_stars: 18
+repo_stars_recent: 18
 repo_updated: "2027-01-01"
 repo_created: "2026-12-27"
 repo_release: "v0.3.0"

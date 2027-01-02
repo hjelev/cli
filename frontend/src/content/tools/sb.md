@@ -34,12 +34,12 @@ tags:
 media: https://github.com/hjelev/sb/raw/master/docs/images/demo.gif
 logo: https://sb.masoko.net/images/favicon.png
 updated: '2027-01-01'
-comments: []
 repo_stars: 4
 repo_stars_recent: 0
-repo_updated: '2027-01-01'
-repo_created: '2026-04-15'
-repo_release: v0.15.2
-repo_release_date: '2027-01-01'
+repo_updated: "2027-01-02"
+repo_created: "2026-04-15"
+repo_release: "v0.15.5"
+repo_release_date: "2027-01-01"
 repo_badge: true
+comments: []
 ---

@@ -41,8 +41,8 @@ tags:
 media: https://dystroy.org/broot/img/20241027-cows.png
 logo: https://dystroy.org/broot/img/vache-blanche.svg
 updated: '2026-07-03'
-repo_stars: 13315
-repo_stars_recent: 28
+repo_stars: 13316
+repo_stars_recent: 27
 repo_updated: "2026-12-31"
 repo_created: "2018-11-15"
 repo_release: "v1.64.0"

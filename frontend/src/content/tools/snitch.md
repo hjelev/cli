@@ -41,7 +41,7 @@ tags:
 media: https://raw.githubusercontent.com/karol-broda/snitch/master/demo/demo.gif
 logo: https://avatars.githubusercontent.com/u/122811026?v=4
 updated: '2026-12-13'
-repo_stars: 3548
+repo_stars: 3549
 repo_stars_recent: 0
 repo_updated: "2026-06-11"
 repo_created: "2025-08-27"

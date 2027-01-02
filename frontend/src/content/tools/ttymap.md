@@ -41,8 +41,8 @@ tags:
 media: https://kohei-wada.github.io/ttymap/img/film-roads.mp4
 logo: https://cli.masoko.net/uploads/ttymap/logo.svg
 updated: '2026-12-23'
-repo_stars: 193
-repo_stars_recent: 39
+repo_stars: 194
+repo_stars_recent: 38
 repo_updated: "2026-12-30"
 repo_created: "2026-04-14"
 repo_release: "v0.22.0"

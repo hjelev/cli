@@ -34,8 +34,8 @@ tags:
 media: https://raw.githubusercontent.com/wintercraxker/SpottyTUI/main/assets/screenshots/current/demo.gif
 logo: https://cli.masoko.net/uploads/spottytui/logo.png
 updated: '2026-12-28'
-repo_stars: 27
-repo_stars_recent: 1
+repo_stars: 28
+repo_stars_recent: 2
 repo_updated: "2026-12-12"
 repo_created: "2026-11-28"
 repo_release: "v0.15.0"

@@ -41,7 +41,7 @@ tags:
 media: https://github.com/Wilfred/difftastic/raw/master/img/reformat.png
 logo: https://cli.masoko.net/uploads/difftastic/logo.png
 updated: '2026-07-18'
-repo_stars: 26438
+repo_stars: 26444
 repo_stars_recent: 38
 repo_updated: "2026-12-28"
 repo_created: "2018-12-18"

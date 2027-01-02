@@ -34,12 +34,12 @@ tags:
 media: https://raw.githubusercontent.com/yutat23/lsoff/main/docs/lsoff.gif
 logo: https://avatars.githubusercontent.com/u/45997563?v=4
 updated: '2027-01-01'
-comments: []
-repo_stars: 298
-repo_stars_recent: 12
-repo_updated: '2026-12-31'
-repo_created: '2026-08-14'
-repo_release: v0.1.8
-repo_release_date: '2026-12-28'
+repo_stars: 301
+repo_stars_recent: 14
+repo_updated: "2026-12-31"
+repo_created: "2026-08-14"
+repo_release: "v0.1.8"
+repo_release_date: "2026-12-28"
 repo_badge: true
+comments: []
 ---
